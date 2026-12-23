@@ -1,0 +1,219 @@
+{
+  "id": "07",
+  "slug": "ai-meeting-notes-explained",
+  "title": "AI Meeting Notes Explained: Transcript, Summary, Action Items, and Privacy",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "productivity",
+  "primaryKeyword": "ai meeting notes explained",
+  "secondaryKeywords": [
+    "ai meeting summary vs transcript",
+    "ai action items from meetings",
+    "ai notetaker privacy",
+    "zoom ai companion summary"
+  ],
+  "searchIntent": "Explainer and buying intent: compare transcripts, summaries, action items, and privacy controls across meeting AI tools.",
+  "tags": [
+    "AI meeting notes",
+    "meeting transcription",
+    "Zoom AI Companion",
+    "Microsoft Teams",
+    "Otter.ai",
+    "Granola"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "AI Meeting Notes Explained: Transcript, Summary, Privacy",
+    "description": "AI meeting notes combine transcripts, summaries, and action items. Learn how each works, what summaries get wrong, and the privacy checks to run first.",
+    "canonicalPath": "/guides/ai-meeting-notes-explained/",
+    "robots": "index, follow",
+    "ogTitle": "AI Meeting Notes Explained: Transcript, Summary, Action Items, and Privacy",
+    "ogDescription": "Transcript, summary, and action items are three different products. What each gets wrong, and how to evaluate privacy."
+  },
+  "faq": [
+    {
+      "question": "Is an AI meeting summary accurate enough to use as the official record?",
+      "answer": "No. Summaries are generated from transcripts or meeting audio, inherit transcription or audio-capture errors, and can drop negation, nuance, and conditions. Treat a summary as an index into the transcript, and keep the transcript or approved minutes as the record for decisions with legal or financial weight."
+    },
+    {
+      "question": "What is the difference between a meeting bot and local capture?",
+      "answer": "A meeting bot joins the call as a participant, which works across many platforms that allow bots and gives visible notice. Local capture records your computer's audio without joining, which may be less visible to remote participants, captures only what your device can hear, and puts the notice and consent burden on you."
+    },
+    {
+      "question": "Do AI meeting tools train on my meetings?",
+      "answer": "It depends on the vendor and plan. Some offer contractual no-training terms and retention controls, and some document third-party model use. Check the current privacy terms and trust page for the specific product and plan you enable."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Using Meeting Summary with AI",
+      "publisher": "Zoom",
+      "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058013",
+      "accessedOn": "2026-12-23",
+      "scope": "Meeting Summary requirements, host controls, limitations, and language support"
+    },
+    {
+      "id": "S2",
+      "title": "AI meeting summary",
+      "publisher": "Zoom",
+      "url": "https://www.zoom.com/en/products/ai-assistant/features/ai-note-taking/meeting-summary",
+      "accessedOn": "2026-12-23",
+      "scope": "Difference between summary, transcript, and AI notes; summary structure; plan inclusion"
+    },
+    {
+      "id": "S3",
+      "title": "Use intelligent recap in Microsoft Teams meetings without transcription",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/teams/meetings/use-intelligent-recap-microsoft-teams-meetings-without-transcription",
+      "accessedOn": "2026-12-23",
+      "scope": "AI summary from meeting audio, licensing, participant notice, and storage"
+    },
+    {
+      "id": "S4",
+      "title": "Otter.ai",
+      "publisher": "Otter",
+      "url": "https://otter.ai/",
+      "accessedOn": "2026-12-23",
+      "scope": "Transcription, summaries, action items, capture methods, and plan tiers"
+    },
+    {
+      "id": "S5",
+      "title": "Granola",
+      "publisher": "Granola",
+      "url": "https://www.granola.ai/",
+      "accessedOn": "2026-12-23",
+      "scope": "Bot-free capture, supported platforms, note-taking workflow, and security claims"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "product-name",
+      "claim": "Zoom Meeting Summary requires an eligible paid Zoom Workplace plan and is started by the host",
+      "value": "Zoom documents Meeting Summary as available on eligible paid Zoom Workplace plans, started by the host, and using speech-to-text data to generate the summary.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Zoom Meeting Summary as described by Zoom support documentation; plan eligibility can change"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Zoom distinguishes summary, transcript, and AI notes",
+      "value": "Zoom's product page describes an AI meeting summary as a structured recap of decisions, action items, and next steps; a transcript as a word-for-word record with speaker labels and timestamps; and AI notes as personal notes enriched with transcript context.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "Zoom AI Companion product page; feature naming changes over time"
+    },
+    {
+      "factType": "subscription-limit",
+      "claim": "Microsoft Teams intelligent recap without transcription requires a Copilot add-on license and specific meeting controls",
+      "value": "Microsoft documents that intelligent recap without transcription requires a Microsoft 365 Copilot add-on license and IT admin policies; it applies to scheduled meetings (not instant meetings), is started by the organizer, and can be toggled by organizers, co-organizers, and presenters. Participants see a banner when it is turned on or off, and the summary covers only details captured while it was enabled. The summary is stored as a read-only Word document in the organizer's OneDrive Meetings folder, expires after a period set by IT admin, and deletion in Teams or OneDrive is permanent and syncs.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Microsoft Teams with Microsoft 365 Copilot; licensing, admin policies, and meeting type apply"
+    },
+    {
+      "factType": "os-compatibility",
+      "claim": "Granola runs on macOS, Windows, iOS, and Android",
+      "value": "Granola advertises bot-free capture using computer audio and supports macOS, Windows, iOS, and Android.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "Granola apps; feature parity differs by platform"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Granola advertises bot-free capture and security certifications",
+      "value": "Granola advertises bot-free capture using computer audio and states it is SOC 2 Type II certified and GDPR-committed, and private by default.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "Granola claims as stated on its site; certifications and privacy terms can change"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Otter offers bot-based and bot-free capture",
+      "value": "Otter offers bot-based meeting capture and a desktop app for bot-free recording, and markets live transcription, summaries, and automatic action-item capture.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "Otter products as described on its site and in the article; features vary by plan"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+        "anchor": "evaluate an AI tool before paying",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Trial method for choosing a meeting-notes vendor"
+      },
+      {
+        "target": "/guides/analyze-excel-csv-files-with-ai-safely/",
+        "anchor": "analyze Excel and CSV files with AI safely",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Another workflow where meeting and file data privacy matters"
+      },
+      {
+        "target": "/guides/ai-writing-tool-vs-grammar-checker-vs-chatbot/",
+        "anchor": "AI writing tool vs grammar checker vs chatbot",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Turning meeting notes into follow-up writing"
+      },
+      {
+        "target": "/reviews/zoom-vs-google-meet/",
+        "anchor": "Zoom vs Google Meet",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Meeting platform comparison for native AI features"
+      },
+      {
+        "target": "/reviews/slack-vs-teams/",
+        "anchor": "Slack vs Teams",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Team chat platform comparison"
+      },
+      {
+        "target": "/best/best-note-taking-app/",
+        "anchor": "best note-taking apps",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Where reviewed action items end up"
+      },
+      {
+        "target": "/reviews/notion-vs-confluence/",
+        "anchor": "Notion vs Confluence",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Documentation destination for meeting records"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "08",
+        "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+        "anchor": "AI meeting notes explained",
+        "reason": "Another workplace data source with privacy considerations"
+      },
+      {
+        "fromId": "09",
+        "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+        "anchor": "AI meeting notes explained",
+        "reason": "Turning meeting transcripts into written follow-ups"
+      }
+    ]
+  },
+  "excerpt": "Transcripts, summaries, and action items have different accuracy and privacy profiles. Compare platform-native, bot-based, and local-capture meeting notes.",
+  "featuredImage": "drafts/assets/images/content-growth/07-meeting-notes-layers.svg",
+  "featuredImageAlt": "Diagram showing meeting notes as three layers: transcript, summary, and action items.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/07-meeting-notes-layers.svg"
+}

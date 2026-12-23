@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="title desc">
+<title id="title">Hub, dock, or KVM?</title>
+<desc id="desc">DisplayPort Alt Mode assigns lanes; a "5 Gbps" hub rating is the USB data link.</desc>
+<rect width="1200" height="630" fill="#f8fafc"/>
+<rect x="0" y="0" width="1200" height="8" fill="#0f766e"/>
+<text x="60" y="66" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="800" fill="#0f172a">Hub, dock, or KVM?</text>
+<text x="60" y="100" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#475569">DisplayPort Alt Mode assigns lanes; a "5 Gbps" hub rating is the USB data link.</text>
+<rect x="60" y="168" width="344" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="168" width="344" height="8" rx="4" fill="#0f766e"/>
+<text x="78" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#0f172a">USB-C hub</text>
+<text x="78" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Expands one port</text>
+<text x="78" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Bus-powered</text>
+<text x="78" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Limited display</text>
+<text x="78" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">capacity</text>
+<path d="M 408 314 L 424 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 418 307 L 428 314 L 418 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="428" y="168" width="344" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="428" y="168" width="344" height="8" rx="4" fill="#0f766e"/>
+<text x="446" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#0f172a">Docking station</text>
+<text x="446" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Power + displays</text>
+<text x="446" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Ethernet, USB,</text>
+<text x="446" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">card reader</text>
+<text x="446" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Thunderbolt/USB4</text>
+<path d="M 776 314 L 792 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 786 307 L 796 314 L 786 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="796" y="168" width="344" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="796" y="168" width="344" height="8" rx="4" fill="#0f766e"/>
+<text x="814" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#0f172a">KVM switch</text>
+<text x="814" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Shares keyboard,</text>
+<text x="814" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">mouse, and monitor</text>
+<text x="814" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">between computers</text>
+<text x="814" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Check display matrix</text>
+<rect x="60" y="486" width="1080" height="56" rx="10" fill="#ecfdf5" stroke="#99f6e4"/>
+<text x="78" y="520" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#134e4a">DP Alt Mode: 2 lanes video + 2 lanes SuperSpeed USB, or 4 lanes video + USB 2.0 on dedicated pins.</text>
+<text x="60" y="592" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#64748b">ToolStep · Content Growth 2026 · Original technical diagram · Draft</text>
+</svg>

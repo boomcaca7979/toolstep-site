@@ -1,0 +1,243 @@
+{
+  "id": "05",
+  "slug": "ai-coding-assistant-vs-ai-coding-agent",
+  "title": "AI Coding Assistant vs AI Coding Agent",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "ai-coding",
+  "primaryKeyword": "ai coding assistant vs ai coding agent",
+  "secondaryKeywords": [
+    "coding assistant vs coding agent",
+    "ai pair programmer vs autonomous agent",
+    "ai code review workflow",
+    "claude code vs copilot"
+  ],
+  "searchIntent": "Comparison and workflow intent: understand the autonomy difference and choose the right coding AI mode.",
+  "tags": [
+    "AI coding assistant",
+    "AI coding agent",
+    "GitHub Copilot",
+    "Claude Code",
+    "Grok Build",
+    "code review"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "AI Coding Assistant vs AI Coding Agent (2026) | ToolStep",
+    "description": "AI coding assistants suggest; coding agents execute multi-step tasks. Compare autonomy, review workflow, risks, and when to use each, with product examples.",
+    "canonicalPath": "/guides/ai-coding-assistant-vs-ai-coding-agent/",
+    "robots": "index, follow",
+    "ogTitle": "AI Coding Assistant vs AI Coding Agent",
+    "ogDescription": "The difference is who runs the loop. Autonomy, review, risk, and task fit for coding assistants and coding agents."
+  },
+  "faq": [
+    {
+      "question": "Is a coding agent always better than a coding assistant?",
+      "answer": "No. Agents are better for well-scoped tasks with a verifiable definition of done, such as multi-file refactors with tests. Assistants are better for learning a codebase, small localized edits, and any work where you want to approve each change as it happens."
+    },
+    {
+      "question": "Did Cursor stop existing?",
+      "answer": "The Cursor brand was unified under Grok Build on November 30, 2026, after SpaceX completed its acquisition of Cursor in August 2026. The official announcement says the core experience was carried over, so a brand change should not be read as every feature changing."
+    },
+    {
+      "question": "What is the biggest risk of using a coding agent?",
+      "answer": "Excessive agency: an agent with write and shell access can make broad, confident changes, run destructive commands, or follow instructions injected through untrusted files and issues. Least-privilege access, sandboxing, diff review, and loop limits reduce the risk."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "GitHub Copilot documentation",
+      "publisher": "GitHub",
+      "url": "https://docs.github.com/en/copilot",
+      "accessedOn": "2026-12-23",
+      "scope": "Copilot features, editor integration, chat, and agent capabilities"
+    },
+    {
+      "id": "S2",
+      "title": "About coding agents",
+      "publisher": "GitHub",
+      "url": "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent",
+      "accessedOn": "2026-12-23",
+      "scope": "How the Copilot coding agent works on assigned tasks in the background"
+    },
+    {
+      "id": "S3",
+      "title": "Claude Code overview",
+      "publisher": "Anthropic",
+      "url": "https://code.claude.com/docs/en/overview",
+      "accessedOn": "2026-12-23",
+      "scope": "Claude Code surfaces: terminal, IDE, desktop, and web"
+    },
+    {
+      "id": "S4",
+      "title": "Cursor is now Grok Build",
+      "publisher": "Grok",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "accessedOn": "2026-12-23",
+      "scope": "November 30, 2026 brand unification, product naming, and what carried over"
+    },
+    {
+      "id": "S5",
+      "title": "Cursor is now a part of SpaceX",
+      "publisher": "Cursor",
+      "url": "https://cursor.com/en-US/blog/joining-spacex",
+      "accessedOn": "2026-12-23",
+      "scope": "SpaceX acquisition announcement and completion date"
+    },
+    {
+      "id": "S6",
+      "title": "Grok Build product page",
+      "publisher": "Grok",
+      "url": "https://grok.com/build",
+      "accessedOn": "2026-12-23",
+      "scope": "Current Grok Build product description and download options"
+    },
+    {
+      "id": "S7",
+      "title": "Agents Window overview",
+      "publisher": "SpaceXSI Docs",
+      "url": "https://docs.grok.com/build",
+      "accessedOn": "2026-12-23",
+      "scope": "Grok Build documentation published on the SpaceXSI Docs site: Agents Window desktop app overview, terminal UI, platform requirements, and agents"
+    },
+    {
+      "id": "S8",
+      "title": "OWASP Top 10 for Large Language Model Applications",
+      "publisher": "OWASP GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+      "accessedOn": "2026-12-23",
+      "scope": "LLM application risks including prompt injection and excessive agency"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "product-name",
+      "claim": "Cursor brand unified under Grok Build on November 30, 2026",
+      "value": "The official announcement says Cursor became the Grok Build desktop app, with a Grok Build terminal UI as a companion; the core experience was carried over and the Agents Window was rewritten as an open beta.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "Brand and product naming only; feature and pricing changes must be checked separately on current official pages"
+    },
+    {
+      "factType": "product-name",
+      "claim": "SpaceX acquisition of Cursor",
+      "value": "Cursor's blog announced the SpaceX acquisition in April 2026 and records that the acquisition completed on August 14, 2026.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "Corporate ownership; does not by itself describe product changes"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Claude Code runs in terminal, IDE, desktop, and web",
+      "value": "Anthropic's Claude Code overview describes Claude Code as available in the terminal, in IDEs, as a desktop app, and on the web.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Claude Code product surfaces as of December 23, 2026"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "GitHub Copilot includes an in-editor assistant and a coding agent that works on a task in the background",
+      "value": "GitHub documents both an in-editor assistant and a Copilot coding agent that works on a task in the background.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "GitHub Copilot documentation as cited in the article"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "GitHub Copilot documentation covers both assistant and agent capabilities",
+      "value": "GitHub's Copilot documentation is the source cited for Copilot offering both an in-editor assistant and a coding agent.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "GitHub Copilot documentation as cited in the article"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "OWASP LLM risks include prompt injection and excessive agency",
+      "value": "The OWASP Top 10 for LLM Applications lists prompt injection and excessive agency among the core risks for applications built on language models.",
+      "sourceId": "S8",
+      "verifiedOn": "2026-12-23",
+      "scope": "OWASP LLM Top 10; applies to coding agents that read untrusted content or hold write access"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/agents-vs-chatbots-vs-workflow-automation/",
+        "anchor": "agents vs chatbots vs workflow automation",
+        "type": "draft",
+        "status": "planned",
+        "reason": "General autonomy framework behind assistant-vs-agent"
+      },
+      {
+        "target": "/guides/how-to-choose-an-ai-model/",
+        "anchor": "how to choose an AI model",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Model selection for coding tools"
+      },
+      {
+        "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+        "anchor": "evaluate an AI tool before paying",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Trial protocol for coding tool subscriptions"
+      },
+      {
+        "target": "/reviews/best-ai-coding-assistant-2026/",
+        "anchor": "best AI coding assistants",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup for readers choosing a tool"
+      },
+      {
+        "target": "/reviews/claude-code-vs-cursor/",
+        "anchor": "Claude Code vs Cursor",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Head-to-head comparison of two agent-capable tools"
+      },
+      {
+        "target": "/guides/ai-coding-assistant-privacy/",
+        "anchor": "AI coding assistant privacy",
+        "type": "existing",
+        "status": "planned",
+        "reason": "What code and context are sent to the tool"
+      },
+      {
+        "target": "/reviews/github-copilot-vs-cursor/",
+        "anchor": "GitHub Copilot vs Cursor",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Assistant-side comparison"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "01",
+        "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+        "anchor": "AI coding assistant vs AI coding agent",
+        "reason": "Applied agent-vs-assistant comparison for software work"
+      },
+      {
+        "fromId": "06",
+        "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+        "anchor": "AI coding assistant vs AI coding agent",
+        "reason": "Worked example of evaluating a coding tool"
+      }
+    ]
+  },
+  "excerpt": "A coding assistant suggests edits inside your workflow; a coding agent runs a multi-step loop across files and tools. Compare review habits, risks, and task fit.",
+  "featuredImage": "drafts/assets/images/content-growth/05-assistant-vs-agent.svg",
+  "featuredImageAlt": "Diagram contrasting an AI coding assistant that suggests edits with an AI coding agent that runs a multi-step loop.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/05-assistant-vs-agent.svg"
+}

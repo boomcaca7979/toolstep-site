@@ -1,0 +1,295 @@
+{
+  "id": "13",
+  "slug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+  "title": "USB-C Hub vs Docking Station vs KVM Switch",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "docks",
+  "primaryKeyword": "usb-c hub vs docking station vs kvm switch",
+  "secondaryKeywords": [
+    "hub vs dock",
+    "kvm vs dock",
+    "docking station vs hub",
+    "usb-c kvm switch"
+  ],
+  "searchIntent": "Comparison and buying intent: choose the right desk accessory for port expansion, desktop docking, or multi-computer switching.",
+  "tags": [
+    "USB-C hub",
+    "docking station",
+    "KVM switch",
+    "Thunderbolt 5 dock",
+    "desk setup",
+    "bandwidth"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "USB-C Hub vs Docking Station vs KVM Switch",
+    "description": "USB-C hubs, docking stations, and KVM switches solve different problems. Compare ports, power, displays, and bandwidth to pick the right desk accessory.",
+    "canonicalPath": "/guides/usb-c-hub-vs-docking-station-vs-kvm-switch/",
+    "robots": "index, follow",
+    "ogTitle": "USB-C Hub vs Docking Station vs KVM Switch",
+    "ogDescription": "One splits a port, one replaces a desktop, and one switches between computers. Here is how to choose."
+  },
+  "faq": [
+    {
+      "question": "Is a USB-C hub the same as a docking station?",
+      "answer": "No. A hub expands one USB-C port into a few more, usually bus-powered and limited by the host port and DisplayPort lane allocation. A docking station adds an external power supply, laptop charging, multiple display outputs, Ethernet, and often a Thunderbolt or USB4 host connection."
+    },
+    {
+      "question": "Do I need a KVM switch if I have a dock?",
+      "answer": "Only if you use two or more computers with one keyboard, mouse, and monitor set. A dock expands one computer; a KVM switches peripherals between computers. Some monitors and docks include KVM features, so check before buying a separate switch."
+    },
+    {
+      "question": "Can a cheap USB-C hub drive two 4K monitors?",
+      "answer": "It depends on the host and dock. A \"5 Gbps\" hub rating describes its USB 3.2 Gen 1 data link, not a shared video-and-data pool. On a Windows host that supports DisplayPort Alt Mode and MST, a USB-C dock with DP Alt Mode and MST can drive two displays if its DisplayPort bandwidth is sufficient; many cheap hubs expose only one stream or cap the outputs at 4K 30Hz. On a Mac, the supported external-display count depends on the model and on each display's resolution and refresh rate; use native display connections or Thunderbolt streams within that limit, or a DisplayLink dock when a software path is acceptable. StarTech.com's support documentation notes that DisplayPort MST hubs do not provide multiple extended displays on Intel- and NVIDIA-GPU Macs, where the monitors mirror instead. Thunderbolt or USB4 is not the only route, but check the dock's actual display matrix and the host's limits."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "TS5 Thunderbolt 5 Dock",
+      "publisher": "CalDigit",
+      "url": "https://www.caldigit.com/thunderbolt-5-dock/",
+      "accessedOn": "2026-12-23",
+      "scope": "TS5 port list, host power delivery, system requirements, and display support matrix"
+    },
+    {
+      "id": "S2",
+      "title": "Thunderbolt Technology overview",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 bandwidth, Bandwidth Boost, display and power capabilities, and certification"
+    },
+    {
+      "id": "S3",
+      "title": "USB4",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/usb4",
+      "accessedOn": "2026-12-23",
+      "scope": "USB4 data rates and backward compatibility"
+    },
+    {
+      "id": "S4",
+      "title": "KVM Switches and Accessories",
+      "publisher": "StarTech.com",
+      "url": "https://www.startech.com/en-us/kvm-switches-accessories",
+      "accessedOn": "2026-12-23",
+      "scope": "Types of KVM switches available, including dual-display DisplayPort, USB-C, and secure KVM models"
+    },
+    {
+      "id": "S5",
+      "title": "VESA Brings DisplayPort to New USB Type-C Connector",
+      "publisher": "VESA",
+      "url": "https://www.displayport.org/news/vesa-brings-displayport-new-usb-type-c-connector",
+      "accessedOn": "2026-12-23",
+      "scope": "DisplayPort Alt Mode over USB-C: lane allocation, SuperSpeed USB sharing, USB 2.0 on dedicated pins, and per-lane DisplayPort rates"
+    },
+    {
+      "id": "S6",
+      "title": "The magic of DisplayPort MST: How to daisy-chain multiple monitors from a single cable",
+      "publisher": "VESA (DisplayPort.org)",
+      "url": "https://www.displayport.org/news/the-magic-of-displayport-mst-how-to-daisy-chain-multiple-monitors-from-a-single-cable",
+      "accessedOn": "2026-12-23",
+      "scope": "DisplayPort Multi-Stream Transport via hub or daisy-chain; hardware support requirements"
+    },
+    {
+      "id": "S7",
+      "title": "DisplayPort overview",
+      "publisher": "VESA (DisplayPort.org)",
+      "url": "https://displayport.org/",
+      "accessedOn": "2026-12-23",
+      "scope": "MST introduction in DisplayPort 1.2, optional status, and default enablement from DisplayPort 2.x"
+    },
+    {
+      "id": "S8",
+      "title": "Connect displays to your Mac",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/HT202780",
+      "accessedOn": "2026-12-23",
+      "scope": "Mac external display connections and host-dependent display limits"
+    },
+    {
+      "id": "S9",
+      "title": "Does a DisplayPort MST hub work with macOS for multiple extended displays on a Mac?",
+      "publisher": "StarTech.com",
+      "url": "https://www.startech.com/en-us/pages/faq/mst-hubs-mac-osx-support",
+      "accessedOn": "2026-12-23",
+      "scope": "StarTech.com support FAQ on DisplayPort MST hubs connected to Mac systems using Intel or NVIDIA GPUs"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "CalDigit TS5 port count and host power",
+      "value": "CalDigit lists the TS5 as a 15-port dock with one Thunderbolt 5 host port, three Thunderbolt 5 downstream ports, three USB-C 10 Gbps ports, one USB-A 10 Gbps port, one USB-A 480 Mbps port, SD and microSD 4.0 UHS-II readers, 2.5GbE, audio, and DC input, with up to 140W host power delivery from a 240W power supply.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "CalDigit TS5 specifications as listed by the manufacturer; firmware and revisions may vary"
+    },
+    {
+      "factType": "os-compatibility",
+      "claim": "CalDigit TS5 system requirements",
+      "value": "CalDigit states the TS5 requires macOS 15 or newer with Thunderbolt 3 or newer on Mac, Windows 11 or newer with Thunderbolt 4 or newer, Intel 12th Gen or newer, and Thunderbolt NVM firmware 43.3 or newer on Windows, and PCIe tunneling support for onboard Ethernet on USB4 computers; Thunderbolt/USB4 iPads and USB-C devices work with reduced functionality.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "CalDigit TS5 only; other docks have their own requirements"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "Thunderbolt 5 bandwidth and display capability",
+      "value": "Intel states Thunderbolt 5 delivers 80 Gbps bidirectional bandwidth, Bandwidth Boost up to 120 Gbps for video-intensive use, support for dual 8K displays, and up to 240W charging with at least 140W on one computer port.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 specification; actual display support depends on the host and dock"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "USB4 minimum and maximum speeds",
+      "value": "USB4 defines operation at 20 Gbps and 40 Gbps, with USB4 Version 2.0 adding up to 80 Gbps, and is backward compatible with USB 3.2, USB 2.0, and Thunderbolt 3.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "USB-IF USB4 specification; device and cable support is required"
+    },
+    {
+      "factType": "product-name",
+      "claim": "KVM product categories listed by StarTech.com",
+      "value": "StarTech.com's KVM switch category lists dual-display DisplayPort KVM switches rated for 4K 60Hz, USB-C KVM switches, KVM cables, secure KVM switches, and extenders.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "StarTech.com product catalogue at time of access; models and ratings change"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "USB-C DisplayPort Alt Mode assigns lanes between video and USB data",
+      "value": "VESA's DisplayPort Alt Mode standard repurposes some or all of the four USB-C SuperSpeed lanes for DisplayPort: in a 2-lane configuration two lanes carry DisplayPort and two carry SuperSpeed USB; in a 4-lane configuration all four carry DisplayPort and USB 2.0 continues on separate dedicated pins. DisplayPort per-lane rates differ from the USB data rate.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "USB-C DisplayPort Alt Mode specification; actual lane assignment depends on host, cable, and dock implementation"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "A 5 Gbps hub rating is a USB data link, not the total shared video-and-data bandwidth",
+      "value": "VESA describes DisplayPort Alt Mode video bandwidth as DisplayPort lanes running at DisplayPort link rates (for example, 5.4 Gbps or 8.1 Gbps per lane), while SuperSpeed USB uses the remaining lanes at its own rate. A 5 Gbps USB 3.2 Gen 1 hub therefore describes the USB data link, not a single 5 Gbps pool shared between video and USB data.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "DisplayPort Alt Mode lane allocation; video output also depends on the hub converter and DisplayPort version"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "DisplayPort MST carries multiple independent video streams over one DisplayPort link",
+      "value": "VESA states that Multi-Stream Transport was added with DisplayPort 1.2 as an optional capability and is enabled by default beginning with DisplayPort 2.x. MST can drive multiple screens from a single DisplayPort source via an MST hub or daisy-chaining; all streams share the link bandwidth and the host GPU, driver, and hub must support it.",
+      "sourceId": "S6",
+      "verifiedOn": "2026-12-23",
+      "scope": "DisplayPort MST-capable hosts and devices; implementation varies by GPU, driver, firmware, and hub"
+    },
+    {
+      "factType": "os-compatibility",
+      "claim": "Mac external display connections and supported display count depend on the model",
+      "value": "Apple's guidance says to connect each display with its video cable, and that the number of external displays a Mac can use at the same time depends on the Mac model and on each display's resolution and refresh rate.",
+      "sourceId": "S8",
+      "verifiedOn": "2026-12-23",
+      "scope": "Apple Support guidance for Mac external displays; Apple does not state a general MST position in this source"
+    },
+    {
+      "factType": "os-compatibility",
+      "claim": "StarTech.com support documentation states DisplayPort MST hubs do not extend displays on Intel- or NVIDIA-GPU Macs",
+      "value": "StarTech.com's support FAQ states that macOS does not support multiple extended displays through a DisplayPort MST hub on Mac systems using Intel or NVIDIA GPUs; connected monitors mirror the same image instead. The source is a third-party vendor support document, not Apple documentation, and the limitation is stated for Intel and NVIDIA GPUs.",
+      "sourceId": "S9",
+      "verifiedOn": "2026-12-23",
+      "scope": "StarTech.com support FAQ; third-party statement limited to Mac systems with Intel or NVIDIA GPUs"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/usb-c-vs-thunderbolt-vs-usb4/",
+        "anchor": "USB-C vs Thunderbolt vs USB4",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Protocol background for dock host connections"
+      },
+      {
+        "target": "/guides/how-to-choose-a-usb-c-cable/",
+        "anchor": "how to choose a USB-C cable",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Cable ratings are the most common cause of dock and KVM display failures"
+      },
+      {
+        "target": "/guides/displaylink-vs-native-usb-c-display-output/",
+        "anchor": "DisplayLink vs native USB-C display output",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Explains how docks drive displays without native GPU output"
+      },
+      {
+        "target": "/guides/dual-monitor-dock-compatibility/",
+        "anchor": "dual monitor dock compatibility",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Step-by-step compatibility check for multi-display docks"
+      },
+      {
+        "target": "/reviews/best-usbc-dock-macbook/",
+        "anchor": "best USB-C docks for MacBook",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Dock roundup for MacBook users"
+      },
+      {
+        "target": "/best/best-docking-station/",
+        "anchor": "best docking stations",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup"
+      },
+      {
+        "target": "/reviews/best-usb-c-hub-macbook/",
+        "anchor": "best USB-C hubs for MacBook",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Hub roundup for lighter setups"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "11",
+        "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+        "anchor": "USB-C hub vs docking station vs KVM switch",
+        "reason": "How hubs and docks use these ports"
+      },
+      {
+        "fromId": "12",
+        "fromSlug": "how-to-choose-a-usb-c-cable",
+        "anchor": "USB-C hub vs docking station vs KVM switch",
+        "reason": "Docks and hubs depend on the right cable"
+      },
+      {
+        "fromId": "14",
+        "fromSlug": "displaylink-vs-native-usb-c-display-output",
+        "anchor": "USB-C hub vs docking station vs KVM switch",
+        "reason": "Which device class uses native output versus DisplayLink"
+      },
+      {
+        "fromId": "15",
+        "fromSlug": "dual-monitor-dock-compatibility",
+        "anchor": "USB-C hub vs docking station vs KVM switch",
+        "reason": "Choosing the right device class before checking compatibility"
+      }
+    ]
+  },
+  "excerpt": "A hub expands one port, a dock replaces a desktop setup, and a KVM switches peripherals between computers. Understand lane allocation before sizing the setup.",
+  "featuredImage": "drafts/assets/images/content-growth/13-hub-dock-kvm.svg",
+  "featuredImageAlt": "Diagram comparing a USB-C hub, a docking station, and a KVM switch, with a DisplayPort Alt Mode lane allocation inset.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/13-hub-dock-kvm.svg"
+}

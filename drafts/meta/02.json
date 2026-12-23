@@ -1,0 +1,225 @@
+{
+  "id": "02",
+  "slug": "rag-vs-fine-tuning-vs-long-context-2026",
+  "title": "RAG vs Fine-Tuning vs Long Context: How to Choose in 2026",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "ai-assistants",
+  "primaryKeyword": "rag vs fine-tuning vs long context",
+  "secondaryKeywords": [
+    "rag vs long context",
+    "fine-tuning vs rag",
+    "when to fine-tune an llm",
+    "long context window tradeoffs"
+  ],
+  "searchIntent": "Comparison and decision intent: choose among retrieval, fine-tuning, and long context for a given problem.",
+  "tags": [
+    "RAG",
+    "fine-tuning",
+    "long context",
+    "prompt caching",
+    "vector database",
+    "evaluation"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "RAG vs Fine-Tuning vs Long Context (2026) | ToolStep",
+    "description": "Compare RAG, fine-tuning, and long context for 2026: what each fixes, cost and freshness trade-offs, and a decision matrix for AI teams.",
+    "canonicalPath": "/guides/rag-vs-fine-tuning-vs-long-context-2026/",
+    "robots": "index, follow",
+    "ogTitle": "RAG vs Fine-Tuning vs Long Context: How to Choose in 2026",
+    "ogDescription": "Retrieval fixes knowledge, fine-tuning fixes behavior, long context fixes reading. A decision matrix for 2026."
+  },
+  "faq": [
+    {
+      "question": "Is fine-tuning still possible after OpenAI shut down self-serve fine-tuning?",
+      "answer": "Yes. OpenAI retired its hosted self-serve fine-tuning API and dashboard on December 15, 2026, but fine-tuning as a technique remains available through open-weight models, managed training platforms, and other providers. Existing fine-tuned models stay usable until their base model is retired."
+    },
+    {
+      "question": "Does a large context window make RAG unnecessary?",
+      "answer": "Not for large, changing, or permissioned corpora. Long context is simpler for a single document that fits in the window, but you pay for every token on every call. For permissioned data, neither RAG nor long context grants access control by itself: authentication, per-user ACL filtering, and logging must be enforced by your application."
+    },
+    {
+      "question": "Does prompt caching increase the context window?",
+      "answer": "No. Anthropic's documentation states that cached prompt prefixes still occupy the context window. Caching changes what you pay for those tokens and how fast they are processed, not how many tokens the model can hold."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Deprecations",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "accessedOn": "2026-12-23",
+      "scope": "Phased retirement of self-serve fine-tuning, existing fine-tuned model availability, and November 30, 2026 retirements"
+    },
+    {
+      "id": "S2",
+      "title": "Migrate from OpenAI Evals",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/guides/evals",
+      "accessedOn": "2026-12-23",
+      "scope": "Evals API and dashboard retirement, retired scope, and Promptfoo migration guidance"
+    },
+    {
+      "id": "S3",
+      "title": "Context windows",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "accessedOn": "2026-12-23",
+      "scope": "Context window behavior, token counting, and the statement that cached prompt prefixes still occupy the context window"
+    },
+    {
+      "id": "S4",
+      "title": "Prompt caching",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "accessedOn": "2026-12-23",
+      "scope": "Cache breakpoints, prefix order, TTL options, and write/read pricing multipliers"
+    },
+    {
+      "id": "S5",
+      "title": "Prompt caching",
+      "publisher": "OpenAI",
+      "url": "https://platform.openai.com/docs/guides/prompt-caching",
+      "accessedOn": "2026-12-23",
+      "scope": "Automatic and explicit prompt caching, minimum cacheable prompt length, and pricing structure"
+    },
+    {
+      "id": "S6",
+      "title": "pgvector",
+      "publisher": "pgvector project (GitHub)",
+      "url": "https://github.com/pgvector/pgvector",
+      "accessedOn": "2026-12-23",
+      "scope": "Vector types, operators, HNSW and IVFFlat indexes, and dimension limits"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "api-availability",
+      "claim": "OpenAI self-serve fine-tuning retirement dates and existing model availability",
+      "value": "May 7, 2026: organizations that never ran a fine-tuning job could not create one. July 2, 2026: organizations that had not run inference on a fine-tuned model in the previous 60 days could not create training jobs. December 15, 2026: self-serve fine-tuning API and dashboard shut down. Existing fine-tuned models remain usable until their base model is shut down.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI hosted fine-tuning service only; fine-tuning as a technique is not affected"
+    },
+    {
+      "factType": "api-availability",
+      "claim": "OpenAI hosted Evals retirement and recommended migration",
+      "value": "Evals API and dashboard shut down on November 30, 2026; Datasets, prompt optimizer, and Agent Builder retired in the same window. OpenAI's migration guide recommends rebuilding evaluations in Promptfoo.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI hosted evaluation product; general evaluation methods remain available"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "Cached prompt prefixes still count toward the context window",
+      "value": "Anthropic's context-window documentation states that cached prompt prefixes still occupy the context window: caching changes what you pay for those tokens, not whether they count.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Anthropic Claude models; the same accounting principle applies to other providers' cached input tokens"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "Prompt caching reduces cost and latency for a repeated prefix without increasing the context window",
+      "value": "Anthropic's prompt-caching documentation describes explicit cache breakpoints and a prefix order of tools, then system, then messages; prompt caching reduces cost and latency for a repeated prefix and does not increase the size of the window.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "Anthropic prompt-caching documentation as summarized in the article; the article does not include the source page's price multipliers or TTL values"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "OpenAI documents automatic and explicit prompt caching modes",
+      "value": "OpenAI documents automatic and explicit prompt caching modes; the article notes that caching does not increase the size of the window.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI prompt-caching documentation as summarized in the article"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/local-ai-vs-cloud-ai-2026/",
+        "anchor": "local AI vs cloud AI",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Self-hosted fine-tuning and local retrieval are part of the local-vs-cloud decision"
+      },
+      {
+        "target": "/guides/how-to-choose-an-ai-model/",
+        "anchor": "how to choose an AI model",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Context window and price are model-selection criteria"
+      },
+      {
+        "target": "/guides/agents-vs-chatbots-vs-workflow-automation/",
+        "anchor": "agents vs chatbots vs workflow automation",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Retrieval is often the first tool an agent or workflow calls"
+      },
+      {
+        "target": "/guides/analyze-excel-csv-files-with-ai-safely/",
+        "anchor": "analyze Excel and CSV files with AI safely",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Data-handling example where context choice affects privacy"
+      },
+      {
+        "target": "/reviews/best-ai-models-long-context-2026/",
+        "anchor": "best long-context AI models",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup for readers comparing context windows"
+      },
+      {
+        "target": "/guides/ai-file-upload-privacy/",
+        "anchor": "AI file upload privacy",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Privacy implications of sending documents to a model or retrieval store"
+      },
+      {
+        "target": "/reviews/best-open-weight-ai-models-coding-2026/",
+        "anchor": "best open-weight AI models",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Candidates for self-hosted fine-tuning"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "01",
+        "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+        "anchor": "RAG vs fine-tuning vs long context",
+        "reason": "Context strategy for the retrieval step of an agent or chatbot"
+      },
+      {
+        "fromId": "03",
+        "fromSlug": "local-ai-vs-cloud-ai-2026",
+        "anchor": "RAG vs fine-tuning vs long context",
+        "reason": "How retrieval and fine-tuning change the local-versus-cloud decision"
+      },
+      {
+        "fromId": "04",
+        "fromSlug": "how-to-choose-an-ai-model",
+        "anchor": "RAG vs fine-tuning vs long context",
+        "reason": "Context strategy is a model-selection constraint"
+      }
+    ]
+  },
+  "excerpt": "Retrieval fixes missing knowledge, fine-tuning fixes behavior, and long context fixes document size. Compare the three with a decision matrix and rollout order.",
+  "featuredImage": "drafts/assets/images/content-growth/02-context-strategies.svg",
+  "featuredImageAlt": "Diagram comparing RAG, fine-tuning, and long context as three ways to improve model answers.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/02-context-strategies.svg"
+}

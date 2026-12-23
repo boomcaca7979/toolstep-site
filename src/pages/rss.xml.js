@@ -5,6 +5,7 @@ import { reviews } from '../data/reviews';
 import { bestData } from '../data/best';
 import { compareData } from '../data/compare';
 import { alternativesData } from '../data/alternatives';
+import { loadPublishedGuides } from '../lib/publishing/public-guides.js';
 
 export async function GET(context) {
 	const posts = await getCollection('blog');
@@ -48,7 +49,14 @@ export async function GET(context) {
 		link: `/alternatives/${entry.slug}/`,
 	}));
 
-	const items = [...blogItems, ...reviewItems, ...bestItems, ...compareItems, ...alternativeItems].sort(
+	const publishedGuideItems = loadPublishedGuides().map((article) => ({
+		title: article.title,
+		description: article.seo.description,
+		pubDate: new Date(`${article.publishedAt}T00:00:00Z`),
+		link: article.seo.canonicalPath,
+	}));
+
+	const items = [...blogItems, ...reviewItems, ...bestItems, ...compareItems, ...alternativeItems, ...publishedGuideItems].sort(
 		(a, b) => b.pubDate.valueOf() - a.pubDate.valueOf()
 	);
 

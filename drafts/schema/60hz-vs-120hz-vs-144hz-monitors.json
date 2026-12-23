@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.toolstep.top/guides/60hz-vs-120hz-vs-144hz-monitors/#article",
+      "headline": "60Hz vs 120Hz vs 144Hz Monitors",
+      "description": "Compare 60Hz, 120Hz, and 144Hz monitors for work and gaming, including VRR, Windows dynamic refresh rate, bandwidth needs, and which rate to buy.",
+      "inLanguage": "en",
+      "creativeWorkStatus": "Published",
+      "dateCreated": "2026-12-23",
+      "author": {
+        "@type": "Organization",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.toolstep.top/guides/60hz-vs-120hz-vs-144hz-monitors/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "keywords": "refresh rate, 120Hz, 144Hz, 60Hz, variable refresh rate, ProMotion, monitor",
+      "articleSection": "monitors",
+      "wordCount": 2101,
+      "datePublished": "2026-12-23",
+      "image": "https://www.toolstep.top/images/guides/content-growth/17-refresh-vs-latency.svg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.toolstep.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://www.toolstep.top/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "60Hz vs 120Hz vs 144Hz Monitors",
+          "item": "https://www.toolstep.top/guides/60hz-vs-120hz-vs-144hz-monitors/"
+        }
+      ]
+    }
+  ]
+}

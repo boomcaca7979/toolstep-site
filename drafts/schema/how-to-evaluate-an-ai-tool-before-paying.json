@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.toolstep.top/guides/how-to-evaluate-an-ai-tool-before-paying/#article",
+      "headline": "How to Evaluate an AI Tool Before Paying for It",
+      "description": "Evaluate an AI tool before paying: build a test set from real work, measure pass rate and edit time, calculate total cost, and check data handling.",
+      "inLanguage": "en",
+      "creativeWorkStatus": "Published",
+      "dateCreated": "2026-12-23",
+      "author": {
+        "@type": "Organization",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.toolstep.top/guides/how-to-evaluate-an-ai-tool-before-paying/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "keywords": "AI tool evaluation, buying guide, Promptfoo, total cost of ownership, data privacy, vendor lock-in",
+      "articleSection": "ai-assistants",
+      "wordCount": 1564,
+      "datePublished": "2026-12-23",
+      "image": "https://www.toolstep.top/images/guides/content-growth/06-tool-evaluation.svg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.toolstep.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://www.toolstep.top/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Evaluate an AI Tool Before Paying for It",
+          "item": "https://www.toolstep.top/guides/how-to-evaluate-an-ai-tool-before-paying/"
+        }
+      ]
+    }
+  ]
+}

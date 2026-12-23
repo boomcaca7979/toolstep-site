@@ -1,0 +1,37 @@
+---
+// Dynamic public route for guides published from the private draft package.
+// Only articles present in the generated public manifest (already validated by
+// the shared publication gate) are emitted. With no published articles,
+// getStaticPaths returns [] and no route is built.
+import GuideLayout from '../../layouts/GuideLayout.astro';
+import { loadPublishedGuides } from '../../lib/publishing/public-guides.js';
+import { renderGuideMarkdown } from '../../lib/publishing/markdown.js';
+
+export function getStaticPaths() {
+  return loadPublishedGuides().map((article) => ({
+    params: { slug: article.slug },
+    props: { article },
+  }));
+}
+
+const { article } = Astro.props;
+const bodyHtml = renderGuideMarkdown(article.body, { skipFirstH1: true });
+const updated = article.dateModified ?? article.publishedAt;
+---
+
+<GuideLayout
+  title={article.seo.title}
+  description={article.seo.description}
+  headline={article.title}
+  canonicalPath={article.seo.canonicalPath}
+  published={article.publishedAt}
+  updated={updated}
+  lead={article.excerpt}
+  eyebrow={article.category}
+  authorName={article.author}
+  ogImage={article.imageUrl}
+  publishedSchema={article.schema}
+  robots={article.seo.robots}
+>
+  <div class="published-guide-body" set:html={bodyHtml} />
+</GuideLayout>

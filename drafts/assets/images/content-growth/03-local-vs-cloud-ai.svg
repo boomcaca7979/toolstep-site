@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="title desc">
+<title id="title">Local inference is not the whole product</title>
+<desc id="desc">Audit every data path around a "local AI" product.</desc>
+<rect width="1200" height="630" fill="#f8fafc"/>
+<rect x="0" y="0" width="1200" height="8" fill="#0f766e"/>
+<text x="60" y="66" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="800" fill="#0f172a">Local inference is not the whole product</text>
+<text x="60" y="100" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#475569">Audit every data path around a "local AI" product.</text>
+<rect x="60" y="168" width="252" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="168" width="252" height="8" rx="4" fill="#0f766e"/>
+<text x="78" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#0f172a">Local inference</text>
+<text x="78" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Prompt and weights</text>
+<text x="78" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">stay on your hardware</text>
+<text x="78" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Strongest architectural</text>
+<text x="78" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">privacy option</text>
+<path d="M 316 314 L 332 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 326 307 L 336 314 L 326 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="336" y="168" width="252" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="336" y="168" width="252" height="8" rx="4" fill="#0f766e"/>
+<text x="354" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#0f172a">Cloud features</text>
+<text x="354" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Optional sync, fallback,</text>
+<text x="354" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">web search, account</text>
+<text x="354" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">or licence checks</text>
+<text x="354" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">may send data</text>
+<path d="M 592 314 L 608 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 602 307 L 612 314 L 602 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="612" y="168" width="252" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="612" y="168" width="252" height="8" rx="4" fill="#0f766e"/>
+<text x="630" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#0f172a">Telemetry</text>
+<text x="630" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Analytics, diagnostics,</text>
+<text x="630" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">crash reports, update</text>
+<text x="630" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">checks can leave</text>
+<text x="630" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">the device</text>
+<path d="M 868 314 L 884 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 878 307 L 888 314 L 878 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="888" y="168" width="252" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="888" y="168" width="252" height="8" rx="4" fill="#0f766e"/>
+<text x="906" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#0f172a">Integrations</text>
+<text x="906" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Plugins and connectors</text>
+<text x="906" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">may forward data</text>
+<text x="906" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">to third-party</text>
+<text x="906" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">services</text>
+<text x="60" y="592" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#64748b">ToolStep · Content Growth 2026 · Original technical diagram · Draft</text>
+</svg>

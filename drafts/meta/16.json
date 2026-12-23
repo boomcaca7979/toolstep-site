@@ -1,0 +1,232 @@
+{
+  "id": "16",
+  "slug": "monitor-resolution-ppi-and-scaling",
+  "title": "Monitor Resolution, PPI, and Scaling",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "monitors",
+  "primaryKeyword": "monitor resolution ppi and scaling",
+  "secondaryKeywords": [
+    "how to calculate ppi",
+    "4k vs 5k monitor sharpness",
+    "monitor scaling 150%",
+    "27 inch 4k ppi"
+  ],
+  "searchIntent": "Explainer and buying intent: calculate PPI, choose a resolution, and set comfortable scaling on Windows or macOS.",
+  "tags": [
+    "monitor resolution",
+    "PPI",
+    "display scaling",
+    "4K monitor",
+    "5K monitor",
+    "pixel density"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "Monitor Resolution, PPI, and Scaling",
+    "description": "Learn how monitor resolution, PPI, and scaling relate, with the PPI formula, worked examples for common sizes, and Windows and macOS settings that work.",
+    "canonicalPath": "/guides/monitor-resolution-ppi-and-scaling/",
+    "robots": "index, follow",
+    "ogTitle": "Monitor Resolution, PPI, and Scaling",
+    "ogDescription": "Resolution is not sharpness. PPI and scaling decide how a monitor actually looks."
+  },
+  "faq": [
+    {
+      "question": "How do I calculate a monitor's PPI?",
+      "answer": "Divide the diagonal resolution in pixels by the diagonal screen size in inches. For example, a 27-inch 4K monitor has a diagonal of about 4405.8 pixels, so 4405.8 divided by 27 gives about 163 PPI."
+    },
+    {
+      "question": "Is a 27-inch 4K monitor sharp enough for text?",
+      "answer": "For many people, yes: at about 163 PPI it is noticeably sharper than a 27-inch 1440p monitor at about 109 PPI. Comfort still depends on viewing distance and scaling; use 150% scaling on Windows or a scaled \"looks like 2560 x 1440\" mode on macOS as a starting point, and judge the result at your real desk distance."
+    },
+    {
+      "question": "Does scaling reduce image quality?",
+      "answer": "Scaling changes how large the interface is drawn. When the scale divides the native resolution evenly, such as 200% on a 5120 x 2880 panel, pixels map exactly. Other scales still look good on high-PPI panels but involve resampling. \"Retina\" is a viewing-distance idea, not a universal PPI threshold."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Studio Display Technical Specifications",
+      "publisher": "Apple",
+      "url": "https://www.apple.com/studio-display/specs/",
+      "accessedOn": "2026-12-23",
+      "scope": "Studio Display resolution, pixel density, brightness, refresh rate, ports, and host charging"
+    },
+    {
+      "id": "S2",
+      "title": "Connect displays to your Mac",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/HT202780",
+      "accessedOn": "2026-12-23",
+      "scope": "Changing display resolution, refresh rate, and arrangement on macOS"
+    },
+    {
+      "id": "S3",
+      "title": "Change your screen resolution and layout in Windows",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows",
+      "accessedOn": "2026-12-23",
+      "scope": "Windows scale, resolution, orientation, and graphics driver guidance"
+    },
+    {
+      "id": "S4",
+      "title": "TS5 Thunderbolt 5 Dock",
+      "publisher": "CalDigit",
+      "url": "https://www.caldigit.com/thunderbolt-5-dock/",
+      "accessedOn": "2026-12-23",
+      "scope": "TS5 display support matrix by host, resolution, and DSC requirement"
+    },
+    {
+      "id": "S5",
+      "title": "Thunderbolt Technology overview",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 bandwidth, Bandwidth Boost, and dual 8K display support"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "display-spec",
+      "claim": "Apple Studio Display resolution and PPI",
+      "value": "Apple lists the 27-inch Studio Display with a 5120 x 2880 panel at 218 pixels per inch.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Apple Studio Display technical specifications; only the size, resolution, and PPI used in the article are recorded here"
+    },
+    {
+      "factType": "display-spec",
+      "claim": "PPI calculation check against a published value",
+      "value": "For a 27-inch 5120 x 2880 panel, the diagonal in pixels is sqrt(5120^2 + 2880^2) = 5874.4, and 5874.4 / 27 = 217.6 PPI, which rounds to Apple's published 218 PPI. The other PPI values in the table are calculated with the same formula from the stated size and resolution.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Calculated by ToolStep from panel dimensions; only the Studio Display value is vendor-published"
+    },
+    {
+      "factType": "os-compatibility",
+      "claim": "Changing display settings on macOS",
+      "value": "Apple states that System Settings > Displays can be used to change display resolution, choose a refresh rate, and arrange displays, and that some settings for non-Apple displays are only available through the display's built-in menu.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "macOS display settings"
+    },
+    {
+      "factType": "os-compatibility",
+      "claim": "Windows scale and resolution guidance",
+      "value": "Microsoft directs users to Settings > System > Display to choose Scale under Scale & layout and Display resolution, recommending the option marked (Recommended), and notes that unexpected resolution changes may require updating the graphics driver through Windows Update.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Windows 11 and Windows 10 display settings"
+    },
+    {
+      "factType": "display-spec",
+      "claim": "CalDigit TS5 display matrix limits",
+      "value": "CalDigit's TS5 display matrix lists single displays up to 8K 60Hz on capable hosts, says dual 5K requires Thunderbolt 4 displays or an Apple Studio Display, notes that 6K and 8K require DSC, and limits M1 to M4 Macs to 4K 60Hz over the dock's HDMI 2.0b port.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "CalDigit TS5 with the host models listed by the manufacturer"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "Thunderbolt 5 bandwidth and dual 8K support",
+      "value": "Intel states Thunderbolt 5 delivers 80 Gbps bidirectional bandwidth with Bandwidth Boost up to 120 Gbps for video-intensive use and supports dual 8K displays.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 specification; actual display support depends on host and dock"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/60hz-vs-120hz-vs-144hz-monitors/",
+        "anchor": "60Hz vs 120Hz vs 144Hz monitors",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Refresh rate is the other half of the bandwidth and smoothness question"
+      },
+      {
+        "target": "/guides/dual-monitor-dock-compatibility/",
+        "anchor": "dual monitor dock compatibility",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Resolution choices must fit the dock and host limits"
+      },
+      {
+        "target": "/guides/displaylink-vs-native-usb-c-display-output/",
+        "anchor": "DisplayLink vs native USB-C display output",
+        "type": "draft",
+        "status": "planned",
+        "reason": "High-resolution displays depend on the display path"
+      },
+      {
+        "target": "/guides/how-to-choose-a-usb-c-cable/",
+        "anchor": "how to choose a USB-C cable",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Video capability and bandwidth ratings matter for high-resolution monitors"
+      },
+      {
+        "target": "/best/best-4k-monitor/",
+        "anchor": "best 4K monitors",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup for the most common high-resolution tier"
+      },
+      {
+        "target": "/best/best-monitor-for-macbook/",
+        "anchor": "best monitor for MacBook",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Mac pairing advice where PPI and scaling matter"
+      },
+      {
+        "target": "/best/best-monitor-for-work/",
+        "anchor": "best monitors for work",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup"
+      },
+      {
+        "target": "/guides/external-monitor-setup/",
+        "anchor": "external monitor setup",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Setup steps after choosing a monitor"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "14",
+        "fromSlug": "displaylink-vs-native-usb-c-display-output",
+        "anchor": "monitor resolution, PPI, and scaling",
+        "reason": "Resolution choices affect bandwidth and scaling"
+      },
+      {
+        "fromId": "15",
+        "fromSlug": "dual-monitor-dock-compatibility",
+        "anchor": "monitor resolution, PPI, and scaling",
+        "reason": "Resolution and scaling affect bandwidth and readability"
+      },
+      {
+        "fromId": "17",
+        "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+        "anchor": "monitor resolution, PPI, and scaling",
+        "reason": "Refresh rate and resolution together determine bandwidth and sharpness"
+      }
+    ]
+  },
+  "excerpt": "PPI is resolution divided by diagonal size, but viewing distance and scaling decide comfort. Calculate PPI and choose a scale without treating Retina as a universal number.",
+  "featuredImage": "drafts/assets/images/content-growth/16-ppi-scaling.svg",
+  "featuredImageAlt": "Diagram relating monitor resolution, panel size, PPI, viewing distance, and operating-system scaling.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/16-ppi-scaling.svg"
+}

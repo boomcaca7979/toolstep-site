@@ -1,0 +1,253 @@
+{
+  "id": "11",
+  "slug": "usb-c-vs-thunderbolt-vs-usb4",
+  "title": "USB-C vs Thunderbolt vs USB4: What Each Label Actually Means",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "docks",
+  "primaryKeyword": "usb-c vs thunderbolt vs usb4",
+  "secondaryKeywords": [
+    "usb-c vs thunderbolt",
+    "thunderbolt vs usb4",
+    "usb4 explained",
+    "usb-c protocol difference"
+  ],
+  "searchIntent": "Explainer intent: separate connector, protocol, and certification across USB-C, Thunderbolt, and USB4.",
+  "tags": [
+    "USB-C",
+    "Thunderbolt 5",
+    "USB4",
+    "E-Marker",
+    "DisplayPort Alt Mode",
+    "cables"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "USB-C vs Thunderbolt vs USB4: What's the Difference? | ToolStep",
+    "description": "USB-C is a connector, USB4 a specification, Thunderbolt a certified implementation. Compare speeds, displays, PCIe, charging, and cable requirements.",
+    "canonicalPath": "/guides/usb-c-vs-thunderbolt-vs-usb4/",
+    "robots": "index, follow",
+    "ogTitle": "USB-C vs Thunderbolt vs USB4: What Each Label Actually Means",
+    "ogDescription": "Connector, specification, certification: why two identical USB-C ports can do completely different things."
+  },
+  "faq": [
+    {
+      "question": "Is USB-C the same as Thunderbolt?",
+      "answer": "No. USB-C is the physical connector. Thunderbolt is Intel's certified implementation that uses the USB-C connector. A USB-C port may support Thunderbolt, USB4, USB 3.2, or only USB 2.0 — the connector shape does not tell you which."
+    },
+    {
+      "question": "Is USB4 faster than Thunderbolt 4?",
+      "answer": "Not necessarily. Thunderbolt 4 is 40 Gbps with mandatory minimums. USB4 defines up to 80 Gbps in its newer version, but USB4 features are optional and many USB4 ports are 20 or 40 Gbps designs. Check the rated speed of the specific device."
+    },
+    {
+      "question": "Why does my USB-C cable not drive a monitor?",
+      "answer": "Because charging, data, and video are separate capabilities. A cable rated only for charging may support USB 2.0 data and no video at all. You need a cable rated for DisplayPort Alt Mode or Thunderbolt, and a port that supports video output."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Thunderbolt Technology overview",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 3/4/5 specifications, USB4 comparison table, certification, and OS support"
+    },
+    {
+      "id": "S2",
+      "title": "USB4",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/usb4",
+      "accessedOn": "2026-12-23",
+      "scope": "USB4 specification overview, data rates, protocol tunneling, and backward compatibility"
+    },
+    {
+      "id": "S3",
+      "title": "Cables and Connectors",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/cable_connector",
+      "accessedOn": "2026-12-23",
+      "scope": "USB-IF cable certification, power labelling requirements, and E-Marker testing references"
+    },
+    {
+      "id": "S4",
+      "title": "E-Marker Testing Methodology",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/sites/default/files/E-Marker_Testing_Rev1.2.pdf",
+      "accessedOn": "2026-12-23",
+      "scope": "When USB-C to USB-C cable assemblies require an E-Marker"
+    },
+    {
+      "id": "S5",
+      "title": "About the Apple Thunderbolt 5 Pro Cable",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/118204",
+      "accessedOn": "2026-12-23",
+      "scope": "Data rates and charging for the Thunderbolt 5 Pro and Thunderbolt 4 Pro cables"
+    },
+    {
+      "id": "S6",
+      "title": "About the Apple Thunderbolt 3 (USB-C) Cable",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/111750",
+      "accessedOn": "2026-12-23",
+      "scope": "Data rates, video support, and charging for the Thunderbolt 3 cable versus a USB-C charging cable"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "Thunderbolt 5 specifications",
+      "value": "Up to 80 Gbps bidirectional; Bandwidth Boost up to 120 Gbps (120 Gbps transmit, 40 Gbps receive); charging up to 240W with at least 140W on one computer port; dual 8K display support; PCIe Gen 4 at 64 Gbps; USB4 v2, DisplayPort 2.1, and USB4 compliance; mandatory certification and Intel VT-d DMA protection; up to five daisy-chained accessories.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Intel Thunderbolt 5 specification overview; actual performance depends on the certified host, dock, and cable"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "USB4 is a family of speed grades and features are not all mandatory",
+      "value": "USB4 Version 1.0 defines 20 Gbps and 40 Gbps operation; USB4 Version 2.0 raises the ceiling to 80 Gbps, with an optional asymmetric mode for video-intensive workloads. Features such as PCIe tunneling and specific display modes are capability-dependent, and USB-IF certification is not mandatory. Intel lists the USB4 minimum PC speed at 20 Gbps.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "USB-IF USB4 specification and Intel comparison; verify the exact generation, rated speed, and features of each device"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "USB-C to USB-C cables must carry a 60W or 240W power label",
+      "value": "The USB-IF's cable program requires all USB-C to USB-C cables to be labelled with a 60W or 240W power rating.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "USB-IF cable program labelling requirement; the article summarizes the requirement without the logo details"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "E-Marker requirement and exception",
+      "value": "The USB-IF E-Marker testing methodology states that USB-C to USB-C cable assemblies are required to implement an E-Marker with the exception of USB 2.0-only USB-C to USB-C cables rated at 3A.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "USB Type-C cable assemblies; the E-Marker reports cable capabilities to the host during USB PD negotiation"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "Apple Thunderbolt 5 Pro cable ratings",
+      "value": "Apple's Thunderbolt 5 Pro cable lists support for up to 120 Gbps Thunderbolt 5 data, 80 Gbps Thunderbolt 4/3 and USB4 data, 10 Gbps USB 3.2 Gen 2 data, and up to 240W charging.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "Apple Thunderbolt 5 Pro cable page; only the ratings stated in the article are recorded"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "Apple Thunderbolt 3 cable rating and charging-cable limitation",
+      "value": "Apple's Thunderbolt 3 cable is rated to 40 Gbps; the article also notes that a charging cable limited to 480 Mbps data and no video will not drive a display.",
+      "sourceId": "S6",
+      "verifiedOn": "2026-12-23",
+      "scope": "Apple cable documentation as summarized in the article; the article does not repeat every rating from the source"
+    },
+    {
+      "factType": "os-compatibility",
+      "claim": "Thunderbolt 5 operating system support",
+      "value": "Intel states Thunderbolt 5 is supported on PCs with Windows 11 version 23H2 and later and Linux kernel 6.7 and later; Thunderbolt 4 has a broader installed base across Windows, Mac, Linux, and ChromeOS.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Intel PC statement; Mac support depends on Apple hardware and macOS"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/how-to-choose-a-usb-c-cable/",
+        "anchor": "how to choose a USB-C cable",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Cable ratings are half of the link"
+      },
+      {
+        "target": "/guides/usb-c-hub-vs-docking-station-vs-kvm-switch/",
+        "anchor": "USB-C hub vs docking station vs KVM switch",
+        "type": "draft",
+        "status": "planned",
+        "reason": "How hubs and docks use these ports"
+      },
+      {
+        "target": "/guides/displaylink-vs-native-usb-c-display-output/",
+        "anchor": "DisplayLink vs native USB-C display output",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Video output alternatives when the port lacks native DisplayPort"
+      },
+      {
+        "target": "/guides/dual-monitor-dock-compatibility/",
+        "anchor": "dual monitor dock compatibility",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Bandwidth and port limits for two displays"
+      },
+      {
+        "target": "/reviews/best-usbc-dock-macbook/",
+        "anchor": "best USB-C docks for MacBook",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Dock product roundup"
+      },
+      {
+        "target": "/reviews/caldigit-ts4-vs-satechi-thunderbolt-4-dock/",
+        "anchor": "CalDigit TS4 vs Satechi Thunderbolt 4 dock",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Thunderbolt 4 dock comparison"
+      },
+      {
+        "target": "/best/best-thunderbolt-4-dock/",
+        "anchor": "best Thunderbolt 4 docks",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Thunderbolt dock roundup"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "12",
+        "fromSlug": "how-to-choose-a-usb-c-cable",
+        "anchor": "USB-C vs Thunderbolt vs USB4",
+        "reason": "Port and protocol background behind cable ratings"
+      },
+      {
+        "fromId": "13",
+        "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+        "anchor": "USB-C vs Thunderbolt vs USB4",
+        "reason": "Protocol background for dock host connections"
+      },
+      {
+        "fromId": "14",
+        "fromSlug": "displaylink-vs-native-usb-c-display-output",
+        "anchor": "USB-C vs Thunderbolt vs USB4",
+        "reason": "Native video paths are defined by these port standards"
+      },
+      {
+        "fromId": "15",
+        "fromSlug": "dual-monitor-dock-compatibility",
+        "anchor": "USB-C vs Thunderbolt vs USB4",
+        "reason": "Host port capabilities are the first compatibility check"
+      },
+      {
+        "fromId": "17",
+        "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+        "anchor": "USB-C vs Thunderbolt vs USB4",
+        "reason": "Port bandwidth determines available refresh rates"
+      }
+    ]
+  },
+  "excerpt": "USB-C is a connector, USB4 is a specification, and Thunderbolt is a certified implementation. Read the labels and the cable rating together.",
+  "featuredImage": "drafts/assets/images/content-growth/11-usb-c-layers.svg",
+  "featuredImageAlt": "Diagram separating the USB-C connector, the USB4 specification, and Thunderbolt certification.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/11-usb-c-layers.svg"
+}

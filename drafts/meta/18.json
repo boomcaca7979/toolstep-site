@@ -1,0 +1,255 @@
+{
+  "id": "18",
+  "slug": "mechanical-keyboard-sizes",
+  "title": "Mechanical Keyboard Sizes",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "keyboards",
+  "primaryKeyword": "mechanical keyboard sizes",
+  "secondaryKeywords": [
+    "tkl vs 75%",
+    "65% vs 60% keyboard",
+    "keyboard size comparison",
+    "96% vs 100% keyboard"
+  ],
+  "searchIntent": "Comparison and buying intent: choose a keyboard layout by key count, navigation keys, numpad, and desk space.",
+  "tags": [
+    "mechanical keyboard",
+    "keyboard sizes",
+    "TKL",
+    "75% keyboard",
+    "65% keyboard",
+    "60% keyboard",
+    "keyboard layout"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "Mechanical Keyboard Sizes: 100% to 60% Compared",
+    "description": "Compare mechanical keyboard sizes from 100% to 40%: key counts, arrow keys, function row, numpad, and which layout fits work, coding, gaming, and travel.",
+    "canonicalPath": "/guides/mechanical-keyboard-sizes/",
+    "robots": "index, follow",
+    "ogTitle": "Mechanical Keyboard Sizes: 100% to 60% Compared",
+    "ogDescription": "What 96%, TKL, 75%, 65%, and 60% actually keep, and what they move to an Fn layer."
+  },
+  "faq": [
+    {
+      "question": "What is the difference between TKL and 75%?",
+      "answer": "TKL (80%) removes only the numpad and keeps the function row, arrows, and navigation cluster in their familiar positions. A 75% keeps the function row and arrows but compresses the navigation cluster and removes the gaps between key blocks, making the case smaller."
+    },
+    {
+      "question": "Is 65% or 60% better for programming?",
+      "answer": "65% keeps dedicated arrow keys, which helps when editing code, while 60% moves arrows and function keys to an Fn layer. Programmers who use F-keys and arrows constantly usually prefer 75% or TKL; those who remap layers often prefer 65% or 60%."
+    },
+    {
+      "question": "Do all 75% keyboards have the same number of keys?",
+      "answer": "No. Keychron's own 75% models differ: the K2, K3, K2 Pro, K3 Pro, and S1 list 84 keys, while the V1 lists 82. Other brands vary too, depending on whether they keep Delete, Page Up, Page Down, or add a knob. Check the layout diagram and key count of the specific model."
+    },
+    {
+      "question": "Is the Keychron K14 a 65% or 70% keyboard?",
+      "answer": "Keychron's own references are inconsistent: its comparison table lists the K14 as a 65% 72-key keyboard, while its dedicated product page and layout guide describe it as a 70% layout. Verify the physical layout and key count rather than relying on the percentage label alone."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Keychron Keyboards Buying Guide",
+      "publisher": "Keychron",
+      "url": "https://www.keychron.com/blogs/news/keychron-keyboards-buying-guide",
+      "accessedOn": "2026-12-23",
+      "scope": "Comparison table of 100%, 96%, 80%, 75%, 65%, and 60% layouts and which key groups they keep"
+    },
+    {
+      "id": "S2",
+      "title": "鍵盤尺寸怎麼選？60%、65%、75%、80%、96%、100% 鍵盤差異完整指南",
+      "publisher": "Keychron Taiwan",
+      "url": "https://keychron.com.tw/blogs/news/keyboard-size-guide",
+      "accessedOn": "2026-12-23",
+      "scope": "Keyboard layout categories, feature differences, and statement that percentages are not strict size ratios"
+    },
+    {
+      "id": "S3",
+      "title": "How Many Keys Are on Each Keyboard Size?",
+      "publisher": "Mechanical Keyboard",
+      "url": "https://mechanicalkeyboard.net/keyboard-key-count-by-size/",
+      "accessedOn": "2026-12-23",
+      "scope": "Typical ANSI key counts by keyboard size and ISO key-count variation (secondary reference)"
+    },
+    {
+      "id": "S4",
+      "title": "Differences among Keychron keyboards",
+      "publisher": "Keychron",
+      "url": "https://www.keychron.com/blogs/news/difference-among-keychron-keyboards",
+      "accessedOn": "2026-12-23",
+      "scope": "Manufacturer comparison table listing model-specific layout and key counts for K, Q, V, and other Keychron models"
+    },
+    {
+      "id": "S5",
+      "title": "Keychron Keyboard Buying Guide (Keychron Austria)",
+      "publisher": "Keychron Austria",
+      "url": "https://www.keychron.at/en/blogs/news/keychron-keyboard-buying-guide",
+      "accessedOn": "2026-12-23",
+      "scope": "Keychron's size guide table with representative key counts for 100%, 96%, 80%, 75%, 70%, 65%, 60%, and 40% layouts"
+    },
+    {
+      "id": "S6",
+      "title": "Keychron K14 Wireless Mechanical Keyboard",
+      "publisher": "Keychron",
+      "url": "https://www.keychron.com/products/keychron-k14-wireless-mechanical-keyboard",
+      "accessedOn": "2026-12-23",
+      "scope": "Dedicated K14 product page; product description and layout label"
+    },
+    {
+      "id": "S7",
+      "title": "Keychron Keyboard Layout (Text version)",
+      "publisher": "Keychron",
+      "url": "https://www.keychron.com/pages/keychron-keyboard-layout-text-version",
+      "accessedOn": "2026-12-23",
+      "scope": "Keychron layout guide; model layout labels including K14"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "model-capability",
+      "claim": "Key groups kept by each keyboard size",
+      "value": "Keychron's comparison table lists 100% and 96% as keeping number keys, arrow keys, function keys, editing keys, and a number pad; 80% as keeping the first four but not the number pad; 75% as keeping number keys, arrow keys, and function keys, some editing keys, and no number pad; 65% as keeping number keys and arrow keys with function and editing keys on combination keys; and 60% as keeping number keys with arrow, function, and editing keys on combination keys.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Keychron's layout comparison; other brands may arrange keys differently"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Keyboard size percentages are shorthand, not exact dimensions",
+      "value": "Keychron states that the 60%, 65%, 75%, 80%, 96%, and 100% labels are common layout categories that describe which keys are kept and how tightly they are arranged, not strict size or area ratios, and that brands and models can differ in key count, right-side key arrangement, and case width.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "Keyboard market naming conventions"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "Typical ANSI key counts by size",
+      "value": "Typical ANSI key counts are 104 for full-size, about 96 to 104 (most commonly 100) for 96%, 87 for TKL, 81 to 84 for 75%, 66 to 68 for 65%, 61 to 64 for 60%, and 41 to 47 for 40%; ISO layouts add a key near Enter.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Typical counts from a secondary reference; individual models vary and Keychron's guide lists a 40% example at 52 keys"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "Keychron model-specific key counts in its comparison table",
+      "value": "Keychron's model comparison table lists the K1, K8, K8 Pro, and C1 at 87 keys; K2, K3, K2 Pro, K3 Pro, and S1 at 84 keys; K4 and Q5 at 100 keys; K5, K10, Q6, and C2 at 104 keys; K6, K7, and K6 Pro at 68 keys; K12 and Q4 at 61 keys; K14 at 65% with 72 keys; Q65 at 73 keys; Q60 at 60 keys; V1 at 75% with 82 keys; and V7 and Q7 at 72 keys.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "Keychron comparison page as of 2026-12-23; the comparison table labels K14 as 65% with 72 keys, while Keychron's product page and layout guide describe it as a 70% layout (separate fact entries)"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "Keychron size-guide representative key counts",
+      "value": "Keychron's buying guide lists representative counts of 104 keys for 100%, 100 for 96%, 87 for 80%, 84 for 75%, 72 for 70%, 68 for 65%, 61 for 60%, and 52 for 40%.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "Representative counts from Keychron's guide; the secondary reference at S3 lists a different 40% range (41 to 47)"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Keychron K14 product page describes a 70% layout",
+      "value": "Keychron's dedicated K14 product page describes the K14 as a 70% layout, including an 'Innovative 70% Layout' description.",
+      "sourceId": "S6",
+      "verifiedOn": "2026-12-23",
+      "scope": "Keychron K14 product page; layout label only; physical layout and key count should be verified"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Keychron layout guide labels the K14 as a 70% layout",
+      "value": "Keychron's 'Keychron Keyboard Layout (Text version)' guide labels the K14 as 'K14 (70% Layout)'.",
+      "sourceId": "S7",
+      "verifiedOn": "2026-12-23",
+      "scope": "Keychron layout guide; layout label only"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/linear-vs-tactile-vs-clicky-keyboard-switches/",
+        "anchor": "linear vs tactile vs clicky keyboard switches",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Size is only half the decision; switch feel is the other half"
+      },
+      {
+        "target": "/guides/mouse-dpi-vs-polling-rate-vs-sensor/",
+        "anchor": "mouse DPI vs polling rate vs sensor",
+        "type": "draft",
+        "status": "planned",
+        "reason": "A smaller keyboard frees desk space for mouse movement"
+      },
+      {
+        "target": "/reviews/best-mechanical-keyboards-2026/",
+        "anchor": "best mechanical keyboards of 2026",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup across sizes"
+      },
+      {
+        "target": "/best/best-tkl-keyboard/",
+        "anchor": "best TKL keyboards",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup for 80% layouts"
+      },
+      {
+        "target": "/reviews/keychron-k8-review/",
+        "anchor": "Keychron K8 review",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Example of a TKL model"
+      },
+      {
+        "target": "/reviews/keychron-k8-vs-keychron-q1/",
+        "anchor": "Keychron K8 vs Keychron Q1",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Compares a TKL and a 75% keyboard"
+      },
+      {
+        "target": "/best/best-mechanical-keyboard/",
+        "anchor": "best mechanical keyboard picks",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup"
+      },
+      {
+        "target": "/reviews/best-office-mechanical-keyboard/",
+        "anchor": "best office mechanical keyboards",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Quiet layouts for shared offices"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "19",
+        "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+        "anchor": "mechanical keyboard sizes",
+        "reason": "Layout size and switch type are the two main keyboard decisions"
+      },
+      {
+        "fromId": "20",
+        "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+        "anchor": "mechanical keyboard sizes",
+        "reason": "Desk space freed by a smaller keyboard changes mouse setup"
+      }
+    ]
+  },
+  "excerpt": "Keyboard sizes are layout families, not exact dimensions. Compare key groups, typical key counts, and trade-offs from 100% to 40%.",
+  "featuredImage": "drafts/assets/images/content-growth/18-keyboard-layouts.svg",
+  "featuredImageAlt": "Diagram comparing 100%, 80%, 75%, 65%, and 60% keyboard layouts and the key groups each keeps.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/18-keyboard-layouts.svg"
+}

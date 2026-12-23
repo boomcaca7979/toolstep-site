@@ -1,0 +1,348 @@
+{
+  "id": "15",
+  "slug": "dual-monitor-dock-compatibility",
+  "title": "Dual Monitor Dock Compatibility",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "docks",
+  "primaryKeyword": "dual monitor dock compatibility",
+  "secondaryKeywords": [
+    "dual monitor dock setup",
+    "why only one monitor works with dock",
+    "dock display compatibility check",
+    "dual monitor dock mac"
+  ],
+  "searchIntent": "Troubleshooting and buying intent: run a step-by-step compatibility check across host, dock, cable, monitors, and OS.",
+  "tags": [
+    "dual monitor",
+    "docking station",
+    "Thunderbolt",
+    "USB-C",
+    "display compatibility",
+    "macOS",
+    "Windows"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "Dual Monitor Dock Compatibility: Step-by-Step Check",
+    "description": "A practical compatibility check for dual-monitor docks: host port, display limits, dock matrix, cable, bandwidth, and the settings to verify on Windows and Mac.",
+    "canonicalPath": "/guides/dual-monitor-dock-compatibility/",
+    "robots": "index, follow",
+    "ogTitle": "Dual Monitor Dock Compatibility: Step-by-Step Check",
+    "ogDescription": "Why dual-monitor docks fail and how to check every link in the chain before you buy."
+  },
+  "faq": [
+    {
+      "question": "Why does my dual-monitor dock only show one display?",
+      "answer": "The most common causes are a host that does not support two external displays, a cable without video capability, or a dock that pairs its dual-display mode with specific output ports. Check the laptop's display limit, the cable rating, and the dock's display matrix in that order."
+    },
+    {
+      "question": "Can any USB-C dock run two monitors?",
+      "answer": "No. The laptop's USB-C port must support DisplayPort Alt Mode, Thunderbolt, or USB4 for native video, or the dock must use DisplayLink to send the image as data. Even then, the dock's chip and the host's display limit set the maximum number of screens."
+    },
+    {
+      "question": "Why is my second 4K monitor stuck at 30Hz?",
+      "answer": "Start with the dock's per-port display matrix and the host's supported modes, then check the link as a whole: is the port limited when both displays are active, is the host sending a reduced mode, are colour depth and chroma subsampling pushing the stream over the available bandwidth, is DSC supported at both ends, and is the cable rated for the mode? An HDMI 2.0b port is not automatically a 30Hz port: HDMI 2.0-generation links are specified for 4K at 50/60Hz, so the \"2.0b\" label alone does not explain 30Hz."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "TS5 Thunderbolt 5 Dock",
+      "publisher": "CalDigit",
+      "url": "https://www.caldigit.com/thunderbolt-5-dock/",
+      "accessedOn": "2026-12-23",
+      "scope": "TS5 system requirements, host power, and display support matrix by host model"
+    },
+    {
+      "id": "S2",
+      "title": "Connect displays to your Mac",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/HT202780",
+      "accessedOn": "2026-12-23",
+      "scope": "How Macs connect external displays and what determines the number of supported displays"
+    },
+    {
+      "id": "S3",
+      "title": "Thunderbolt Technology overview",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 bandwidth, Bandwidth Boost, and dual 8K display support"
+    },
+    {
+      "id": "S4",
+      "title": "USB4",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/usb4",
+      "accessedOn": "2026-12-23",
+      "scope": "USB4 data rates and backward compatibility"
+    },
+    {
+      "id": "S5",
+      "title": "Cables and Connectors",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/cable_connector",
+      "accessedOn": "2026-12-23",
+      "scope": "USB-IF cable certification and 60W/240W power labelling requirements"
+    },
+    {
+      "id": "S6",
+      "title": "E-Marker Testing Methodology",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/sites/default/files/E-Marker_Testing_Rev1.2.pdf",
+      "accessedOn": "2026-12-23",
+      "scope": "When USB-C to USB-C cable assemblies require an E-Marker"
+    },
+    {
+      "id": "S7",
+      "title": "About the Apple Thunderbolt 5 Pro Cable",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/118204",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 Pro and Thunderbolt 4 Pro cable ratings"
+    },
+    {
+      "id": "S8",
+      "title": "Use USB-C cables with your Mac",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/guide/mac-help/mchl447b9239/mac",
+      "accessedOn": "2026-12-23",
+      "scope": "Which cables can be used with Thunderbolt and USB-C ports on a Mac"
+    },
+    {
+      "id": "S9",
+      "title": "Change your screen resolution and layout in Windows",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows",
+      "accessedOn": "2026-12-23",
+      "scope": "Windows display, scale, resolution, orientation, and graphics driver guidance"
+    },
+    {
+      "id": "S10",
+      "title": "HDMI Forum releases version 2.0 of the HDMI specification",
+      "publisher": "HDMI Forum",
+      "url": "https://www.hdmi.org/press/bodydetails/24",
+      "accessedOn": "2026-12-23",
+      "scope": "HDMI 2.0 bandwidth (up to 18 Gbps) and 4K at 50/60Hz support"
+    },
+    {
+      "id": "S11",
+      "title": "Specification notices: HDMI 2.0b and HLG",
+      "publisher": "HDMI Forum",
+      "url": "https://hdmiforum.org/specifications/notices/",
+      "accessedOn": "2026-12-23",
+      "scope": "HDMI 2.0b HDR transport, including the extension to HLG under the existing HDMI 2.0b specification"
+    },
+    {
+      "id": "S12",
+      "title": "HDMI v1.0 20th Anniversary",
+      "publisher": "HDMI Forum",
+      "url": "https://hdmi.org/blog/detail/151",
+      "accessedOn": "2026-12-23",
+      "scope": "HDMI 2.1 introduction at 48 Gbps and 8K at 60fps; feature list including DSC and VRR"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "display-spec",
+      "claim": "CalDigit TS5 display matrix and requirements",
+      "value": "CalDigit states the TS5 requires macOS 15 or newer with Thunderbolt 3 or newer on Mac and Windows 11 or newer with Thunderbolt 4 or newer, Intel 12th Gen or newer, and Thunderbolt NVM firmware 43.3 or newer on Windows; its display matrix says single displays reach up to 8K 60Hz on capable hosts, dual 5K requires Thunderbolt 4 displays or an Apple Studio Display, 6K and 8K require DSC, M1 to M4 Macs are limited to 4K 60Hz over HDMI 2.0b, triple displays require M5 Pro or M5 Max Macs or a Thunderbolt 5 Windows host, and an M5 Max can drive four displays.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "CalDigit TS5 with the host models listed by the manufacturer"
+    },
+    {
+      "factType": "display-spec",
+      "claim": "Mac external display limit depends on the model and displays",
+      "value": "Apple states that the number of external displays a Mac can use at the same time depends on the Mac model and on each display's resolution and refresh rate.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "Mac computers; the dock does not raise the host limit"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "Thunderbolt 5 bandwidth and dual 8K support",
+      "value": "Intel states Thunderbolt 5 delivers 80 Gbps bidirectional bandwidth with Bandwidth Boost up to 120 Gbps for video-intensive use and supports dual 8K displays.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 specification; actual display support depends on host and dock"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "USB4 data rates",
+      "value": "USB4 defines 20 Gbps and 40 Gbps operation, with USB4 Version 2.0 adding up to 80 Gbps.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "USB4 data-speed tiers as summarized in the article"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "E-Marker requirement and USB 2.0 exception",
+      "value": "The USB-IF E-Marker testing methodology requires an E-Marker in USB-C to USB-C cable assemblies except USB 2.0-only cables rated at 3A.",
+      "sourceId": "S6",
+      "verifiedOn": "2026-12-23",
+      "scope": "USB Type-C cable assemblies; the E-Marker reports current, voltage, data speed, and vendor data"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "Apple Thunderbolt 5 Pro cable ratings",
+      "value": "Apple states the Thunderbolt 5 Pro cable supports up to 120 Gbps Thunderbolt 5 data, 80 Gbps Thunderbolt 4/3 and USB4 data, and up to 240W charging.",
+      "sourceId": "S7",
+      "verifiedOn": "2026-12-23",
+      "scope": "Apple Thunderbolt 5 Pro cable page as summarized in the article; the article omits the USB 3.2 Gen 2 rating"
+    },
+    {
+      "factType": "os-compatibility",
+      "claim": "Mac port and cable compatibility",
+      "value": "Apple's Mac guide states that Thunderbolt 3, Thunderbolt/USB 4, Thunderbolt 4, and Thunderbolt 5 ports accept Thunderbolt 3 (USB-C) and USB-C cables, while USB-C ports accept USB-C cables.",
+      "sourceId": "S8",
+      "verifiedOn": "2026-12-23",
+      "scope": "Mac computers with USB-C or Thunderbolt ports; capabilities depend on the port and cable"
+    },
+    {
+      "factType": "os-compatibility",
+      "claim": "Windows display settings guidance",
+      "value": "Microsoft's Windows display guide directs users to Settings > System > Display to select each display, choose the recommended scale and resolution, and change display orientation, and notes that unexpected resolution changes may require updating the graphics driver through Windows Update.",
+      "sourceId": "S9",
+      "verifiedOn": "2026-12-23",
+      "scope": "Windows 11 and Windows 10 display settings"
+    },
+    {
+      "factType": "display-spec",
+      "claim": "HDMI 2.0 link bandwidth and 4K support",
+      "value": "The HDMI Forum states HDMI 2.0 raises bandwidth to up to 18 Gbps and supports 4K at 50/60Hz (2160p).",
+      "sourceId": "S10",
+      "verifiedOn": "2026-12-23",
+      "scope": "HDMI 2.0 specification; actual modes depend on the source, sink, cable, and mode settings"
+    },
+    {
+      "factType": "display-spec",
+      "claim": "HDMI 2.0b HLG support",
+      "value": "HDMI 2.0b is a revision of HDMI 2.0 that the HDMI Forum says can carry HLG HDR.",
+      "sourceId": "S11",
+      "verifiedOn": "2026-12-23",
+      "scope": "HDMI Forum notices as summarized in the article"
+    },
+    {
+      "factType": "display-spec",
+      "claim": "HDMI 2.1 bandwidth, DSC, and 4K120 support",
+      "value": "HDMI 2.1 is specified at 48 Gbps and includes DSC among its features; the article notes it adds 4K at 120Hz over HDMI.",
+      "sourceId": "S12",
+      "verifiedOn": "2026-12-23",
+      "scope": "HDMI Forum HDMI 2.1 information as summarized in the article"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/displaylink-vs-native-usb-c-display-output/",
+        "anchor": "DisplayLink vs native USB-C display output",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Explains the driver-dependent display path some docks use"
+      },
+      {
+        "target": "/guides/usb-c-vs-thunderbolt-vs-usb4/",
+        "anchor": "USB-C vs Thunderbolt vs USB4",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Host port capabilities are the first compatibility check"
+      },
+      {
+        "target": "/guides/how-to-choose-a-usb-c-cable/",
+        "anchor": "how to choose a USB-C cable",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Cable ratings are a common cause of missing displays"
+      },
+      {
+        "target": "/guides/usb-c-hub-vs-docking-station-vs-kvm-switch/",
+        "anchor": "USB-C hub vs docking station vs KVM switch",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Choosing the right device class before checking compatibility"
+      },
+      {
+        "target": "/guides/monitor-resolution-ppi-and-scaling/",
+        "anchor": "monitor resolution, PPI, and scaling",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Resolution and scaling affect bandwidth and readability"
+      },
+      {
+        "target": "/guides/60hz-vs-120hz-vs-144hz-monitors/",
+        "anchor": "60Hz vs 120Hz vs 144Hz monitors",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Refresh rate choices affect dock bandwidth"
+      },
+      {
+        "target": "/reviews/best-usbc-dock-macbook/",
+        "anchor": "best USB-C docks for MacBook",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Dock roundup with Mac display limits"
+      },
+      {
+        "target": "/best/best-monitor-for-macbook/",
+        "anchor": "best monitor for MacBook",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Monitor pairing for Mac docks"
+      },
+      {
+        "target": "/guides/external-monitor-setup/",
+        "anchor": "external monitor setup",
+        "type": "existing",
+        "status": "planned",
+        "reason": "General setup steps after compatibility is confirmed"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "11",
+        "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+        "anchor": "dual monitor dock compatibility",
+        "reason": "Bandwidth and port limits for two displays"
+      },
+      {
+        "fromId": "13",
+        "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+        "anchor": "dual monitor dock compatibility",
+        "reason": "Step-by-step compatibility check for multi-display docks"
+      },
+      {
+        "fromId": "14",
+        "fromSlug": "displaylink-vs-native-usb-c-display-output",
+        "anchor": "dual monitor dock compatibility",
+        "reason": "Compatibility check for multi-display setups"
+      },
+      {
+        "fromId": "16",
+        "fromSlug": "monitor-resolution-ppi-and-scaling",
+        "anchor": "dual monitor dock compatibility",
+        "reason": "Resolution choices must fit the dock and host limits"
+      },
+      {
+        "fromId": "17",
+        "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+        "anchor": "dual monitor dock compatibility",
+        "reason": "High-refresh displays depend on dock and host limits"
+      }
+    ]
+  },
+  "excerpt": "A dual-monitor dock works only when host port, host display limit, dock matrix, cable, monitors, and OS settings all line up. Run the six-step check before buying.",
+  "featuredImage": "drafts/assets/images/content-growth/15-dual-monitor-chain.svg",
+  "featuredImageAlt": "Diagram of the five-link chain for dual-monitor dock compatibility: host port, host display limit, dock, cable, and monitor or OS.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/15-dual-monitor-chain.svg"
+}

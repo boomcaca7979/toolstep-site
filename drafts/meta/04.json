@@ -1,0 +1,280 @@
+{
+  "id": "04",
+  "slug": "how-to-choose-an-ai-model",
+  "title": "How to Choose an AI Model in 2026",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "ai-assistants",
+  "primaryKeyword": "how to choose an ai model",
+  "secondaryKeywords": [
+    "choosing an llm for an app",
+    "ai model comparison",
+    "llm cost vs capability",
+    "ai model selection criteria"
+  ],
+  "searchIntent": "Buying/selection intent: pick a model based on task, cost, context, latency, and lock-in.",
+  "tags": [
+    "AI model selection",
+    "LLM comparison",
+    "context window",
+    "API pricing",
+    "rate limits",
+    "open-weight models"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "How to Choose an AI Model in 2026 | ToolStep",
+    "description": "A practical framework for choosing an AI model: classify the task, test on your own cases, and compare context, cost, rate limits, licence, and data policy.",
+    "canonicalPath": "/guides/how-to-choose-an-ai-model/",
+    "robots": "index, follow",
+    "ogTitle": "How to Choose an AI Model in 2026",
+    "ogDescription": "Six steps to pick a model: task, evaluation set, constraints, bake-off, fallback, and migration plan."
+  },
+  "faq": [
+    {
+      "question": "Should I choose the most capable model available?",
+      "answer": "Usually not by default. Choose the cheapest model that clears your quality bar on your own evaluation set with some margin, and keep a stronger model as a fallback. Capability you do not need is cost and latency you pay on every request."
+    },
+    {
+      "question": "Is a subscription plan or an API cheaper?",
+      "answer": "Neither is universally cheaper. Calculate both with your own monthly volume: subscription total = seats × plan fee + expected overage + operations time; API total = (input tokens × input rate + output tokens × output rate) × volume + engineering time. Divide each by acceptable answers per month and re-run at low, expected, and peak volume using current official pricing pages."
+    },
+    {
+      "question": "How often should I re-evaluate a model choice?",
+      "answer": "Whenever a model version changes, a provider changes pricing or rate limits, or your task mix shifts. Keep prompts and evaluation cases in your own repository so re-running the comparison is a routine job rather than a project."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Models overview",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "accessedOn": "2026-12-23",
+      "scope": "Current Claude model families, capabilities, and context windows"
+    },
+    {
+      "id": "S2",
+      "title": "API pricing",
+      "publisher": "OpenAI",
+      "url": "https://platform.openai.com/docs/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Per-token pricing, cached input discounts, and batch pricing"
+    },
+    {
+      "id": "S3",
+      "title": "Pricing",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Per-million-token pricing, batch pricing, and prompt-caching multipliers"
+    },
+    {
+      "id": "S4",
+      "title": "Gemini API pricing",
+      "publisher": "Google",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Gemini API paid-tier rates and free-tier limits"
+    },
+    {
+      "id": "S5",
+      "title": "Pricing",
+      "publisher": "Grok",
+      "url": "https://grok.com/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Consumer plan tiers and separate billing for third-party models"
+    },
+    {
+      "id": "S6",
+      "title": "Deprecations",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "accessedOn": "2026-12-23",
+      "scope": "Published retirement dates for endpoints and hosted tools"
+    },
+    {
+      "id": "S7",
+      "title": "Context windows",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "accessedOn": "2026-12-23",
+      "scope": "How context windows are counted and how cached prefixes are accounted for"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "price",
+      "claim": "OpenAI API pricing structure",
+      "value": "OpenAI's API pricing page lists per-token rates and cached-input discounts; the article notes that batch discounts and prompt caching lower the bill for predictable workloads.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI API pricing page as referenced in the article; the article does not quote a specific batch discount percentage"
+    },
+    {
+      "factType": "price",
+      "claim": "Anthropic publishes an API pricing page",
+      "value": "Anthropic's pricing page is cited for current API rates; the article advises checking official provider pricing pages because line-ups and rates move.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Anthropic pricing page as referenced in the article; no per-token multipliers are quoted in the article"
+    },
+    {
+      "factType": "api-availability",
+      "claim": "Gemini API pricing tiers",
+      "value": "Google publishes per-token prices for Gemini API models on a paid tier and offers a free tier subject to rate limits.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "Gemini API; model availability and free-tier limits vary by model and region"
+    },
+    {
+      "factType": "subscription-limit",
+      "claim": "Grok consumer plan structure",
+      "value": "Grok's pricing page lists consumer plans and notes that third-party models may be billed separately.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "Grok pricing page as summarized in the article; plan names and rates are not listed"
+    },
+    {
+      "factType": "api-availability",
+      "claim": "OpenAI published retirement dates for hosted tools",
+      "value": "OpenAI's Deprecations page records the self-serve fine-tuning API and dashboard shutdown on December 15, 2026, and the retirement of the hosted Evals API and Agent Builder on November 30, 2026.",
+      "sourceId": "S6",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI Deprecations page as summarized in the article; the article does not list /v1/prompts"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "Cached prompt prefixes count toward the context window",
+      "value": "Anthropic's documentation states that cached prompt prefixes still occupy the context window.",
+      "sourceId": "S7",
+      "verifiedOn": "2026-12-23",
+      "scope": "Anthropic context-window documentation as stated in the article"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Anthropic publishes a models overview with current model families",
+      "value": "Anthropic's Models overview page lists its current Claude model families and context limits.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Anthropic Models overview page as summarized in the article"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/agents-vs-chatbots-vs-workflow-automation/",
+        "anchor": "agents vs chatbots vs workflow automation",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Autonomy level determines which model class is needed"
+      },
+      {
+        "target": "/guides/rag-vs-fine-tuning-vs-long-context-2026/",
+        "anchor": "RAG vs fine-tuning vs long context",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Context strategy is a model-selection constraint"
+      },
+      {
+        "target": "/guides/local-ai-vs-cloud-ai-2026/",
+        "anchor": "local AI vs cloud AI",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Open-weight and self-hosted options in the candidate set"
+      },
+      {
+        "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+        "anchor": "evaluate an AI tool before paying",
+        "type": "draft",
+        "status": "planned",
+        "reason": "The bake-off method is shared with tool buying"
+      },
+      {
+        "target": "/reviews/best-ai-assistants-2026/",
+        "anchor": "best AI assistants",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Subscription-side product roundup"
+      },
+      {
+        "target": "/reviews/claude-vs-chatgpt/",
+        "anchor": "Claude vs ChatGPT",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Head-to-head comparison for two common candidates"
+      },
+      {
+        "target": "/reviews/chatgpt-vs-gemini/",
+        "anchor": "ChatGPT vs Gemini",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Head-to-head comparison for two common candidates"
+      },
+      {
+        "target": "/reviews/best-ai-models-long-context-2026/",
+        "anchor": "best long-context models",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Long-document use case"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "01",
+        "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+        "anchor": "how to choose an AI model",
+        "reason": "Model selection once the autonomy level is chosen"
+      },
+      {
+        "fromId": "02",
+        "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+        "anchor": "how to choose an AI model",
+        "reason": "Context window and price are model-selection criteria"
+      },
+      {
+        "fromId": "03",
+        "fromSlug": "local-ai-vs-cloud-ai-2026",
+        "anchor": "how to choose an AI model",
+        "reason": "Model selection framework that includes open-weight options"
+      },
+      {
+        "fromId": "05",
+        "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+        "anchor": "how to choose an AI model",
+        "reason": "Model selection for coding tools"
+      },
+      {
+        "fromId": "06",
+        "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+        "anchor": "how to choose an AI model",
+        "reason": "Model-level selection after the tool-level decision"
+      },
+      {
+        "fromId": "09",
+        "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+        "anchor": "how to choose an AI model",
+        "reason": "Model choice behind chatbot writing quality"
+      },
+      {
+        "fromId": "10",
+        "fromSlug": "how-to-choose-an-ai-image-generator",
+        "anchor": "how to choose an AI model",
+        "reason": "Model selection criteria that apply to image models too"
+      }
+    ]
+  },
+  "excerpt": "Start from the task, define a quality bar, filter candidates on context, cost, latency, licence, and data policy, then run a small bake-off.",
+  "featuredImage": "drafts/assets/images/content-growth/04-model-selection.svg",
+  "featuredImageAlt": "Six-step flow for choosing an AI model from task classification to a small bake-off.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/04-model-selection.svg"
+}

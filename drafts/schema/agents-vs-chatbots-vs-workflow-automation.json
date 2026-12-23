@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.toolstep.top/guides/agents-vs-chatbots-vs-workflow-automation/#article",
+      "headline": "AI Agents vs Chatbots vs Workflow Automation",
+      "description": "Chatbots, workflow automation, and AI agents differ in who chooses the next step. Compare autonomy, cost, failure modes, and when to use each.",
+      "inLanguage": "en",
+      "creativeWorkStatus": "Published",
+      "dateCreated": "2026-12-23",
+      "author": {
+        "@type": "Organization",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.toolstep.top/guides/agents-vs-chatbots-vs-workflow-automation/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "keywords": "AI agents, chatbots, workflow automation, MCP, OpenAI Agents SDK, n8n",
+      "articleSection": "ai-assistants",
+      "wordCount": 1733,
+      "datePublished": "2026-12-23",
+      "image": "https://www.toolstep.top/images/guides/content-growth/01-automation-models.svg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.toolstep.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://www.toolstep.top/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Agents vs Chatbots vs Workflow Automation",
+          "item": "https://www.toolstep.top/guides/agents-vs-chatbots-vs-workflow-automation/"
+        }
+      ]
+    }
+  ]
+}

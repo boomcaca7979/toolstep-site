@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.toolstep.top/guides/ai-coding-assistant-vs-ai-coding-agent/#article",
+      "headline": "AI Coding Assistant vs AI Coding Agent",
+      "description": "AI coding assistants suggest; coding agents execute multi-step tasks. Compare autonomy, review workflow, risks, and when to use each, with product examples.",
+      "inLanguage": "en",
+      "creativeWorkStatus": "Published",
+      "dateCreated": "2026-12-23",
+      "author": {
+        "@type": "Organization",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.toolstep.top/guides/ai-coding-assistant-vs-ai-coding-agent/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "keywords": "AI coding assistant, AI coding agent, GitHub Copilot, Claude Code, Grok Build, code review",
+      "articleSection": "ai-coding",
+      "wordCount": 1497,
+      "datePublished": "2026-12-23",
+      "image": "https://www.toolstep.top/images/guides/content-growth/05-assistant-vs-agent.svg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.toolstep.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://www.toolstep.top/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Coding Assistant vs AI Coding Agent",
+          "item": "https://www.toolstep.top/guides/ai-coding-assistant-vs-ai-coding-agent/"
+        }
+      ]
+    }
+  ]
+}

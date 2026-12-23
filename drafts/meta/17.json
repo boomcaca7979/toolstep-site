@@ -1,0 +1,249 @@
+{
+  "id": "17",
+  "slug": "60hz-vs-120hz-vs-144hz-monitors",
+  "title": "60Hz vs 120Hz vs 144Hz Monitors",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "monitors",
+  "primaryKeyword": "60hz vs 120hz vs 144hz monitors",
+  "secondaryKeywords": [
+    "is 120hz worth it",
+    "144hz vs 120hz",
+    "monitor refresh rate for work",
+    "vrr vs dynamic refresh rate"
+  ],
+  "searchIntent": "Comparison and buying intent: decide which refresh rate fits work, gaming, and battery needs, and understand VRR/DRR.",
+  "tags": [
+    "refresh rate",
+    "120Hz",
+    "144Hz",
+    "60Hz",
+    "variable refresh rate",
+    "ProMotion",
+    "monitor"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "60Hz vs 120Hz vs 144Hz Monitors",
+    "description": "Compare 60Hz, 120Hz, and 144Hz monitors for work and gaming, including VRR, Windows dynamic refresh rate, bandwidth needs, and which rate to buy.",
+    "canonicalPath": "/guides/60hz-vs-120hz-vs-144hz-monitors/",
+    "robots": "index, follow",
+    "ogTitle": "60Hz vs 120Hz vs 144Hz Monitors",
+    "ogDescription": "How much smoother is 120Hz or 144Hz, and what does it cost in bandwidth and battery?"
+  },
+  "faq": [
+    {
+      "question": "Is 144Hz noticeably better than 120Hz?",
+      "answer": "For most desktop work, the difference is small because 144Hz adds only 20% more updates than 120Hz. Competitive gamers may notice slightly clearer fast motion, but the jump from 60Hz to 120Hz is much larger."
+    },
+    {
+      "question": "Does a higher refresh rate drain a laptop battery?",
+      "answer": "Yes. Microsoft notes that lowering the refresh rate can save battery on laptops, and Windows Dynamic Refresh Rate (DRR) switches between refresh rates automatically when the display supports VRR and at least 120Hz."
+    },
+    {
+      "question": "Why can't my 4K monitor run 144Hz through my dock?",
+      "answer": "4K at 144Hz needs much more bandwidth than 4K at 60Hz. Depending on the colour format, it may need a DisplayPort 2.x or HDMI 2.1 link, or DSC over a DisplayPort 1.4 link where the host, dock, and monitor all support it. Check the monitor input and its DSC support, the dock's per-display maximum, the cable rating, and the host GPU output capability."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Change the refresh rate on MacBook Pro or Apple displays",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/102297",
+      "accessedOn": "2026-12-23",
+      "scope": "Refresh rate options, ProMotion, adaptive ranges, and choosing a rate that divides the content frame rate"
+    },
+    {
+      "id": "S2",
+      "title": "Connect displays to your Mac",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/HT202780",
+      "accessedOn": "2026-12-23",
+      "scope": "Changing display resolution, refresh rate, and arrangement on macOS"
+    },
+    {
+      "id": "S3",
+      "title": "Change the refresh rate on your monitor in Windows",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows",
+      "accessedOn": "2026-12-23",
+      "scope": "Windows refresh rate settings, VRR indication, asterisk behavior, battery savings, and Dynamic Refresh Rate requirements"
+    },
+    {
+      "id": "S4",
+      "title": "TS5 Thunderbolt 5 Dock",
+      "publisher": "CalDigit",
+      "url": "https://www.caldigit.com/thunderbolt-5-dock/",
+      "accessedOn": "2026-12-23",
+      "scope": "TS5 display support matrix by host, resolution, and DSC requirement"
+    },
+    {
+      "id": "S5",
+      "title": "Thunderbolt Technology overview",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 bandwidth, Bandwidth Boost, and dual 8K display support"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "display-spec",
+      "claim": "Apple display refresh rate options and adaptive ranges",
+      "value": "Apple's refresh-rate guide lists selectable rates including 120, 60, 59.94, 50, 48, 47.95Hz on supported MacBook Pro models and Apple displays, notes that 14-inch and 16-inch MacBook Pro models with Apple silicon offer ProMotion, and states that Studio Display XDR supports an adaptive range of 47 to 120Hz.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Supported MacBook Pro models and Apple displays"
+    },
+    {
+      "factType": "display-spec",
+      "claim": "Choosing a refresh rate that divides the content frame rate",
+      "value": "Apple recommends choosing a refresh rate that divides evenly into the content's frame rate, giving 48Hz for 24 fps content as an example.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Apple displays with selectable refresh rates"
+    },
+    {
+      "factType": "os-compatibility",
+      "claim": "Windows refresh rate settings and battery guidance",
+      "value": "Microsoft states that refresh rate is changed in Settings > System > Display > Advanced display, that the display information panel shows the current resolution and refresh rate and whether the display supports VRR, that rates not supported at the current resolution are marked with an asterisk and selecting one changes the resolution, and that lowering the refresh rate can save battery.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Windows 11 and Windows 10 display settings"
+    },
+    {
+      "factType": "os-compatibility",
+      "claim": "Windows Dynamic Refresh Rate requirements",
+      "value": "Microsoft states that Dynamic Refresh Rate (DRR) in Windows 11 requires a display that supports VRR and a refresh rate of at least 120Hz, that DRR may limit the maximum refresh rate in games not designed for VRR, and that disabling DRR is the remedy if a game runs at a lower refresh rate.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Windows 11 DRR on supported hardware"
+    },
+    {
+      "factType": "os-compatibility",
+      "claim": "Changing refresh rate on macOS",
+      "value": "Apple states that System Settings > Displays can be used to change display resolution, choose a refresh rate, and arrange displays, and that some settings for non-Apple displays are only available through the display's built-in menu.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "macOS display settings"
+    },
+    {
+      "factType": "display-spec",
+      "claim": "CalDigit TS5 display matrix limits",
+      "value": "CalDigit's TS5 display matrix lists single displays up to 8K 60Hz on capable hosts, says dual 5K requires Thunderbolt 4 displays or an Apple Studio Display, notes that 6K and 8K require DSC, and limits M1 to M4 Macs to 4K 60Hz over the dock's HDMI 2.0b port.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "CalDigit TS5 with the host models listed by the manufacturer"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "Thunderbolt 5 bandwidth and dual 8K support",
+      "value": "Intel states Thunderbolt 5 delivers 80 Gbps bidirectional bandwidth with Bandwidth Boost up to 120 Gbps for video-intensive use and supports dual 8K displays.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 specification; actual display support depends on host and dock"
+    },
+    {
+      "factType": "display-spec",
+      "claim": "Refresh rate, pixel response time, frame rate, and latency describe different things",
+      "value": "Refresh rate is how often the monitor updates the image (Hz); pixel response time is how quickly a pixel changes colour (ms); GPU frame rate is how many frames the application renders per second (fps); end-to-end latency is the delay from input to the visible result (ms). A high refresh rate does not by itself fix slow pixel response or high system latency.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "General display terminology; manufacturer measurements and test conditions vary"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/monitor-resolution-ppi-and-scaling/",
+        "anchor": "monitor resolution, PPI, and scaling",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Refresh rate and resolution together determine bandwidth and sharpness"
+      },
+      {
+        "target": "/guides/dual-monitor-dock-compatibility/",
+        "anchor": "dual monitor dock compatibility",
+        "type": "draft",
+        "status": "planned",
+        "reason": "High-refresh displays depend on dock and host limits"
+      },
+      {
+        "target": "/guides/displaylink-vs-native-usb-c-display-output/",
+        "anchor": "DisplayLink vs native USB-C display output",
+        "type": "draft",
+        "status": "planned",
+        "reason": "High-refresh gaming is better served by native output"
+      },
+      {
+        "target": "/guides/usb-c-vs-thunderbolt-vs-usb4/",
+        "anchor": "USB-C vs Thunderbolt vs USB4",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Port bandwidth determines available refresh rates"
+      },
+      {
+        "target": "/best/best-gaming-monitor/",
+        "anchor": "best gaming monitors",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup for high-refresh displays"
+      },
+      {
+        "target": "/best/best-4k-monitor/",
+        "anchor": "best 4K monitors",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup for 4K panels"
+      },
+      {
+        "target": "/best/best-monitor-for-work/",
+        "anchor": "best monitors for work",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup"
+      },
+      {
+        "target": "/guides/external-monitor-setup/",
+        "anchor": "external monitor setup",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Setup steps after choosing a refresh rate"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "15",
+        "fromSlug": "dual-monitor-dock-compatibility",
+        "anchor": "60Hz vs 120Hz vs 144Hz monitors",
+        "reason": "Refresh rate choices affect dock bandwidth"
+      },
+      {
+        "fromId": "16",
+        "fromSlug": "monitor-resolution-ppi-and-scaling",
+        "anchor": "60Hz vs 120Hz vs 144Hz monitors",
+        "reason": "Refresh rate is the other half of the bandwidth and smoothness question"
+      },
+      {
+        "fromId": "20",
+        "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+        "anchor": "60Hz vs 120Hz vs 144Hz monitors",
+        "reason": "High polling rates are most noticeable on high-refresh displays"
+      }
+    ]
+  },
+  "excerpt": "Refresh rate is not pixel response time, GPU frame rate, or end-to-end latency. Compare 60Hz, 120Hz, and 144Hz by use, bandwidth, and motion needs.",
+  "featuredImage": "drafts/assets/images/content-growth/17-refresh-vs-latency.svg",
+  "featuredImageAlt": "Diagram distinguishing refresh rate, pixel response time, GPU frame rate, and end-to-end latency.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/17-refresh-vs-latency.svg"
+}

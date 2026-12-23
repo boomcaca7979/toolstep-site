@@ -1,0 +1,2675 @@
+{
+  "generatedAt": "2026-12-23",
+  "policy": "Link rows use planned for unpublished source articles, live only when the source and draft target are both publicly visible, and withheld when a published source points to a target that is not public. No public page renders a link to an unpublished draft.",
+  "outboundCount": 148,
+  "draftToDraftCount": 73,
+  "draftToExistingCount": 75,
+  "outbound": [
+    {
+      "fromId": "01",
+      "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+      "fromStatus": "published",
+      "target": "/guides/rag-vs-fine-tuning-vs-long-context-2026/",
+      "anchor": "RAG vs fine-tuning vs long context",
+      "type": "draft",
+      "status": "live",
+      "reason": "Context strategy for the retrieval step of an agent or chatbot"
+    },
+    {
+      "fromId": "01",
+      "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+      "fromStatus": "published",
+      "target": "/guides/ai-coding-assistant-vs-ai-coding-agent/",
+      "anchor": "AI coding assistant vs AI coding agent",
+      "type": "draft",
+      "status": "live",
+      "reason": "Applied agent-vs-assistant comparison for software work"
+    },
+    {
+      "fromId": "01",
+      "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-an-ai-model/",
+      "anchor": "how to choose an AI model",
+      "type": "draft",
+      "status": "live",
+      "reason": "Model selection once the autonomy level is chosen"
+    },
+    {
+      "fromId": "01",
+      "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+      "fromStatus": "published",
+      "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+      "anchor": "evaluate an AI tool before paying",
+      "type": "draft",
+      "status": "live",
+      "reason": "Trial and benchmark method before committing to an agent platform"
+    },
+    {
+      "fromId": "01",
+      "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+      "fromStatus": "published",
+      "target": "/reviews/zapier-vs-make/",
+      "anchor": "Zapier vs Make",
+      "type": "existing",
+      "status": "live",
+      "reason": "Workflow automation tool comparison for readers who pick the workflow path"
+    },
+    {
+      "fromId": "01",
+      "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+      "fromStatus": "published",
+      "target": "/reviews/best-ai-assistants-2026/",
+      "anchor": "best AI assistants",
+      "type": "existing",
+      "status": "live",
+      "reason": "Chatbot-side product roundup"
+    },
+    {
+      "fromId": "01",
+      "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+      "fromStatus": "published",
+      "target": "/guides/safe-ai-browser-agent-setup/",
+      "anchor": "set up an AI browser agent safely",
+      "type": "existing",
+      "status": "live",
+      "reason": "Security guidance for agents that act in a browser"
+    },
+    {
+      "fromId": "02",
+      "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+      "fromStatus": "published",
+      "target": "/guides/local-ai-vs-cloud-ai-2026/",
+      "anchor": "local AI vs cloud AI",
+      "type": "draft",
+      "status": "live",
+      "reason": "Self-hosted fine-tuning and local retrieval are part of the local-vs-cloud decision"
+    },
+    {
+      "fromId": "02",
+      "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-an-ai-model/",
+      "anchor": "how to choose an AI model",
+      "type": "draft",
+      "status": "live",
+      "reason": "Context window and price are model-selection criteria"
+    },
+    {
+      "fromId": "02",
+      "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+      "fromStatus": "published",
+      "target": "/guides/agents-vs-chatbots-vs-workflow-automation/",
+      "anchor": "agents vs chatbots vs workflow automation",
+      "type": "draft",
+      "status": "live",
+      "reason": "Retrieval is often the first tool an agent or workflow calls"
+    },
+    {
+      "fromId": "02",
+      "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+      "fromStatus": "published",
+      "target": "/guides/analyze-excel-csv-files-with-ai-safely/",
+      "anchor": "analyze Excel and CSV files with AI safely",
+      "type": "draft",
+      "status": "live",
+      "reason": "Data-handling example where context choice affects privacy"
+    },
+    {
+      "fromId": "02",
+      "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+      "fromStatus": "published",
+      "target": "/reviews/best-ai-models-long-context-2026/",
+      "anchor": "best long-context AI models",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup for readers comparing context windows"
+    },
+    {
+      "fromId": "02",
+      "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+      "fromStatus": "published",
+      "target": "/guides/ai-file-upload-privacy/",
+      "anchor": "AI file upload privacy",
+      "type": "existing",
+      "status": "live",
+      "reason": "Privacy implications of sending documents to a model or retrieval store"
+    },
+    {
+      "fromId": "02",
+      "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+      "fromStatus": "published",
+      "target": "/reviews/best-open-weight-ai-models-coding-2026/",
+      "anchor": "best open-weight AI models",
+      "type": "existing",
+      "status": "live",
+      "reason": "Candidates for self-hosted fine-tuning"
+    },
+    {
+      "fromId": "03",
+      "fromSlug": "local-ai-vs-cloud-ai-2026",
+      "fromStatus": "published",
+      "target": "/guides/rag-vs-fine-tuning-vs-long-context-2026/",
+      "anchor": "RAG vs fine-tuning vs long context",
+      "type": "draft",
+      "status": "live",
+      "reason": "How retrieval and fine-tuning change the local-versus-cloud decision"
+    },
+    {
+      "fromId": "03",
+      "fromSlug": "local-ai-vs-cloud-ai-2026",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-an-ai-model/",
+      "anchor": "how to choose an AI model",
+      "type": "draft",
+      "status": "live",
+      "reason": "Model selection framework that includes open-weight options"
+    },
+    {
+      "fromId": "03",
+      "fromSlug": "local-ai-vs-cloud-ai-2026",
+      "fromStatus": "published",
+      "target": "/guides/agents-vs-chatbots-vs-workflow-automation/",
+      "anchor": "agents vs chatbots vs workflow automation",
+      "type": "draft",
+      "status": "live",
+      "reason": "Local models as the routing layer in hybrid agent setups"
+    },
+    {
+      "fromId": "03",
+      "fromSlug": "local-ai-vs-cloud-ai-2026",
+      "fromStatus": "published",
+      "target": "/reviews/best-open-weight-ai-models-coding-2026/",
+      "anchor": "best open-weight AI models for coding",
+      "type": "existing",
+      "status": "live",
+      "reason": "Candidates to run locally"
+    },
+    {
+      "fromId": "03",
+      "fromSlug": "local-ai-vs-cloud-ai-2026",
+      "fromStatus": "published",
+      "target": "/guides/ai-file-upload-privacy/",
+      "anchor": "AI file upload privacy",
+      "type": "existing",
+      "status": "live",
+      "reason": "What happens to data sent to cloud tools"
+    },
+    {
+      "fromId": "03",
+      "fromSlug": "local-ai-vs-cloud-ai-2026",
+      "fromStatus": "published",
+      "target": "/reviews/best-cloud-storage-2026/",
+      "anchor": "best cloud storage",
+      "type": "existing",
+      "status": "live",
+      "reason": "Where the cloud half of a hybrid setup stores its data"
+    },
+    {
+      "fromId": "04",
+      "fromSlug": "how-to-choose-an-ai-model",
+      "fromStatus": "published",
+      "target": "/guides/agents-vs-chatbots-vs-workflow-automation/",
+      "anchor": "agents vs chatbots vs workflow automation",
+      "type": "draft",
+      "status": "live",
+      "reason": "Autonomy level determines which model class is needed"
+    },
+    {
+      "fromId": "04",
+      "fromSlug": "how-to-choose-an-ai-model",
+      "fromStatus": "published",
+      "target": "/guides/rag-vs-fine-tuning-vs-long-context-2026/",
+      "anchor": "RAG vs fine-tuning vs long context",
+      "type": "draft",
+      "status": "live",
+      "reason": "Context strategy is a model-selection constraint"
+    },
+    {
+      "fromId": "04",
+      "fromSlug": "how-to-choose-an-ai-model",
+      "fromStatus": "published",
+      "target": "/guides/local-ai-vs-cloud-ai-2026/",
+      "anchor": "local AI vs cloud AI",
+      "type": "draft",
+      "status": "live",
+      "reason": "Open-weight and self-hosted options in the candidate set"
+    },
+    {
+      "fromId": "04",
+      "fromSlug": "how-to-choose-an-ai-model",
+      "fromStatus": "published",
+      "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+      "anchor": "evaluate an AI tool before paying",
+      "type": "draft",
+      "status": "live",
+      "reason": "The bake-off method is shared with tool buying"
+    },
+    {
+      "fromId": "04",
+      "fromSlug": "how-to-choose-an-ai-model",
+      "fromStatus": "published",
+      "target": "/reviews/best-ai-assistants-2026/",
+      "anchor": "best AI assistants",
+      "type": "existing",
+      "status": "live",
+      "reason": "Subscription-side product roundup"
+    },
+    {
+      "fromId": "04",
+      "fromSlug": "how-to-choose-an-ai-model",
+      "fromStatus": "published",
+      "target": "/reviews/claude-vs-chatgpt/",
+      "anchor": "Claude vs ChatGPT",
+      "type": "existing",
+      "status": "live",
+      "reason": "Head-to-head comparison for two common candidates"
+    },
+    {
+      "fromId": "04",
+      "fromSlug": "how-to-choose-an-ai-model",
+      "fromStatus": "published",
+      "target": "/reviews/chatgpt-vs-gemini/",
+      "anchor": "ChatGPT vs Gemini",
+      "type": "existing",
+      "status": "live",
+      "reason": "Head-to-head comparison for two common candidates"
+    },
+    {
+      "fromId": "04",
+      "fromSlug": "how-to-choose-an-ai-model",
+      "fromStatus": "published",
+      "target": "/reviews/best-ai-models-long-context-2026/",
+      "anchor": "best long-context models",
+      "type": "existing",
+      "status": "live",
+      "reason": "Long-document use case"
+    },
+    {
+      "fromId": "05",
+      "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "fromStatus": "published",
+      "target": "/guides/agents-vs-chatbots-vs-workflow-automation/",
+      "anchor": "agents vs chatbots vs workflow automation",
+      "type": "draft",
+      "status": "live",
+      "reason": "General autonomy framework behind assistant-vs-agent"
+    },
+    {
+      "fromId": "05",
+      "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-an-ai-model/",
+      "anchor": "how to choose an AI model",
+      "type": "draft",
+      "status": "live",
+      "reason": "Model selection for coding tools"
+    },
+    {
+      "fromId": "05",
+      "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "fromStatus": "published",
+      "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+      "anchor": "evaluate an AI tool before paying",
+      "type": "draft",
+      "status": "live",
+      "reason": "Trial protocol for coding tool subscriptions"
+    },
+    {
+      "fromId": "05",
+      "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "fromStatus": "published",
+      "target": "/reviews/best-ai-coding-assistant-2026/",
+      "anchor": "best AI coding assistants",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup for readers choosing a tool"
+    },
+    {
+      "fromId": "05",
+      "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "fromStatus": "published",
+      "target": "/reviews/claude-code-vs-cursor/",
+      "anchor": "Claude Code vs Cursor",
+      "type": "existing",
+      "status": "live",
+      "reason": "Head-to-head comparison of two agent-capable tools"
+    },
+    {
+      "fromId": "05",
+      "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "fromStatus": "published",
+      "target": "/guides/ai-coding-assistant-privacy/",
+      "anchor": "AI coding assistant privacy",
+      "type": "existing",
+      "status": "live",
+      "reason": "What code and context are sent to the tool"
+    },
+    {
+      "fromId": "05",
+      "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "fromStatus": "published",
+      "target": "/reviews/github-copilot-vs-cursor/",
+      "anchor": "GitHub Copilot vs Cursor",
+      "type": "existing",
+      "status": "live",
+      "reason": "Assistant-side comparison"
+    },
+    {
+      "fromId": "06",
+      "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-an-ai-model/",
+      "anchor": "how to choose an AI model",
+      "type": "draft",
+      "status": "live",
+      "reason": "Model-level selection after the tool-level decision"
+    },
+    {
+      "fromId": "06",
+      "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "fromStatus": "published",
+      "target": "/guides/agents-vs-chatbots-vs-workflow-automation/",
+      "anchor": "agents vs chatbots vs workflow automation",
+      "type": "draft",
+      "status": "live",
+      "reason": "Choose the product category before comparing vendors"
+    },
+    {
+      "fromId": "06",
+      "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "fromStatus": "published",
+      "target": "/guides/ai-coding-assistant-vs-ai-coding-agent/",
+      "anchor": "AI coding assistant vs AI coding agent",
+      "type": "draft",
+      "status": "live",
+      "reason": "Worked example of evaluating a coding tool"
+    },
+    {
+      "fromId": "06",
+      "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "fromStatus": "published",
+      "target": "/guides/local-ai-vs-cloud-ai-2026/",
+      "anchor": "local AI vs cloud AI",
+      "type": "draft",
+      "status": "live",
+      "reason": "Data-handling decision that often precedes tool selection"
+    },
+    {
+      "fromId": "06",
+      "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-an-ai-image-generator/",
+      "anchor": "how to choose an AI image generator",
+      "type": "draft",
+      "status": "live",
+      "reason": "Applying the same trial method to image tools"
+    },
+    {
+      "fromId": "06",
+      "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "fromStatus": "published",
+      "target": "/guides/fact-check-ai-answers/",
+      "anchor": "fact-check AI answers",
+      "type": "existing",
+      "status": "live",
+      "reason": "Verification habit for tool output"
+    },
+    {
+      "fromId": "06",
+      "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "fromStatus": "published",
+      "target": "/guides/prompt-injection-explained/",
+      "anchor": "prompt injection explained",
+      "type": "existing",
+      "status": "live",
+      "reason": "Security risk when evaluating tools that read files or connectors"
+    },
+    {
+      "fromId": "06",
+      "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "fromStatus": "published",
+      "target": "/reviews/best-ai-assistants-2026/",
+      "anchor": "best AI assistants",
+      "type": "existing",
+      "status": "live",
+      "reason": "Candidate list for a buying evaluation"
+    },
+    {
+      "fromId": "07",
+      "fromSlug": "ai-meeting-notes-explained",
+      "fromStatus": "published",
+      "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+      "anchor": "evaluate an AI tool before paying",
+      "type": "draft",
+      "status": "live",
+      "reason": "Trial method for choosing a meeting-notes vendor"
+    },
+    {
+      "fromId": "07",
+      "fromSlug": "ai-meeting-notes-explained",
+      "fromStatus": "published",
+      "target": "/guides/analyze-excel-csv-files-with-ai-safely/",
+      "anchor": "analyze Excel and CSV files with AI safely",
+      "type": "draft",
+      "status": "live",
+      "reason": "Another workflow where meeting and file data privacy matters"
+    },
+    {
+      "fromId": "07",
+      "fromSlug": "ai-meeting-notes-explained",
+      "fromStatus": "published",
+      "target": "/guides/ai-writing-tool-vs-grammar-checker-vs-chatbot/",
+      "anchor": "AI writing tool vs grammar checker vs chatbot",
+      "type": "draft",
+      "status": "live",
+      "reason": "Turning meeting notes into follow-up writing"
+    },
+    {
+      "fromId": "07",
+      "fromSlug": "ai-meeting-notes-explained",
+      "fromStatus": "published",
+      "target": "/reviews/zoom-vs-google-meet/",
+      "anchor": "Zoom vs Google Meet",
+      "type": "existing",
+      "status": "live",
+      "reason": "Meeting platform comparison for native AI features"
+    },
+    {
+      "fromId": "07",
+      "fromSlug": "ai-meeting-notes-explained",
+      "fromStatus": "published",
+      "target": "/reviews/slack-vs-teams/",
+      "anchor": "Slack vs Teams",
+      "type": "existing",
+      "status": "live",
+      "reason": "Team chat platform comparison"
+    },
+    {
+      "fromId": "07",
+      "fromSlug": "ai-meeting-notes-explained",
+      "fromStatus": "published",
+      "target": "/best/best-note-taking-app/",
+      "anchor": "best note-taking apps",
+      "type": "existing",
+      "status": "live",
+      "reason": "Where reviewed action items end up"
+    },
+    {
+      "fromId": "07",
+      "fromSlug": "ai-meeting-notes-explained",
+      "fromStatus": "published",
+      "target": "/reviews/notion-vs-confluence/",
+      "anchor": "Notion vs Confluence",
+      "type": "existing",
+      "status": "live",
+      "reason": "Documentation destination for meeting records"
+    },
+    {
+      "fromId": "08",
+      "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+      "fromStatus": "published",
+      "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+      "anchor": "evaluate an AI tool before paying",
+      "type": "draft",
+      "status": "live",
+      "reason": "Choosing between spreadsheet assistants and chat-based analysis"
+    },
+    {
+      "fromId": "08",
+      "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+      "fromStatus": "published",
+      "target": "/guides/ai-meeting-notes-explained/",
+      "anchor": "AI meeting notes explained",
+      "type": "draft",
+      "status": "live",
+      "reason": "Another workplace data source with privacy considerations"
+    },
+    {
+      "fromId": "08",
+      "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+      "fromStatus": "published",
+      "target": "/guides/local-ai-vs-cloud-ai-2026/",
+      "anchor": "local AI vs cloud AI",
+      "type": "draft",
+      "status": "live",
+      "reason": "Local analysis option for regulated spreadsheets"
+    },
+    {
+      "fromId": "08",
+      "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+      "fromStatus": "published",
+      "target": "/guides/ai-file-upload-privacy/",
+      "anchor": "AI file upload privacy",
+      "type": "existing",
+      "status": "live",
+      "reason": "What happens to uploaded files"
+    },
+    {
+      "fromId": "08",
+      "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+      "fromStatus": "published",
+      "target": "/guides/redact-pdf-permanently/",
+      "anchor": "redact a PDF permanently",
+      "type": "existing",
+      "status": "live",
+      "reason": "Removing sensitive fields before sharing"
+    },
+    {
+      "fromId": "08",
+      "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+      "fromStatus": "published",
+      "target": "/reviews/best-accounting-software-2026/",
+      "anchor": "best accounting software",
+      "type": "existing",
+      "status": "live",
+      "reason": "Where spreadsheet workflows often live"
+    },
+    {
+      "fromId": "09",
+      "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "fromStatus": "published",
+      "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+      "anchor": "evaluate an AI tool before paying",
+      "type": "draft",
+      "status": "live",
+      "reason": "Trial method for writing and grammar subscriptions"
+    },
+    {
+      "fromId": "09",
+      "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-an-ai-model/",
+      "anchor": "how to choose an AI model",
+      "type": "draft",
+      "status": "live",
+      "reason": "Model choice behind chatbot writing quality"
+    },
+    {
+      "fromId": "09",
+      "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "fromStatus": "published",
+      "target": "/guides/ai-meeting-notes-explained/",
+      "anchor": "AI meeting notes explained",
+      "type": "draft",
+      "status": "live",
+      "reason": "Turning meeting transcripts into written follow-ups"
+    },
+    {
+      "fromId": "09",
+      "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-an-ai-image-generator/",
+      "anchor": "how to choose an AI image generator",
+      "type": "draft",
+      "status": "live",
+      "reason": "Adjacent content-creation purchase"
+    },
+    {
+      "fromId": "09",
+      "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "fromStatus": "published",
+      "target": "/reviews/grammarly-vs-prowritingaid/",
+      "anchor": "Grammarly vs ProWritingAid",
+      "type": "existing",
+      "status": "live",
+      "reason": "Grammar checker comparison"
+    },
+    {
+      "fromId": "09",
+      "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "fromStatus": "published",
+      "target": "/reviews/notion-ai-vs-grammarly/",
+      "anchor": "Notion AI vs Grammarly",
+      "type": "existing",
+      "status": "live",
+      "reason": "Writing assistant comparison"
+    },
+    {
+      "fromId": "09",
+      "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "fromStatus": "published",
+      "target": "/best/best-grammar-checker/",
+      "anchor": "best grammar checkers",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup"
+    },
+    {
+      "fromId": "09",
+      "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "fromStatus": "published",
+      "target": "/reviews/best-ai-writing-tools-2026/",
+      "anchor": "best AI writing tools",
+      "type": "existing",
+      "status": "live",
+      "reason": "Generation-side product roundup"
+    },
+    {
+      "fromId": "10",
+      "fromSlug": "how-to-choose-an-ai-image-generator",
+      "fromStatus": "published",
+      "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+      "anchor": "evaluate an AI tool before paying",
+      "type": "draft",
+      "status": "live",
+      "reason": "Trial method applied to image tools"
+    },
+    {
+      "fromId": "10",
+      "fromSlug": "how-to-choose-an-ai-image-generator",
+      "fromStatus": "published",
+      "target": "/guides/ai-writing-tool-vs-grammar-checker-vs-chatbot/",
+      "anchor": "AI writing tool vs grammar checker vs chatbot",
+      "type": "draft",
+      "status": "live",
+      "reason": "Adjacent content-creation purchase"
+    },
+    {
+      "fromId": "10",
+      "fromSlug": "how-to-choose-an-ai-image-generator",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-an-ai-model/",
+      "anchor": "how to choose an AI model",
+      "type": "draft",
+      "status": "live",
+      "reason": "Model selection criteria that apply to image models too"
+    },
+    {
+      "fromId": "10",
+      "fromSlug": "how-to-choose-an-ai-image-generator",
+      "fromStatus": "published",
+      "target": "/reviews/midjourney-vs-dalle3/",
+      "anchor": "Midjourney vs DALL-E 3",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product comparison"
+    },
+    {
+      "fromId": "10",
+      "fromSlug": "how-to-choose-an-ai-image-generator",
+      "fromStatus": "published",
+      "target": "/reviews/midjourney-vs-stable-diffusion/",
+      "anchor": "Midjourney vs Stable Diffusion",
+      "type": "existing",
+      "status": "live",
+      "reason": "Hosted versus self-hosted image generation"
+    },
+    {
+      "fromId": "10",
+      "fromSlug": "how-to-choose-an-ai-image-generator",
+      "fromStatus": "published",
+      "target": "/guides/claude-ai-watermark/",
+      "anchor": "Claude AI watermark",
+      "type": "existing",
+      "status": "live",
+      "reason": "Provenance and watermarking background"
+    },
+    {
+      "fromId": "10",
+      "fromSlug": "how-to-choose-an-ai-image-generator",
+      "fromStatus": "published",
+      "target": "/reviews/canva-vs-figma/",
+      "anchor": "Canva vs Figma",
+      "type": "existing",
+      "status": "live",
+      "reason": "Where generated assets are edited and assembled"
+    },
+    {
+      "fromId": "11",
+      "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-a-usb-c-cable/",
+      "anchor": "how to choose a USB-C cable",
+      "type": "draft",
+      "status": "live",
+      "reason": "Cable ratings are half of the link"
+    },
+    {
+      "fromId": "11",
+      "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+      "fromStatus": "published",
+      "target": "/guides/usb-c-hub-vs-docking-station-vs-kvm-switch/",
+      "anchor": "USB-C hub vs docking station vs KVM switch",
+      "type": "draft",
+      "status": "live",
+      "reason": "How hubs and docks use these ports"
+    },
+    {
+      "fromId": "11",
+      "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+      "fromStatus": "published",
+      "target": "/guides/displaylink-vs-native-usb-c-display-output/",
+      "anchor": "DisplayLink vs native USB-C display output",
+      "type": "draft",
+      "status": "live",
+      "reason": "Video output alternatives when the port lacks native DisplayPort"
+    },
+    {
+      "fromId": "11",
+      "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+      "fromStatus": "published",
+      "target": "/guides/dual-monitor-dock-compatibility/",
+      "anchor": "dual monitor dock compatibility",
+      "type": "draft",
+      "status": "live",
+      "reason": "Bandwidth and port limits for two displays"
+    },
+    {
+      "fromId": "11",
+      "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+      "fromStatus": "published",
+      "target": "/reviews/best-usbc-dock-macbook/",
+      "anchor": "best USB-C docks for MacBook",
+      "type": "existing",
+      "status": "live",
+      "reason": "Dock product roundup"
+    },
+    {
+      "fromId": "11",
+      "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+      "fromStatus": "published",
+      "target": "/reviews/caldigit-ts4-vs-satechi-thunderbolt-4-dock/",
+      "anchor": "CalDigit TS4 vs Satechi Thunderbolt 4 dock",
+      "type": "existing",
+      "status": "live",
+      "reason": "Thunderbolt 4 dock comparison"
+    },
+    {
+      "fromId": "11",
+      "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+      "fromStatus": "published",
+      "target": "/best/best-thunderbolt-4-dock/",
+      "anchor": "best Thunderbolt 4 docks",
+      "type": "existing",
+      "status": "live",
+      "reason": "Thunderbolt dock roundup"
+    },
+    {
+      "fromId": "12",
+      "fromSlug": "how-to-choose-a-usb-c-cable",
+      "fromStatus": "published",
+      "target": "/guides/usb-c-vs-thunderbolt-vs-usb4/",
+      "anchor": "USB-C vs Thunderbolt vs USB4",
+      "type": "draft",
+      "status": "live",
+      "reason": "Port and protocol background behind cable ratings"
+    },
+    {
+      "fromId": "12",
+      "fromSlug": "how-to-choose-a-usb-c-cable",
+      "fromStatus": "published",
+      "target": "/guides/usb-c-hub-vs-docking-station-vs-kvm-switch/",
+      "anchor": "USB-C hub vs docking station vs KVM switch",
+      "type": "draft",
+      "status": "live",
+      "reason": "Docks and hubs depend on the right cable"
+    },
+    {
+      "fromId": "12",
+      "fromSlug": "how-to-choose-a-usb-c-cable",
+      "fromStatus": "published",
+      "target": "/guides/displaylink-vs-native-usb-c-display-output/",
+      "anchor": "DisplayLink vs native USB-C display output",
+      "type": "draft",
+      "status": "live",
+      "reason": "Video capability is one of the three cable capabilities"
+    },
+    {
+      "fromId": "12",
+      "fromSlug": "how-to-choose-a-usb-c-cable",
+      "fromStatus": "published",
+      "target": "/reviews/best-usb-c-hub-macbook/",
+      "anchor": "best USB-C hubs for MacBook",
+      "type": "existing",
+      "status": "live",
+      "reason": "Hub roundup where cable choice matters"
+    },
+    {
+      "fromId": "12",
+      "fromSlug": "how-to-choose-a-usb-c-cable",
+      "fromStatus": "published",
+      "target": "/reviews/caldigit-ts4-review/",
+      "anchor": "CalDigit TS4 review",
+      "type": "existing",
+      "status": "live",
+      "reason": "Dock review with Thunderbolt cable requirements"
+    },
+    {
+      "fromId": "12",
+      "fromSlug": "how-to-choose-a-usb-c-cable",
+      "fromStatus": "published",
+      "target": "/best/best-usb-c-hub/",
+      "anchor": "best USB-C hubs",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup"
+    },
+    {
+      "fromId": "13",
+      "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "fromStatus": "published",
+      "target": "/guides/usb-c-vs-thunderbolt-vs-usb4/",
+      "anchor": "USB-C vs Thunderbolt vs USB4",
+      "type": "draft",
+      "status": "live",
+      "reason": "Protocol background for dock host connections"
+    },
+    {
+      "fromId": "13",
+      "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-a-usb-c-cable/",
+      "anchor": "how to choose a USB-C cable",
+      "type": "draft",
+      "status": "live",
+      "reason": "Cable ratings are the most common cause of dock and KVM display failures"
+    },
+    {
+      "fromId": "13",
+      "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "fromStatus": "published",
+      "target": "/guides/displaylink-vs-native-usb-c-display-output/",
+      "anchor": "DisplayLink vs native USB-C display output",
+      "type": "draft",
+      "status": "live",
+      "reason": "Explains how docks drive displays without native GPU output"
+    },
+    {
+      "fromId": "13",
+      "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "fromStatus": "published",
+      "target": "/guides/dual-monitor-dock-compatibility/",
+      "anchor": "dual monitor dock compatibility",
+      "type": "draft",
+      "status": "live",
+      "reason": "Step-by-step compatibility check for multi-display docks"
+    },
+    {
+      "fromId": "13",
+      "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "fromStatus": "published",
+      "target": "/reviews/best-usbc-dock-macbook/",
+      "anchor": "best USB-C docks for MacBook",
+      "type": "existing",
+      "status": "live",
+      "reason": "Dock roundup for MacBook users"
+    },
+    {
+      "fromId": "13",
+      "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "fromStatus": "published",
+      "target": "/best/best-docking-station/",
+      "anchor": "best docking stations",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup"
+    },
+    {
+      "fromId": "13",
+      "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "fromStatus": "published",
+      "target": "/reviews/best-usb-c-hub-macbook/",
+      "anchor": "best USB-C hubs for MacBook",
+      "type": "existing",
+      "status": "live",
+      "reason": "Hub roundup for lighter setups"
+    },
+    {
+      "fromId": "14",
+      "fromSlug": "displaylink-vs-native-usb-c-display-output",
+      "fromStatus": "published",
+      "target": "/guides/usb-c-vs-thunderbolt-vs-usb4/",
+      "anchor": "USB-C vs Thunderbolt vs USB4",
+      "type": "draft",
+      "status": "live",
+      "reason": "Native video paths are defined by these port standards"
+    },
+    {
+      "fromId": "14",
+      "fromSlug": "displaylink-vs-native-usb-c-display-output",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-a-usb-c-cable/",
+      "anchor": "how to choose a USB-C cable",
+      "type": "draft",
+      "status": "live",
+      "reason": "Cables must carry DisplayPort Alt Mode or USB data at the required rating"
+    },
+    {
+      "fromId": "14",
+      "fromSlug": "displaylink-vs-native-usb-c-display-output",
+      "fromStatus": "published",
+      "target": "/guides/usb-c-hub-vs-docking-station-vs-kvm-switch/",
+      "anchor": "USB-C hub vs docking station vs KVM switch",
+      "type": "draft",
+      "status": "live",
+      "reason": "Which device class uses native output versus DisplayLink"
+    },
+    {
+      "fromId": "14",
+      "fromSlug": "displaylink-vs-native-usb-c-display-output",
+      "fromStatus": "published",
+      "target": "/guides/dual-monitor-dock-compatibility/",
+      "anchor": "dual monitor dock compatibility",
+      "type": "draft",
+      "status": "live",
+      "reason": "Compatibility check for multi-display setups"
+    },
+    {
+      "fromId": "14",
+      "fromSlug": "displaylink-vs-native-usb-c-display-output",
+      "fromStatus": "published",
+      "target": "/guides/monitor-resolution-ppi-and-scaling/",
+      "anchor": "monitor resolution, PPI, and scaling",
+      "type": "draft",
+      "status": "live",
+      "reason": "Resolution choices affect bandwidth and scaling"
+    },
+    {
+      "fromId": "14",
+      "fromSlug": "displaylink-vs-native-usb-c-display-output",
+      "fromStatus": "published",
+      "target": "/reviews/best-usbc-dock-macbook/",
+      "anchor": "best USB-C docks for MacBook",
+      "type": "existing",
+      "status": "live",
+      "reason": "Dock roundup covering Mac display limits"
+    },
+    {
+      "fromId": "14",
+      "fromSlug": "displaylink-vs-native-usb-c-display-output",
+      "fromStatus": "published",
+      "target": "/best/best-docking-station/",
+      "anchor": "best docking stations",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup"
+    },
+    {
+      "fromId": "14",
+      "fromSlug": "displaylink-vs-native-usb-c-display-output",
+      "fromStatus": "published",
+      "target": "/reviews/best-portable-monitor-work/",
+      "anchor": "best portable monitors for work",
+      "type": "existing",
+      "status": "live",
+      "reason": "Portable displays often rely on USB-C video or DisplayLink"
+    },
+    {
+      "fromId": "15",
+      "fromSlug": "dual-monitor-dock-compatibility",
+      "fromStatus": "published",
+      "target": "/guides/displaylink-vs-native-usb-c-display-output/",
+      "anchor": "DisplayLink vs native USB-C display output",
+      "type": "draft",
+      "status": "live",
+      "reason": "Explains the driver-dependent display path some docks use"
+    },
+    {
+      "fromId": "15",
+      "fromSlug": "dual-monitor-dock-compatibility",
+      "fromStatus": "published",
+      "target": "/guides/usb-c-vs-thunderbolt-vs-usb4/",
+      "anchor": "USB-C vs Thunderbolt vs USB4",
+      "type": "draft",
+      "status": "live",
+      "reason": "Host port capabilities are the first compatibility check"
+    },
+    {
+      "fromId": "15",
+      "fromSlug": "dual-monitor-dock-compatibility",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-a-usb-c-cable/",
+      "anchor": "how to choose a USB-C cable",
+      "type": "draft",
+      "status": "live",
+      "reason": "Cable ratings are a common cause of missing displays"
+    },
+    {
+      "fromId": "15",
+      "fromSlug": "dual-monitor-dock-compatibility",
+      "fromStatus": "published",
+      "target": "/guides/usb-c-hub-vs-docking-station-vs-kvm-switch/",
+      "anchor": "USB-C hub vs docking station vs KVM switch",
+      "type": "draft",
+      "status": "live",
+      "reason": "Choosing the right device class before checking compatibility"
+    },
+    {
+      "fromId": "15",
+      "fromSlug": "dual-monitor-dock-compatibility",
+      "fromStatus": "published",
+      "target": "/guides/monitor-resolution-ppi-and-scaling/",
+      "anchor": "monitor resolution, PPI, and scaling",
+      "type": "draft",
+      "status": "live",
+      "reason": "Resolution and scaling affect bandwidth and readability"
+    },
+    {
+      "fromId": "15",
+      "fromSlug": "dual-monitor-dock-compatibility",
+      "fromStatus": "published",
+      "target": "/guides/60hz-vs-120hz-vs-144hz-monitors/",
+      "anchor": "60Hz vs 120Hz vs 144Hz monitors",
+      "type": "draft",
+      "status": "live",
+      "reason": "Refresh rate choices affect dock bandwidth"
+    },
+    {
+      "fromId": "15",
+      "fromSlug": "dual-monitor-dock-compatibility",
+      "fromStatus": "published",
+      "target": "/reviews/best-usbc-dock-macbook/",
+      "anchor": "best USB-C docks for MacBook",
+      "type": "existing",
+      "status": "live",
+      "reason": "Dock roundup with Mac display limits"
+    },
+    {
+      "fromId": "15",
+      "fromSlug": "dual-monitor-dock-compatibility",
+      "fromStatus": "published",
+      "target": "/best/best-monitor-for-macbook/",
+      "anchor": "best monitor for MacBook",
+      "type": "existing",
+      "status": "live",
+      "reason": "Monitor pairing for Mac docks"
+    },
+    {
+      "fromId": "15",
+      "fromSlug": "dual-monitor-dock-compatibility",
+      "fromStatus": "published",
+      "target": "/guides/external-monitor-setup/",
+      "anchor": "external monitor setup",
+      "type": "existing",
+      "status": "live",
+      "reason": "General setup steps after compatibility is confirmed"
+    },
+    {
+      "fromId": "16",
+      "fromSlug": "monitor-resolution-ppi-and-scaling",
+      "fromStatus": "published",
+      "target": "/guides/60hz-vs-120hz-vs-144hz-monitors/",
+      "anchor": "60Hz vs 120Hz vs 144Hz monitors",
+      "type": "draft",
+      "status": "live",
+      "reason": "Refresh rate is the other half of the bandwidth and smoothness question"
+    },
+    {
+      "fromId": "16",
+      "fromSlug": "monitor-resolution-ppi-and-scaling",
+      "fromStatus": "published",
+      "target": "/guides/dual-monitor-dock-compatibility/",
+      "anchor": "dual monitor dock compatibility",
+      "type": "draft",
+      "status": "live",
+      "reason": "Resolution choices must fit the dock and host limits"
+    },
+    {
+      "fromId": "16",
+      "fromSlug": "monitor-resolution-ppi-and-scaling",
+      "fromStatus": "published",
+      "target": "/guides/displaylink-vs-native-usb-c-display-output/",
+      "anchor": "DisplayLink vs native USB-C display output",
+      "type": "draft",
+      "status": "live",
+      "reason": "High-resolution displays depend on the display path"
+    },
+    {
+      "fromId": "16",
+      "fromSlug": "monitor-resolution-ppi-and-scaling",
+      "fromStatus": "published",
+      "target": "/guides/how-to-choose-a-usb-c-cable/",
+      "anchor": "how to choose a USB-C cable",
+      "type": "draft",
+      "status": "live",
+      "reason": "Video capability and bandwidth ratings matter for high-resolution monitors"
+    },
+    {
+      "fromId": "16",
+      "fromSlug": "monitor-resolution-ppi-and-scaling",
+      "fromStatus": "published",
+      "target": "/best/best-4k-monitor/",
+      "anchor": "best 4K monitors",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup for the most common high-resolution tier"
+    },
+    {
+      "fromId": "16",
+      "fromSlug": "monitor-resolution-ppi-and-scaling",
+      "fromStatus": "published",
+      "target": "/best/best-monitor-for-macbook/",
+      "anchor": "best monitor for MacBook",
+      "type": "existing",
+      "status": "live",
+      "reason": "Mac pairing advice where PPI and scaling matter"
+    },
+    {
+      "fromId": "16",
+      "fromSlug": "monitor-resolution-ppi-and-scaling",
+      "fromStatus": "published",
+      "target": "/best/best-monitor-for-work/",
+      "anchor": "best monitors for work",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup"
+    },
+    {
+      "fromId": "16",
+      "fromSlug": "monitor-resolution-ppi-and-scaling",
+      "fromStatus": "published",
+      "target": "/guides/external-monitor-setup/",
+      "anchor": "external monitor setup",
+      "type": "existing",
+      "status": "live",
+      "reason": "Setup steps after choosing a monitor"
+    },
+    {
+      "fromId": "17",
+      "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+      "fromStatus": "published",
+      "target": "/guides/monitor-resolution-ppi-and-scaling/",
+      "anchor": "monitor resolution, PPI, and scaling",
+      "type": "draft",
+      "status": "live",
+      "reason": "Refresh rate and resolution together determine bandwidth and sharpness"
+    },
+    {
+      "fromId": "17",
+      "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+      "fromStatus": "published",
+      "target": "/guides/dual-monitor-dock-compatibility/",
+      "anchor": "dual monitor dock compatibility",
+      "type": "draft",
+      "status": "live",
+      "reason": "High-refresh displays depend on dock and host limits"
+    },
+    {
+      "fromId": "17",
+      "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+      "fromStatus": "published",
+      "target": "/guides/displaylink-vs-native-usb-c-display-output/",
+      "anchor": "DisplayLink vs native USB-C display output",
+      "type": "draft",
+      "status": "live",
+      "reason": "High-refresh gaming is better served by native output"
+    },
+    {
+      "fromId": "17",
+      "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+      "fromStatus": "published",
+      "target": "/guides/usb-c-vs-thunderbolt-vs-usb4/",
+      "anchor": "USB-C vs Thunderbolt vs USB4",
+      "type": "draft",
+      "status": "live",
+      "reason": "Port bandwidth determines available refresh rates"
+    },
+    {
+      "fromId": "17",
+      "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+      "fromStatus": "published",
+      "target": "/best/best-gaming-monitor/",
+      "anchor": "best gaming monitors",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup for high-refresh displays"
+    },
+    {
+      "fromId": "17",
+      "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+      "fromStatus": "published",
+      "target": "/best/best-4k-monitor/",
+      "anchor": "best 4K monitors",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup for 4K panels"
+    },
+    {
+      "fromId": "17",
+      "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+      "fromStatus": "published",
+      "target": "/best/best-monitor-for-work/",
+      "anchor": "best monitors for work",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup"
+    },
+    {
+      "fromId": "17",
+      "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+      "fromStatus": "published",
+      "target": "/guides/external-monitor-setup/",
+      "anchor": "external monitor setup",
+      "type": "existing",
+      "status": "live",
+      "reason": "Setup steps after choosing a refresh rate"
+    },
+    {
+      "fromId": "18",
+      "fromSlug": "mechanical-keyboard-sizes",
+      "fromStatus": "published",
+      "target": "/guides/linear-vs-tactile-vs-clicky-keyboard-switches/",
+      "anchor": "linear vs tactile vs clicky keyboard switches",
+      "type": "draft",
+      "status": "live",
+      "reason": "Size is only half the decision; switch feel is the other half"
+    },
+    {
+      "fromId": "18",
+      "fromSlug": "mechanical-keyboard-sizes",
+      "fromStatus": "published",
+      "target": "/guides/mouse-dpi-vs-polling-rate-vs-sensor/",
+      "anchor": "mouse DPI vs polling rate vs sensor",
+      "type": "draft",
+      "status": "live",
+      "reason": "A smaller keyboard frees desk space for mouse movement"
+    },
+    {
+      "fromId": "18",
+      "fromSlug": "mechanical-keyboard-sizes",
+      "fromStatus": "published",
+      "target": "/reviews/best-mechanical-keyboards-2026/",
+      "anchor": "best mechanical keyboards of 2026",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup across sizes"
+    },
+    {
+      "fromId": "18",
+      "fromSlug": "mechanical-keyboard-sizes",
+      "fromStatus": "published",
+      "target": "/best/best-tkl-keyboard/",
+      "anchor": "best TKL keyboards",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup for 80% layouts"
+    },
+    {
+      "fromId": "18",
+      "fromSlug": "mechanical-keyboard-sizes",
+      "fromStatus": "published",
+      "target": "/reviews/keychron-k8-review/",
+      "anchor": "Keychron K8 review",
+      "type": "existing",
+      "status": "live",
+      "reason": "Example of a TKL model"
+    },
+    {
+      "fromId": "18",
+      "fromSlug": "mechanical-keyboard-sizes",
+      "fromStatus": "published",
+      "target": "/reviews/keychron-k8-vs-keychron-q1/",
+      "anchor": "Keychron K8 vs Keychron Q1",
+      "type": "existing",
+      "status": "live",
+      "reason": "Compares a TKL and a 75% keyboard"
+    },
+    {
+      "fromId": "18",
+      "fromSlug": "mechanical-keyboard-sizes",
+      "fromStatus": "published",
+      "target": "/best/best-mechanical-keyboard/",
+      "anchor": "best mechanical keyboard picks",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup"
+    },
+    {
+      "fromId": "18",
+      "fromSlug": "mechanical-keyboard-sizes",
+      "fromStatus": "published",
+      "target": "/reviews/best-office-mechanical-keyboard/",
+      "anchor": "best office mechanical keyboards",
+      "type": "existing",
+      "status": "live",
+      "reason": "Quiet layouts for shared offices"
+    },
+    {
+      "fromId": "19",
+      "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+      "fromStatus": "published",
+      "target": "/guides/mechanical-keyboard-sizes/",
+      "anchor": "mechanical keyboard sizes",
+      "type": "draft",
+      "status": "live",
+      "reason": "Layout size and switch type are the two main keyboard decisions"
+    },
+    {
+      "fromId": "19",
+      "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+      "fromStatus": "published",
+      "target": "/guides/mouse-dpi-vs-polling-rate-vs-sensor/",
+      "anchor": "mouse DPI vs polling rate vs sensor",
+      "type": "draft",
+      "status": "live",
+      "reason": "Keyboard and mouse settings are chosen together for a desk setup"
+    },
+    {
+      "fromId": "19",
+      "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+      "fromStatus": "published",
+      "target": "/reviews/best-mechanical-keyboards-2026/",
+      "anchor": "best mechanical keyboards of 2026",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup with different switch options"
+    },
+    {
+      "fromId": "19",
+      "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+      "fromStatus": "published",
+      "target": "/reviews/best-office-mechanical-keyboard/",
+      "anchor": "best office mechanical keyboards",
+      "type": "existing",
+      "status": "live",
+      "reason": "Quieter switch options for shared spaces"
+    },
+    {
+      "fromId": "19",
+      "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+      "fromStatus": "published",
+      "target": "/best/best-mechanical-keyboard/",
+      "anchor": "best mechanical keyboard picks",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup"
+    },
+    {
+      "fromId": "19",
+      "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+      "fromStatus": "published",
+      "target": "/best/best-tkl-keyboard/",
+      "anchor": "best TKL keyboards",
+      "type": "existing",
+      "status": "live",
+      "reason": "Popular layout for tactile and linear switches"
+    },
+    {
+      "fromId": "19",
+      "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+      "fromStatus": "published",
+      "target": "/reviews/keychron-k8-review/",
+      "anchor": "Keychron K8 review",
+      "type": "existing",
+      "status": "live",
+      "reason": "Keyboard review covering switch options"
+    },
+    {
+      "fromId": "19",
+      "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+      "fromStatus": "published",
+      "target": "/reviews/keychron-q1-review/",
+      "anchor": "Keychron Q1 review",
+      "type": "existing",
+      "status": "live",
+      "reason": "Hot-swappable keyboard example"
+    },
+    {
+      "fromId": "20",
+      "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+      "fromStatus": "published",
+      "target": "/guides/linear-vs-tactile-vs-clicky-keyboard-switches/",
+      "anchor": "linear vs tactile vs clicky keyboard switches",
+      "type": "draft",
+      "status": "live",
+      "reason": "Keyboard switch noise affects the same desk environment as mouse use"
+    },
+    {
+      "fromId": "20",
+      "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+      "fromStatus": "published",
+      "target": "/guides/mechanical-keyboard-sizes/",
+      "anchor": "mechanical keyboard sizes",
+      "type": "draft",
+      "status": "live",
+      "reason": "Desk space freed by a smaller keyboard changes mouse setup"
+    },
+    {
+      "fromId": "20",
+      "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+      "fromStatus": "published",
+      "target": "/guides/60hz-vs-120hz-vs-144hz-monitors/",
+      "anchor": "60Hz vs 120Hz vs 144Hz monitors",
+      "type": "draft",
+      "status": "live",
+      "reason": "High polling rates are most noticeable on high-refresh displays"
+    },
+    {
+      "fromId": "20",
+      "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+      "fromStatus": "published",
+      "target": "/reviews/best-wireless-mouse-work/",
+      "anchor": "best wireless mice for work",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup for office use"
+    },
+    {
+      "fromId": "20",
+      "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+      "fromStatus": "published",
+      "target": "/reviews/razer-deathadder-v3-pro-review/",
+      "anchor": "Razer DeathAdder V3 Pro review",
+      "type": "existing",
+      "status": "live",
+      "reason": "Gaming mouse review covering DPI and polling"
+    },
+    {
+      "fromId": "20",
+      "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+      "fromStatus": "published",
+      "target": "/reviews/logitech-mx-master-3s-review/",
+      "anchor": "Logitech MX Master 3S review",
+      "type": "existing",
+      "status": "live",
+      "reason": "Productivity mouse example"
+    },
+    {
+      "fromId": "20",
+      "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+      "fromStatus": "published",
+      "target": "/best/best-gaming-mouse/",
+      "anchor": "best gaming mice",
+      "type": "existing",
+      "status": "live",
+      "reason": "Product roundup"
+    },
+    {
+      "fromId": "20",
+      "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+      "fromStatus": "published",
+      "target": "/best/best-ergonomic-mouse/",
+      "anchor": "best ergonomic mice",
+      "type": "existing",
+      "status": "live",
+      "reason": "Comfort matters more than sensor specs for office work"
+    }
+  ],
+  "inbound": [
+    {
+      "target": "/best/best-4k-monitor/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "16",
+          "fromSlug": "monitor-resolution-ppi-and-scaling",
+          "anchor": "best 4K monitors"
+        },
+        {
+          "fromId": "17",
+          "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+          "anchor": "best 4K monitors"
+        }
+      ]
+    },
+    {
+      "target": "/best/best-docking-station/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "13",
+          "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+          "anchor": "best docking stations"
+        },
+        {
+          "fromId": "14",
+          "fromSlug": "displaylink-vs-native-usb-c-display-output",
+          "anchor": "best docking stations"
+        }
+      ]
+    },
+    {
+      "target": "/best/best-ergonomic-mouse/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "20",
+          "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+          "anchor": "best ergonomic mice"
+        }
+      ]
+    },
+    {
+      "target": "/best/best-gaming-monitor/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "17",
+          "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+          "anchor": "best gaming monitors"
+        }
+      ]
+    },
+    {
+      "target": "/best/best-gaming-mouse/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "20",
+          "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+          "anchor": "best gaming mice"
+        }
+      ]
+    },
+    {
+      "target": "/best/best-grammar-checker/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "09",
+          "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+          "anchor": "best grammar checkers"
+        }
+      ]
+    },
+    {
+      "target": "/best/best-mechanical-keyboard/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "18",
+          "fromSlug": "mechanical-keyboard-sizes",
+          "anchor": "best mechanical keyboard picks"
+        },
+        {
+          "fromId": "19",
+          "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+          "anchor": "best mechanical keyboard picks"
+        }
+      ]
+    },
+    {
+      "target": "/best/best-monitor-for-macbook/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "15",
+          "fromSlug": "dual-monitor-dock-compatibility",
+          "anchor": "best monitor for MacBook"
+        },
+        {
+          "fromId": "16",
+          "fromSlug": "monitor-resolution-ppi-and-scaling",
+          "anchor": "best monitor for MacBook"
+        }
+      ]
+    },
+    {
+      "target": "/best/best-monitor-for-work/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "16",
+          "fromSlug": "monitor-resolution-ppi-and-scaling",
+          "anchor": "best monitors for work"
+        },
+        {
+          "fromId": "17",
+          "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+          "anchor": "best monitors for work"
+        }
+      ]
+    },
+    {
+      "target": "/best/best-note-taking-app/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "07",
+          "fromSlug": "ai-meeting-notes-explained",
+          "anchor": "best note-taking apps"
+        }
+      ]
+    },
+    {
+      "target": "/best/best-thunderbolt-4-dock/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "11",
+          "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+          "anchor": "best Thunderbolt 4 docks"
+        }
+      ]
+    },
+    {
+      "target": "/best/best-tkl-keyboard/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "18",
+          "fromSlug": "mechanical-keyboard-sizes",
+          "anchor": "best TKL keyboards"
+        },
+        {
+          "fromId": "19",
+          "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+          "anchor": "best TKL keyboards"
+        }
+      ]
+    },
+    {
+      "target": "/best/best-usb-c-hub/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "12",
+          "fromSlug": "how-to-choose-a-usb-c-cable",
+          "anchor": "best USB-C hubs"
+        }
+      ]
+    },
+    {
+      "target": "/guides/60hz-vs-120hz-vs-144hz-monitors/",
+      "count": 3,
+      "links": [
+        {
+          "fromId": "15",
+          "fromSlug": "dual-monitor-dock-compatibility",
+          "anchor": "60Hz vs 120Hz vs 144Hz monitors"
+        },
+        {
+          "fromId": "16",
+          "fromSlug": "monitor-resolution-ppi-and-scaling",
+          "anchor": "60Hz vs 120Hz vs 144Hz monitors"
+        },
+        {
+          "fromId": "20",
+          "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+          "anchor": "60Hz vs 120Hz vs 144Hz monitors"
+        }
+      ]
+    },
+    {
+      "target": "/guides/agents-vs-chatbots-vs-workflow-automation/",
+      "count": 5,
+      "links": [
+        {
+          "fromId": "02",
+          "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+          "anchor": "agents vs chatbots vs workflow automation"
+        },
+        {
+          "fromId": "03",
+          "fromSlug": "local-ai-vs-cloud-ai-2026",
+          "anchor": "agents vs chatbots vs workflow automation"
+        },
+        {
+          "fromId": "04",
+          "fromSlug": "how-to-choose-an-ai-model",
+          "anchor": "agents vs chatbots vs workflow automation"
+        },
+        {
+          "fromId": "05",
+          "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+          "anchor": "agents vs chatbots vs workflow automation"
+        },
+        {
+          "fromId": "06",
+          "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+          "anchor": "agents vs chatbots vs workflow automation"
+        }
+      ]
+    },
+    {
+      "target": "/guides/ai-coding-assistant-privacy/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "05",
+          "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+          "anchor": "AI coding assistant privacy"
+        }
+      ]
+    },
+    {
+      "target": "/guides/ai-coding-assistant-vs-ai-coding-agent/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "01",
+          "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+          "anchor": "AI coding assistant vs AI coding agent"
+        },
+        {
+          "fromId": "06",
+          "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+          "anchor": "AI coding assistant vs AI coding agent"
+        }
+      ]
+    },
+    {
+      "target": "/guides/ai-file-upload-privacy/",
+      "count": 3,
+      "links": [
+        {
+          "fromId": "02",
+          "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+          "anchor": "AI file upload privacy"
+        },
+        {
+          "fromId": "03",
+          "fromSlug": "local-ai-vs-cloud-ai-2026",
+          "anchor": "AI file upload privacy"
+        },
+        {
+          "fromId": "08",
+          "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+          "anchor": "AI file upload privacy"
+        }
+      ]
+    },
+    {
+      "target": "/guides/ai-meeting-notes-explained/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "08",
+          "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+          "anchor": "AI meeting notes explained"
+        },
+        {
+          "fromId": "09",
+          "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+          "anchor": "AI meeting notes explained"
+        }
+      ]
+    },
+    {
+      "target": "/guides/ai-writing-tool-vs-grammar-checker-vs-chatbot/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "07",
+          "fromSlug": "ai-meeting-notes-explained",
+          "anchor": "AI writing tool vs grammar checker vs chatbot"
+        },
+        {
+          "fromId": "10",
+          "fromSlug": "how-to-choose-an-ai-image-generator",
+          "anchor": "AI writing tool vs grammar checker vs chatbot"
+        }
+      ]
+    },
+    {
+      "target": "/guides/analyze-excel-csv-files-with-ai-safely/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "02",
+          "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+          "anchor": "analyze Excel and CSV files with AI safely"
+        },
+        {
+          "fromId": "07",
+          "fromSlug": "ai-meeting-notes-explained",
+          "anchor": "analyze Excel and CSV files with AI safely"
+        }
+      ]
+    },
+    {
+      "target": "/guides/claude-ai-watermark/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "10",
+          "fromSlug": "how-to-choose-an-ai-image-generator",
+          "anchor": "Claude AI watermark"
+        }
+      ]
+    },
+    {
+      "target": "/guides/displaylink-vs-native-usb-c-display-output/",
+      "count": 6,
+      "links": [
+        {
+          "fromId": "11",
+          "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+          "anchor": "DisplayLink vs native USB-C display output"
+        },
+        {
+          "fromId": "12",
+          "fromSlug": "how-to-choose-a-usb-c-cable",
+          "anchor": "DisplayLink vs native USB-C display output"
+        },
+        {
+          "fromId": "13",
+          "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+          "anchor": "DisplayLink vs native USB-C display output"
+        },
+        {
+          "fromId": "15",
+          "fromSlug": "dual-monitor-dock-compatibility",
+          "anchor": "DisplayLink vs native USB-C display output"
+        },
+        {
+          "fromId": "16",
+          "fromSlug": "monitor-resolution-ppi-and-scaling",
+          "anchor": "DisplayLink vs native USB-C display output"
+        },
+        {
+          "fromId": "17",
+          "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+          "anchor": "DisplayLink vs native USB-C display output"
+        }
+      ]
+    },
+    {
+      "target": "/guides/dual-monitor-dock-compatibility/",
+      "count": 5,
+      "links": [
+        {
+          "fromId": "11",
+          "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+          "anchor": "dual monitor dock compatibility"
+        },
+        {
+          "fromId": "13",
+          "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+          "anchor": "dual monitor dock compatibility"
+        },
+        {
+          "fromId": "14",
+          "fromSlug": "displaylink-vs-native-usb-c-display-output",
+          "anchor": "dual monitor dock compatibility"
+        },
+        {
+          "fromId": "16",
+          "fromSlug": "monitor-resolution-ppi-and-scaling",
+          "anchor": "dual monitor dock compatibility"
+        },
+        {
+          "fromId": "17",
+          "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+          "anchor": "dual monitor dock compatibility"
+        }
+      ]
+    },
+    {
+      "target": "/guides/external-monitor-setup/",
+      "count": 3,
+      "links": [
+        {
+          "fromId": "15",
+          "fromSlug": "dual-monitor-dock-compatibility",
+          "anchor": "external monitor setup"
+        },
+        {
+          "fromId": "16",
+          "fromSlug": "monitor-resolution-ppi-and-scaling",
+          "anchor": "external monitor setup"
+        },
+        {
+          "fromId": "17",
+          "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+          "anchor": "external monitor setup"
+        }
+      ]
+    },
+    {
+      "target": "/guides/fact-check-ai-answers/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "06",
+          "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+          "anchor": "fact-check AI answers"
+        }
+      ]
+    },
+    {
+      "target": "/guides/how-to-choose-a-usb-c-cable/",
+      "count": 5,
+      "links": [
+        {
+          "fromId": "11",
+          "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+          "anchor": "how to choose a USB-C cable"
+        },
+        {
+          "fromId": "13",
+          "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+          "anchor": "how to choose a USB-C cable"
+        },
+        {
+          "fromId": "14",
+          "fromSlug": "displaylink-vs-native-usb-c-display-output",
+          "anchor": "how to choose a USB-C cable"
+        },
+        {
+          "fromId": "15",
+          "fromSlug": "dual-monitor-dock-compatibility",
+          "anchor": "how to choose a USB-C cable"
+        },
+        {
+          "fromId": "16",
+          "fromSlug": "monitor-resolution-ppi-and-scaling",
+          "anchor": "how to choose a USB-C cable"
+        }
+      ]
+    },
+    {
+      "target": "/guides/how-to-choose-an-ai-image-generator/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "06",
+          "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+          "anchor": "how to choose an AI image generator"
+        },
+        {
+          "fromId": "09",
+          "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+          "anchor": "how to choose an AI image generator"
+        }
+      ]
+    },
+    {
+      "target": "/guides/how-to-choose-an-ai-model/",
+      "count": 7,
+      "links": [
+        {
+          "fromId": "01",
+          "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+          "anchor": "how to choose an AI model"
+        },
+        {
+          "fromId": "02",
+          "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+          "anchor": "how to choose an AI model"
+        },
+        {
+          "fromId": "03",
+          "fromSlug": "local-ai-vs-cloud-ai-2026",
+          "anchor": "how to choose an AI model"
+        },
+        {
+          "fromId": "05",
+          "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+          "anchor": "how to choose an AI model"
+        },
+        {
+          "fromId": "06",
+          "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+          "anchor": "how to choose an AI model"
+        },
+        {
+          "fromId": "09",
+          "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+          "anchor": "how to choose an AI model"
+        },
+        {
+          "fromId": "10",
+          "fromSlug": "how-to-choose-an-ai-image-generator",
+          "anchor": "how to choose an AI model"
+        }
+      ]
+    },
+    {
+      "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+      "count": 7,
+      "links": [
+        {
+          "fromId": "01",
+          "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+          "anchor": "evaluate an AI tool before paying"
+        },
+        {
+          "fromId": "04",
+          "fromSlug": "how-to-choose-an-ai-model",
+          "anchor": "evaluate an AI tool before paying"
+        },
+        {
+          "fromId": "05",
+          "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+          "anchor": "evaluate an AI tool before paying"
+        },
+        {
+          "fromId": "07",
+          "fromSlug": "ai-meeting-notes-explained",
+          "anchor": "evaluate an AI tool before paying"
+        },
+        {
+          "fromId": "08",
+          "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+          "anchor": "evaluate an AI tool before paying"
+        },
+        {
+          "fromId": "09",
+          "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+          "anchor": "evaluate an AI tool before paying"
+        },
+        {
+          "fromId": "10",
+          "fromSlug": "how-to-choose-an-ai-image-generator",
+          "anchor": "evaluate an AI tool before paying"
+        }
+      ]
+    },
+    {
+      "target": "/guides/linear-vs-tactile-vs-clicky-keyboard-switches/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "18",
+          "fromSlug": "mechanical-keyboard-sizes",
+          "anchor": "linear vs tactile vs clicky keyboard switches"
+        },
+        {
+          "fromId": "20",
+          "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+          "anchor": "linear vs tactile vs clicky keyboard switches"
+        }
+      ]
+    },
+    {
+      "target": "/guides/local-ai-vs-cloud-ai-2026/",
+      "count": 4,
+      "links": [
+        {
+          "fromId": "02",
+          "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+          "anchor": "local AI vs cloud AI"
+        },
+        {
+          "fromId": "04",
+          "fromSlug": "how-to-choose-an-ai-model",
+          "anchor": "local AI vs cloud AI"
+        },
+        {
+          "fromId": "06",
+          "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+          "anchor": "local AI vs cloud AI"
+        },
+        {
+          "fromId": "08",
+          "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+          "anchor": "local AI vs cloud AI"
+        }
+      ]
+    },
+    {
+      "target": "/guides/mechanical-keyboard-sizes/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "19",
+          "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+          "anchor": "mechanical keyboard sizes"
+        },
+        {
+          "fromId": "20",
+          "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+          "anchor": "mechanical keyboard sizes"
+        }
+      ]
+    },
+    {
+      "target": "/guides/monitor-resolution-ppi-and-scaling/",
+      "count": 3,
+      "links": [
+        {
+          "fromId": "14",
+          "fromSlug": "displaylink-vs-native-usb-c-display-output",
+          "anchor": "monitor resolution, PPI, and scaling"
+        },
+        {
+          "fromId": "15",
+          "fromSlug": "dual-monitor-dock-compatibility",
+          "anchor": "monitor resolution, PPI, and scaling"
+        },
+        {
+          "fromId": "17",
+          "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+          "anchor": "monitor resolution, PPI, and scaling"
+        }
+      ]
+    },
+    {
+      "target": "/guides/mouse-dpi-vs-polling-rate-vs-sensor/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "18",
+          "fromSlug": "mechanical-keyboard-sizes",
+          "anchor": "mouse DPI vs polling rate vs sensor"
+        },
+        {
+          "fromId": "19",
+          "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+          "anchor": "mouse DPI vs polling rate vs sensor"
+        }
+      ]
+    },
+    {
+      "target": "/guides/prompt-injection-explained/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "06",
+          "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+          "anchor": "prompt injection explained"
+        }
+      ]
+    },
+    {
+      "target": "/guides/rag-vs-fine-tuning-vs-long-context-2026/",
+      "count": 3,
+      "links": [
+        {
+          "fromId": "01",
+          "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+          "anchor": "RAG vs fine-tuning vs long context"
+        },
+        {
+          "fromId": "03",
+          "fromSlug": "local-ai-vs-cloud-ai-2026",
+          "anchor": "RAG vs fine-tuning vs long context"
+        },
+        {
+          "fromId": "04",
+          "fromSlug": "how-to-choose-an-ai-model",
+          "anchor": "RAG vs fine-tuning vs long context"
+        }
+      ]
+    },
+    {
+      "target": "/guides/redact-pdf-permanently/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "08",
+          "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+          "anchor": "redact a PDF permanently"
+        }
+      ]
+    },
+    {
+      "target": "/guides/safe-ai-browser-agent-setup/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "01",
+          "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+          "anchor": "set up an AI browser agent safely"
+        }
+      ]
+    },
+    {
+      "target": "/guides/usb-c-hub-vs-docking-station-vs-kvm-switch/",
+      "count": 4,
+      "links": [
+        {
+          "fromId": "11",
+          "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+          "anchor": "USB-C hub vs docking station vs KVM switch"
+        },
+        {
+          "fromId": "12",
+          "fromSlug": "how-to-choose-a-usb-c-cable",
+          "anchor": "USB-C hub vs docking station vs KVM switch"
+        },
+        {
+          "fromId": "14",
+          "fromSlug": "displaylink-vs-native-usb-c-display-output",
+          "anchor": "USB-C hub vs docking station vs KVM switch"
+        },
+        {
+          "fromId": "15",
+          "fromSlug": "dual-monitor-dock-compatibility",
+          "anchor": "USB-C hub vs docking station vs KVM switch"
+        }
+      ]
+    },
+    {
+      "target": "/guides/usb-c-vs-thunderbolt-vs-usb4/",
+      "count": 5,
+      "links": [
+        {
+          "fromId": "12",
+          "fromSlug": "how-to-choose-a-usb-c-cable",
+          "anchor": "USB-C vs Thunderbolt vs USB4"
+        },
+        {
+          "fromId": "13",
+          "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+          "anchor": "USB-C vs Thunderbolt vs USB4"
+        },
+        {
+          "fromId": "14",
+          "fromSlug": "displaylink-vs-native-usb-c-display-output",
+          "anchor": "USB-C vs Thunderbolt vs USB4"
+        },
+        {
+          "fromId": "15",
+          "fromSlug": "dual-monitor-dock-compatibility",
+          "anchor": "USB-C vs Thunderbolt vs USB4"
+        },
+        {
+          "fromId": "17",
+          "fromSlug": "60hz-vs-120hz-vs-144hz-monitors",
+          "anchor": "USB-C vs Thunderbolt vs USB4"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/best-accounting-software-2026/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "08",
+          "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+          "anchor": "best accounting software"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/best-ai-assistants-2026/",
+      "count": 3,
+      "links": [
+        {
+          "fromId": "01",
+          "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+          "anchor": "best AI assistants"
+        },
+        {
+          "fromId": "04",
+          "fromSlug": "how-to-choose-an-ai-model",
+          "anchor": "best AI assistants"
+        },
+        {
+          "fromId": "06",
+          "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+          "anchor": "best AI assistants"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/best-ai-coding-assistant-2026/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "05",
+          "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+          "anchor": "best AI coding assistants"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/best-ai-models-long-context-2026/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "02",
+          "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+          "anchor": "best long-context AI models"
+        },
+        {
+          "fromId": "04",
+          "fromSlug": "how-to-choose-an-ai-model",
+          "anchor": "best long-context models"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/best-ai-writing-tools-2026/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "09",
+          "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+          "anchor": "best AI writing tools"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/best-cloud-storage-2026/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "03",
+          "fromSlug": "local-ai-vs-cloud-ai-2026",
+          "anchor": "best cloud storage"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/best-mechanical-keyboards-2026/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "18",
+          "fromSlug": "mechanical-keyboard-sizes",
+          "anchor": "best mechanical keyboards of 2026"
+        },
+        {
+          "fromId": "19",
+          "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+          "anchor": "best mechanical keyboards of 2026"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/best-office-mechanical-keyboard/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "18",
+          "fromSlug": "mechanical-keyboard-sizes",
+          "anchor": "best office mechanical keyboards"
+        },
+        {
+          "fromId": "19",
+          "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+          "anchor": "best office mechanical keyboards"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/best-open-weight-ai-models-coding-2026/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "02",
+          "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+          "anchor": "best open-weight AI models"
+        },
+        {
+          "fromId": "03",
+          "fromSlug": "local-ai-vs-cloud-ai-2026",
+          "anchor": "best open-weight AI models for coding"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/best-portable-monitor-work/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "14",
+          "fromSlug": "displaylink-vs-native-usb-c-display-output",
+          "anchor": "best portable monitors for work"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/best-usb-c-hub-macbook/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "12",
+          "fromSlug": "how-to-choose-a-usb-c-cable",
+          "anchor": "best USB-C hubs for MacBook"
+        },
+        {
+          "fromId": "13",
+          "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+          "anchor": "best USB-C hubs for MacBook"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/best-usbc-dock-macbook/",
+      "count": 4,
+      "links": [
+        {
+          "fromId": "11",
+          "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+          "anchor": "best USB-C docks for MacBook"
+        },
+        {
+          "fromId": "13",
+          "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+          "anchor": "best USB-C docks for MacBook"
+        },
+        {
+          "fromId": "14",
+          "fromSlug": "displaylink-vs-native-usb-c-display-output",
+          "anchor": "best USB-C docks for MacBook"
+        },
+        {
+          "fromId": "15",
+          "fromSlug": "dual-monitor-dock-compatibility",
+          "anchor": "best USB-C docks for MacBook"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/best-wireless-mouse-work/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "20",
+          "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+          "anchor": "best wireless mice for work"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/caldigit-ts4-review/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "12",
+          "fromSlug": "how-to-choose-a-usb-c-cable",
+          "anchor": "CalDigit TS4 review"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/caldigit-ts4-vs-satechi-thunderbolt-4-dock/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "11",
+          "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+          "anchor": "CalDigit TS4 vs Satechi Thunderbolt 4 dock"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/canva-vs-figma/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "10",
+          "fromSlug": "how-to-choose-an-ai-image-generator",
+          "anchor": "Canva vs Figma"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/chatgpt-vs-gemini/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "04",
+          "fromSlug": "how-to-choose-an-ai-model",
+          "anchor": "ChatGPT vs Gemini"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/claude-code-vs-cursor/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "05",
+          "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+          "anchor": "Claude Code vs Cursor"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/claude-vs-chatgpt/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "04",
+          "fromSlug": "how-to-choose-an-ai-model",
+          "anchor": "Claude vs ChatGPT"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/github-copilot-vs-cursor/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "05",
+          "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+          "anchor": "GitHub Copilot vs Cursor"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/grammarly-vs-prowritingaid/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "09",
+          "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+          "anchor": "Grammarly vs ProWritingAid"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/keychron-k8-review/",
+      "count": 2,
+      "links": [
+        {
+          "fromId": "18",
+          "fromSlug": "mechanical-keyboard-sizes",
+          "anchor": "Keychron K8 review"
+        },
+        {
+          "fromId": "19",
+          "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+          "anchor": "Keychron K8 review"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/keychron-k8-vs-keychron-q1/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "18",
+          "fromSlug": "mechanical-keyboard-sizes",
+          "anchor": "Keychron K8 vs Keychron Q1"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/keychron-q1-review/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "19",
+          "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+          "anchor": "Keychron Q1 review"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/logitech-mx-master-3s-review/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "20",
+          "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+          "anchor": "Logitech MX Master 3S review"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/midjourney-vs-dalle3/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "10",
+          "fromSlug": "how-to-choose-an-ai-image-generator",
+          "anchor": "Midjourney vs DALL-E 3"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/midjourney-vs-stable-diffusion/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "10",
+          "fromSlug": "how-to-choose-an-ai-image-generator",
+          "anchor": "Midjourney vs Stable Diffusion"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/notion-ai-vs-grammarly/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "09",
+          "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+          "anchor": "Notion AI vs Grammarly"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/notion-vs-confluence/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "07",
+          "fromSlug": "ai-meeting-notes-explained",
+          "anchor": "Notion vs Confluence"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/razer-deathadder-v3-pro-review/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "20",
+          "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+          "anchor": "Razer DeathAdder V3 Pro review"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/slack-vs-teams/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "07",
+          "fromSlug": "ai-meeting-notes-explained",
+          "anchor": "Slack vs Teams"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/zapier-vs-make/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "01",
+          "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+          "anchor": "Zapier vs Make"
+        }
+      ]
+    },
+    {
+      "target": "/reviews/zoom-vs-google-meet/",
+      "count": 1,
+      "links": [
+        {
+          "fromId": "07",
+          "fromSlug": "ai-meeting-notes-explained",
+          "anchor": "Zoom vs Google Meet"
+        }
+      ]
+    }
+  ]
+}

@@ -11,8 +11,12 @@ interface Props {
 	title: string;
 	description: string;
 	image?: ImageMetadata;
+	/** Optional absolute or root-relative OG/Twitter image URL (used by published guides). */
+	ogImage?: string;
 	ogType?: string;
 	noindex?: boolean;
+	/** Explicit robots directive; omitted on legacy pages to keep their current output. */
+	robots?: string;
 	/** Optional canonical override (pathname with trailing slash). Default: self-canonical. */
 	canonical?: string;
 	articleSchema?: {
@@ -42,8 +46,10 @@ const {
 	title,
 	description,
 	image = FallbackImage,
+	ogImage,
 	ogType = 'website',
 	noindex = false,
+	robots,
 	canonical,
 	articleSchema,
 	softwareSchema,
@@ -55,6 +61,7 @@ const resolvedCanonicalURL = canonical ? new URL(canonical, Astro.site) : canoni
 
 const siteOrigin = new URL(Astro.site).origin;
 const currentURL = new URL(Astro.url.pathname, Astro.site);
+const resolvedOgImage = ogImage ? new URL(ogImage, siteOrigin) : new URL(image.src, siteOrigin);
 ---
 
 <!-- Global Metadata -->
@@ -79,7 +86,7 @@ const currentURL = new URL(Astro.url.pathname, Astro.site);
 <link rel="canonical" href={resolvedCanonicalURL} />
 
 <!-- Primary Meta Tags -->
-{noindex && <meta name="robots" content="noindex, nofollow" />}
+{robots ? <meta name="robots" content={robots} /> : noindex && <meta name="robots" content="noindex, nofollow" />}
 <title>{title}</title>
 <meta name="title" content={title} />
 <meta name="description" content={description} />
@@ -87,20 +94,23 @@ const currentURL = new URL(Astro.url.pathname, Astro.site);
 <meta name="og:locale" content="en_US" />
 
 <!-- Open Graph / Facebook -->
+<!-- og:url mirrors the canonical, not the request path: a canonical-override
+     source page must advertise the URL it consolidates to, otherwise social
+     crawlers index the duplicate the canonical tag is trying to suppress. -->
 <meta property="og:type" content={ogType} />
-<meta property="og:url" content={canonicalURL} />
+<meta property="og:url" content={resolvedCanonicalURL} />
 <meta property="og:title" content={title} />
 <meta property="og:description" content={description} />
 <meta property="og:site_name" content={SITE_TITLE} />
 <meta property="og:locale" content="en_US" />
-<meta property="og:image" content={new URL(image.src, siteOrigin)} />
+<meta property="og:image" content={resolvedOgImage} />
 
 <!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:url" content={canonicalURL} />
+<meta name="twitter:url" content={resolvedCanonicalURL} />
 <meta name="twitter:title" content={title} />
 <meta name="twitter:description" content={description} />
-<meta name="twitter:image" content={new URL(image.src, siteOrigin)} />
+<meta name="twitter:image" content={resolvedOgImage} />
 <meta name="google-site-verification" content="MaWD-eevKzbPGbi-dPNYwWafiv2nlfvgSJuKBkX8pm8" />
 
 <!-- Schema.org Structured Data: Organization + WebSite -->

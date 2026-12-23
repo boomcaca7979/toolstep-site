@@ -1,0 +1,194 @@
+{
+  "id": "20",
+  "slug": "mouse-dpi-vs-polling-rate-vs-sensor",
+  "title": "Mouse DPI vs Polling Rate vs Sensor",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "mice",
+  "primaryKeyword": "mouse dpi vs polling rate vs sensor",
+  "secondaryKeywords": [
+    "what is mouse dpi",
+    "polling rate vs dpi",
+    "edpi calculator",
+    "mouse sensor specs explained"
+  ],
+  "searchIntent": "Explainer and setup intent: distinguish sensitivity, report rate, and sensor limits, and configure them correctly.",
+  "tags": [
+    "mouse DPI",
+    "polling rate",
+    "mouse sensor",
+    "eDPI",
+    "gaming mouse",
+    "mouse settings"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "Mouse DPI vs Polling Rate vs Sensor",
+    "description": "Mouse DPI, polling rate, and sensor are different specs. Learn what each measures, how eDPI works, and which numbers actually matter for work and gaming.",
+    "canonicalPath": "/guides/mouse-dpi-vs-polling-rate-vs-sensor/",
+    "robots": "index, follow",
+    "ogTitle": "Mouse DPI vs Polling Rate vs Sensor",
+    "ogDescription": "Sensitivity, report rate, and tracking accuracy are three separate things."
+  },
+  "faq": [
+    {
+      "question": "Is higher DPI better on a mouse?",
+      "answer": "No. DPI is commonly used as a synonym for CPI, the count resolution that sets how far the cursor moves per inch of mouse movement. Higher DPI means higher sensitivity, not better tracking. How far the cursor moves also depends on OS pointer speed, pointer acceleration, display scaling, and application sensitivity. Pick a DPI setting that fits your desk, display, and application, then tune in-game or app sensitivity from there."
+    },
+    {
+      "question": "Does polling rate affect DPI?",
+      "answer": "No. Polling rate is how often the mouse reports its position, while DPI/CPI is the count resolution per inch of movement. Raising polling rate from 1,000 Hz to 8,000 Hz does not change cursor speed; it only makes reports arrive more often."
+    },
+    {
+      "question": "What does the sensor specification mean?",
+      "answer": "The sensor is the tracking engine. Its ratings such as maximum CPI/DPI, IPS, acceleration in G, and resolution accuracy describe the limits within which it can track. In normal use, consistency and surface compatibility matter more than the headline maximums."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Change mouse settings",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings",
+      "accessedOn": "2026-12-23",
+      "scope": "Windows mouse pointer speed, Enhance pointer precision, and Additional mouse settings"
+    },
+    {
+      "id": "S2",
+      "title": "Adjust the DPI of your Microsoft Adaptive Mouse",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/surface/accessories/adjust-the-dpi-of-your-microsoft-adaptive-mouse",
+      "accessedOn": "2026-12-23",
+      "scope": "Definition of DPI and how adjusting it changes cursor movement"
+    },
+    {
+      "id": "S3",
+      "title": "Razer DeathAdder V4 Pro",
+      "publisher": "Razer",
+      "url": "https://www.razer.com/gaming-mice/razer-deathadder-v4-pro",
+      "accessedOn": "2026-12-23",
+      "scope": "Focus Pro 45K optical sensor gen-2 specifications and 8,000 Hz wireless polling rate"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "model-capability",
+      "claim": "DPI is commonly used for CPI and is a sensitivity setting, not a quality score",
+      "value": "Microsoft describes adjusting a mouse's DPI as changing how far the cursor moves when the mouse moves, and notes that higher DPI makes the cursor move faster on screen. Mouse sensors measure counts per inch (CPI), and the cursor's on-screen movement also depends on OS pointer speed, pointer acceleration, display scaling, and application input handling.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "Microsoft Adaptive Mouse and general DPI/CPI definition; mapping from counts to screen pixels depends on OS and application settings"
+    },
+    {
+      "factType": "os-compatibility",
+      "claim": "Windows mouse pointer settings",
+      "value": "Microsoft's mouse settings guide points to Start > Settings > Bluetooth & devices > Mouse for the Mouse pointer speed slider and the Enhance pointer precision switch, and to Related settings > Additional mouse settings > Pointer Options for additional pointer behavior options.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Windows 11 and Windows 10 mouse settings"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "Razer Focus Pro 45K sensor ratings",
+      "value": "Razer lists the Focus Pro 45K optical sensor gen-2 in the DeathAdder V4 Pro with up to 45K DPI, 900 IPS, 85 G, and 99.8% resolution accuracy.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Razer DeathAdder V4 Pro; sensor limits are maximum ratings"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Razer DeathAdder V4 Pro polling rate",
+      "value": "Razer states that the DeathAdder V4 Pro is capable of a true 8,000 Hz polling rate with 37% lower latency than the previous generation under standard test conditions.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Razer DeathAdder V4 Pro; connection mode and receiver support affect available polling rate"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/linear-vs-tactile-vs-clicky-keyboard-switches/",
+        "anchor": "linear vs tactile vs clicky keyboard switches",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Keyboard switch noise affects the same desk environment as mouse use"
+      },
+      {
+        "target": "/guides/mechanical-keyboard-sizes/",
+        "anchor": "mechanical keyboard sizes",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Desk space freed by a smaller keyboard changes mouse setup"
+      },
+      {
+        "target": "/guides/60hz-vs-120hz-vs-144hz-monitors/",
+        "anchor": "60Hz vs 120Hz vs 144Hz monitors",
+        "type": "draft",
+        "status": "planned",
+        "reason": "High polling rates are most noticeable on high-refresh displays"
+      },
+      {
+        "target": "/reviews/best-wireless-mouse-work/",
+        "anchor": "best wireless mice for work",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup for office use"
+      },
+      {
+        "target": "/reviews/razer-deathadder-v3-pro-review/",
+        "anchor": "Razer DeathAdder V3 Pro review",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Gaming mouse review covering DPI and polling"
+      },
+      {
+        "target": "/reviews/logitech-mx-master-3s-review/",
+        "anchor": "Logitech MX Master 3S review",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Productivity mouse example"
+      },
+      {
+        "target": "/best/best-gaming-mouse/",
+        "anchor": "best gaming mice",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup"
+      },
+      {
+        "target": "/best/best-ergonomic-mouse/",
+        "anchor": "best ergonomic mice",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Comfort matters more than sensor specs for office work"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "18",
+        "fromSlug": "mechanical-keyboard-sizes",
+        "anchor": "mouse DPI vs polling rate vs sensor",
+        "reason": "A smaller keyboard frees desk space for mouse movement"
+      },
+      {
+        "fromId": "19",
+        "fromSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+        "anchor": "mouse DPI vs polling rate vs sensor",
+        "reason": "Keyboard and mouse settings are chosen together for a desk setup"
+      }
+    ]
+  },
+  "excerpt": "DPI is often used for CPI, polling rate is report frequency, and the sensor sets tracking limits. Separate the three and account for OS and application sensitivity.",
+  "featuredImage": "drafts/assets/images/content-growth/20-mouse-specs.svg",
+  "featuredImageAlt": "Diagram showing how mouse CPI/DPI, polling rate, sensor limits, OS pointer settings, and application sensitivity combine.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/20-mouse-specs.svg"
+}

@@ -1,0 +1,218 @@
+{
+  "id": "09",
+  "slug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+  "title": "AI Writing Tool vs Grammar Checker vs Chatbot",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "ai-writing",
+  "primaryKeyword": "ai writing tool vs grammar checker vs chatbot",
+  "secondaryKeywords": [
+    "grammar checker vs ai writing tool",
+    "chatgpt vs grammarly",
+    "ai writing assistant vs chatbot",
+    "grammar checker vs proofreading tool"
+  ],
+  "searchIntent": "Comparison and buying intent: choose between a focused grammar checker, an AI writing tool, and a general chatbot.",
+  "tags": [
+    "AI writing tool",
+    "grammar checker",
+    "chatbot",
+    "Grammarly",
+    "ChatGPT",
+    "Claude"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "AI Writing Tool vs Grammar Checker vs Chatbot (2026) | ToolStep",
+    "description": "Compare AI writing tools, grammar checkers, and chatbots: what each does, where each fits in a writing workflow, and what to check before paying.",
+    "canonicalPath": "/guides/ai-writing-tool-vs-grammar-checker-vs-chatbot/",
+    "robots": "index, follow",
+    "ogTitle": "AI Writing Tool vs Grammar Checker vs Chatbot",
+    "ogDescription": "Correct, generate, or converse: three different jobs that vendors market with the same words."
+  },
+  "faq": [
+    {
+      "question": "Do I need both a grammar checker and a chatbot?",
+      "answer": "It depends on your workflow. A chatbot helps you draft, restructure, and explore alternatives; a grammar checker gives you a consistent mechanical pass on the final text. They solve different problems, so many writers use both, but whether the extra subscription is worth it depends on how much drafting and polishing you do. Compare the plans you would actually use rather than assuming one combination is cheap for everyone."
+    },
+    {
+      "question": "Is Grammarly still just a grammar checker?",
+      "answer": "No. Grammarly's current site includes proofreading, paragraph rewrites, tone suggestions, a humanizer agent, an AI detector agent, and AI text generation, with free, Pro, and Enterprise plans. It is now a writing assistant with a grammar-checking core."
+    },
+    {
+      "question": "Can I use an AI detector to prove someone used a chatbot?",
+      "answer": "No. AI detectors are probabilistic and produce false positives and false negatives. OpenAI retired its own classifier in 2023 after reporting low accuracy, and research has documented detectors misclassifying non-native English writing as AI-generated. Treat a score as a weak signal, never as proof, and do not base academic or employment decisions on it alone."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Grammarly",
+      "publisher": "Grammarly",
+      "url": "https://www.grammarly.com/",
+      "accessedOn": "2026-12-23",
+      "scope": "Product features, plan tiers, prompt limits, and data-use statement"
+    },
+    {
+      "id": "S2",
+      "title": "Plans and Pricing",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/chatgpt/pricing/",
+      "accessedOn": "2026-12-23",
+      "scope": "ChatGPT plan tiers and included usage"
+    },
+    {
+      "id": "S3",
+      "title": "Claude product overview",
+      "publisher": "Anthropic",
+      "url": "https://claude.com/product/overview",
+      "accessedOn": "2026-12-23",
+      "scope": "Claude assistant capabilities and surfaces"
+    },
+    {
+      "id": "S4",
+      "title": "Plans & pricing",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Claude consumer and team plan tiers"
+    },
+    {
+      "id": "S5",
+      "title": "New AI classifier for indicating AI-written text",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/",
+      "accessedOn": "2026-12-23",
+      "scope": "OpenAI AI Text Classifier launch, reported accuracy, limitations, and retirement"
+    },
+    {
+      "id": "S6",
+      "title": "GPT detectors are biased against non-native English writers",
+      "publisher": "Liang et al. (arXiv:2304.02819)",
+      "url": "https://arxiv.org/abs/2304.02819",
+      "accessedOn": "2026-12-23",
+      "scope": "Study of several widely used GPT detectors on essays by native and non-native English writers"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "product-name",
+      "claim": "Grammarly now spans proofreading, rewriting, tone, and generation",
+      "value": "Grammarly's site lists proofreading, paragraph rewrites, tone suggestions, a humanizer agent, an AI detector agent, and AI text generation across free, Pro, and Enterprise plans.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Grammarly product page; features vary by plan and platform"
+    },
+    {
+      "factType": "price",
+      "claim": "ChatGPT plan cost depends on the plan and usage",
+      "value": "ChatGPT offers different plans, and the cost depends on the plan and usage; the article points readers to OpenAI's official pricing page to compare current plans.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "ChatGPT pricing as referenced in the article; plans and prices change"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "OpenAI retired its AI Text Classifier after reporting low accuracy",
+      "value": "OpenAI launched the AI Text Classifier on January 31, 2023 and retired it on July 20, 2023 because of its low rate of accuracy. OpenAI reported a 26% true-positive rate and a 9% false-positive rate on its evaluation, warned that it was unreliable on texts under about 1,000 characters, and said it was trained only on English.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI's own classifier and evaluation; not a measurement of every detector"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "Widely used GPT detectors misclassified non-native English writing as AI-generated",
+      "value": "Liang et al. report that several widely used GPT detectors consistently misclassified essays by non-native English writers as AI-generated, and that simple prompting strategies could evade detection.",
+      "sourceId": "S6",
+      "verifiedOn": "2026-12-23",
+      "scope": "Specific detectors and essay datasets in the cited study; results may not generalize to every current detector"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+        "anchor": "evaluate an AI tool before paying",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Trial method for writing and grammar subscriptions"
+      },
+      {
+        "target": "/guides/how-to-choose-an-ai-model/",
+        "anchor": "how to choose an AI model",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Model choice behind chatbot writing quality"
+      },
+      {
+        "target": "/guides/ai-meeting-notes-explained/",
+        "anchor": "AI meeting notes explained",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Turning meeting transcripts into written follow-ups"
+      },
+      {
+        "target": "/guides/how-to-choose-an-ai-image-generator/",
+        "anchor": "how to choose an AI image generator",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Adjacent content-creation purchase"
+      },
+      {
+        "target": "/reviews/grammarly-vs-prowritingaid/",
+        "anchor": "Grammarly vs ProWritingAid",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Grammar checker comparison"
+      },
+      {
+        "target": "/reviews/notion-ai-vs-grammarly/",
+        "anchor": "Notion AI vs Grammarly",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Writing assistant comparison"
+      },
+      {
+        "target": "/best/best-grammar-checker/",
+        "anchor": "best grammar checkers",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup"
+      },
+      {
+        "target": "/reviews/best-ai-writing-tools-2026/",
+        "anchor": "best AI writing tools",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Generation-side product roundup"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "07",
+        "fromSlug": "ai-meeting-notes-explained",
+        "anchor": "AI writing tool vs grammar checker vs chatbot",
+        "reason": "Turning meeting notes into follow-up writing"
+      },
+      {
+        "fromId": "10",
+        "fromSlug": "how-to-choose-an-ai-image-generator",
+        "anchor": "AI writing tool vs grammar checker vs chatbot",
+        "reason": "Adjacent content-creation purchase"
+      }
+    ]
+  },
+  "excerpt": "Grammar checkers review existing text, AI writing tools generate new text, and chatbots handle on-demand requests. Pick the category by the job, then compare plans.",
+  "featuredImage": "drafts/assets/images/content-growth/09-writing-categories.svg",
+  "featuredImageAlt": "Diagram comparing a grammar checker, an AI writing tool, and a chatbot by their primary job.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/09-writing-categories.svg"
+}

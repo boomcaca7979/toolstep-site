@@ -1,0 +1,222 @@
+{
+  "id": "12",
+  "slug": "how-to-choose-a-usb-c-cable",
+  "title": "How to Choose a USB-C Cable: Power, Data, and Video",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "docks",
+  "primaryKeyword": "how to choose a usb-c cable",
+  "secondaryKeywords": [
+    "usb-c cable buying guide",
+    "e-marker cable",
+    "240w usb-c cable",
+    "usb-c video cable"
+  ],
+  "searchIntent": "Buying intent: match a USB-C cable's power, data, video, and E-Marker ratings to the device and charger.",
+  "tags": [
+    "USB-C cable",
+    "E-Marker",
+    "USB Power Delivery",
+    "240W",
+    "Thunderbolt cable",
+    "DisplayPort Alt Mode"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "How to Choose a USB-C Cable: Power, Data, and Video",
+    "description": "A USB-C cable has three capabilities to check: power, data, and video. Learn how the E-Marker chip reports them and how to match a cable to your device.",
+    "canonicalPath": "/guides/how-to-choose-a-usb-c-cable/",
+    "robots": "index, follow",
+    "ogTitle": "How to Choose a USB-C Cable: Power, Data, and Video",
+    "ogDescription": "Why two identical-looking USB-C cables behave differently: check power, data, and video, and understand what the E-Marker reports."
+  },
+  "faq": [
+    {
+      "question": "What is an E-Marker in a USB-C cable?",
+      "answer": "An E-Marker is a chip in the cable plug that reports the cable's capabilities to the host — maximum current and voltage, data speed, vendor info, and supported modes. It is an identification mechanism, not a fourth capability or rating. The USB-IF requires E-Markers on USB-C to USB-C cable assemblies except USB 2.0-only 3A cables."
+    },
+    {
+      "question": "Can I use a charging cable for data or video?",
+      "answer": "Usually not at full speed or with video. Many charging cables are USB 2.0 only (480 Mbps) and do not carry DisplayPort video. Check the data and video capabilities, not just the wattage."
+    },
+    {
+      "question": "Do I need a 240W cable for a 100W laptop?",
+      "answer": "No. A 100W-rated cable is sufficient for a 100W device, provided the charger and laptop also support that level. Buying a 240W cable adds headroom for future devices but does not make a 65W charger deliver more power."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Cables and Connectors",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/cable_connector",
+      "accessedOn": "2026-12-23",
+      "scope": "USB-IF cable certification and 60W/240W power labelling requirements"
+    },
+    {
+      "id": "S2",
+      "title": "E-Marker Testing Methodology",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/sites/default/files/E-Marker_Testing_Rev1.2.pdf",
+      "accessedOn": "2026-12-23",
+      "scope": "When USB-C to USB-C cable assemblies require an E-Marker"
+    },
+    {
+      "id": "S3",
+      "title": "USB4",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/usb4",
+      "accessedOn": "2026-12-23",
+      "scope": "USB4 data rates, backward compatibility, and certified cable requirements"
+    },
+    {
+      "id": "S4",
+      "title": "About the Apple Thunderbolt 3 (USB-C) Cable",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/111750",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 3 cable data, video, and charging ratings versus a USB-C charging cable"
+    },
+    {
+      "id": "S5",
+      "title": "About the Apple Thunderbolt 5 Pro Cable",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/118204",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 Pro and Thunderbolt 4 Pro cable ratings"
+    },
+    {
+      "id": "S6",
+      "title": "Use USB-C cables with your Mac",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/guide/mac-help/mchl447b9239/mac",
+      "accessedOn": "2026-12-23",
+      "scope": "Which cables can be used with Thunderbolt and USB-C ports on a Mac"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "USB-C to USB-C cables must be labelled 60W or 240W in the USB-IF program",
+      "value": "The USB-IF requires USB-C to USB-C cables in its certification program to be labelled with a 60W or 240W power rating.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "USB-IF cable program labelling requirement as summarized in the article"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "E-Marker requirement and the USB 2.0 exception",
+      "value": "The USB-IF E-Marker testing methodology requires an E-Marker in USB-C to USB-C cable assemblies except USB 2.0-only cables rated at 3A. The E-Marker is an identification chip that reports current, voltage, data speed, and vendor data; it is not a fourth cable rating.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "USB Type-C cable assemblies; E-Marker reports current, voltage, data speed, and vendor data"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "USB4 and Thunderbolt cable data speeds",
+      "value": "The article lists USB4 at 20/40/80 Gbps alongside Thunderbolt at 40/80 Gbps for cable data ratings.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Cable data-speed tiers as summarized in the article; the article does not repeat the full USB4 specification"
+    },
+    {
+      "factType": "usb-thunderbolt",
+      "claim": "Thunderbolt 3 cable versus a USB-C charging cable",
+      "value": "Apple states its Thunderbolt 3 (USB-C) cable supports Thunderbolt 3 data up to 40 Gbps and USB 3.1 Gen 2 up to 10 Gbps, while an Apple USB-C charging cable is limited to 480 Mbps and does not support video.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "Apple documentation as summarized in the article; the article does not quote DisplayPort or charging wattage ratings for the Thunderbolt 3 cable"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/usb-c-vs-thunderbolt-vs-usb4/",
+        "anchor": "USB-C vs Thunderbolt vs USB4",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Port and protocol background behind cable ratings"
+      },
+      {
+        "target": "/guides/usb-c-hub-vs-docking-station-vs-kvm-switch/",
+        "anchor": "USB-C hub vs docking station vs KVM switch",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Docks and hubs depend on the right cable"
+      },
+      {
+        "target": "/guides/displaylink-vs-native-usb-c-display-output/",
+        "anchor": "DisplayLink vs native USB-C display output",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Video capability is one of the three cable capabilities"
+      },
+      {
+        "target": "/reviews/best-usb-c-hub-macbook/",
+        "anchor": "best USB-C hubs for MacBook",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Hub roundup where cable choice matters"
+      },
+      {
+        "target": "/reviews/caldigit-ts4-review/",
+        "anchor": "CalDigit TS4 review",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Dock review with Thunderbolt cable requirements"
+      },
+      {
+        "target": "/best/best-usb-c-hub/",
+        "anchor": "best USB-C hubs",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "11",
+        "fromSlug": "usb-c-vs-thunderbolt-vs-usb4",
+        "anchor": "how to choose a USB-C cable",
+        "reason": "Cable ratings are half of the link"
+      },
+      {
+        "fromId": "13",
+        "fromSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+        "anchor": "how to choose a USB-C cable",
+        "reason": "Cable ratings are the most common cause of dock and KVM display failures"
+      },
+      {
+        "fromId": "14",
+        "fromSlug": "displaylink-vs-native-usb-c-display-output",
+        "anchor": "how to choose a USB-C cable",
+        "reason": "Cables must carry DisplayPort Alt Mode or USB data at the required rating"
+      },
+      {
+        "fromId": "15",
+        "fromSlug": "dual-monitor-dock-compatibility",
+        "anchor": "how to choose a USB-C cable",
+        "reason": "Cable ratings are a common cause of missing displays"
+      },
+      {
+        "fromId": "16",
+        "fromSlug": "monitor-resolution-ppi-and-scaling",
+        "anchor": "how to choose a USB-C cable",
+        "reason": "Video capability and bandwidth ratings matter for high-resolution monitors"
+      }
+    ]
+  },
+  "excerpt": "USB-C cables have three separate capabilities — power, data, and video — plus an E-Marker chip that identifies what the cable supports. Check the job, not just the wattage.",
+  "featuredImage": "drafts/assets/images/content-growth/12-usb-c-cable-ratings.svg",
+  "featuredImageAlt": "Diagram showing the three USB-C cable capabilities — power, data, and video — with an E-Marker identification band.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/12-usb-c-cable-ratings.svg"
+}

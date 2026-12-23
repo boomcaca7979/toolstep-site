@@ -1,0 +1,61 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.toolstep.top/guides/usb-c-vs-thunderbolt-vs-usb4/#article",
+      "headline": "USB-C vs Thunderbolt vs USB4: What Each Label Actually Means",
+      "description": "USB-C is a connector, USB4 a specification, Thunderbolt a certified implementation. Compare speeds, displays, PCIe, charging, and cable requirements.",
+      "inLanguage": "en",
+      "creativeWorkStatus": "Published",
+      "dateCreated": "2026-12-23",
+      "author": {
+        "@type": "Organization",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.toolstep.top/guides/usb-c-vs-thunderbolt-vs-usb4/"
+      },
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "ToolStep",
+        "url": "https://www.toolstep.top/"
+      },
+      "keywords": "USB-C, Thunderbolt 5, USB4, E-Marker, DisplayPort Alt Mode, cables",
+      "articleSection": "docks",
+      "wordCount": 1526,
+      "datePublished": "2026-12-23",
+      "image": "https://www.toolstep.top/images/guides/content-growth/11-usb-c-layers.svg"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.toolstep.top/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Guides",
+          "item": "https://www.toolstep.top/guides/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "USB-C vs Thunderbolt vs USB4: What Each Label Actually Means",
+          "item": "https://www.toolstep.top/guides/usb-c-vs-thunderbolt-vs-usb4/"
+        }
+      ]
+    }
+  ]
+}

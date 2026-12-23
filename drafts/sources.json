@@ -1,0 +1,1287 @@
+{
+  "generatedAt": "2026-12-23",
+  "count": 128,
+  "uniqueUrls": 90,
+  "entries": [
+    {
+      "articleId": "01",
+      "articleSlug": "agents-vs-chatbots-vs-workflow-automation",
+      "id": "S1",
+      "title": "Building effective agents",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "accessedOn": "2026-12-23",
+      "scope": "Definition of workflows vs agents, orchestration patterns, and when to use each"
+    },
+    {
+      "articleId": "01",
+      "articleSlug": "agents-vs-chatbots-vs-workflow-automation",
+      "id": "S2",
+      "title": "OpenAI Agents SDK",
+      "publisher": "OpenAI",
+      "url": "https://openai.github.io/openai-agents-python/",
+      "accessedOn": "2026-12-23",
+      "scope": "Agent primitives: agents, handoffs, guardrails, sessions, tracing"
+    },
+    {
+      "articleId": "01",
+      "articleSlug": "agents-vs-chatbots-vs-workflow-automation",
+      "id": "S3",
+      "title": "n8n documentation",
+      "publisher": "n8n",
+      "url": "https://docs.n8n.io/",
+      "accessedOn": "2026-12-23",
+      "scope": "Node-based workflow automation, triggers, branching, and integrations"
+    },
+    {
+      "articleId": "01",
+      "articleSlug": "agents-vs-chatbots-vs-workflow-automation",
+      "id": "S4",
+      "title": "Power Automate documentation",
+      "publisher": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/power-automate/",
+      "accessedOn": "2026-12-23",
+      "scope": "Cloud flows built from triggers and actions, and desktop flows for UI automation"
+    },
+    {
+      "articleId": "01",
+      "articleSlug": "agents-vs-chatbots-vs-workflow-automation",
+      "id": "S5",
+      "title": "Deprecations",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "accessedOn": "2026-12-23",
+      "scope": "Retirement of Agent Builder and the /v1/prompts API on November 30, 2026"
+    },
+    {
+      "articleId": "01",
+      "articleSlug": "agents-vs-chatbots-vs-workflow-automation",
+      "id": "S6",
+      "title": "Model Context Protocol: Architecture",
+      "publisher": "Model Context Protocol",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "accessedOn": "2026-12-23",
+      "scope": "Host/client/server architecture and tools, resources, prompts"
+    },
+    {
+      "articleId": "02",
+      "articleSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+      "id": "S1",
+      "title": "Deprecations",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "accessedOn": "2026-12-23",
+      "scope": "Phased retirement of self-serve fine-tuning, existing fine-tuned model availability, and November 30, 2026 retirements"
+    },
+    {
+      "articleId": "02",
+      "articleSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+      "id": "S2",
+      "title": "Migrate from OpenAI Evals",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/guides/evals",
+      "accessedOn": "2026-12-23",
+      "scope": "Evals API and dashboard retirement, retired scope, and Promptfoo migration guidance"
+    },
+    {
+      "articleId": "02",
+      "articleSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+      "id": "S3",
+      "title": "Context windows",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "accessedOn": "2026-12-23",
+      "scope": "Context window behavior, token counting, and the statement that cached prompt prefixes still occupy the context window"
+    },
+    {
+      "articleId": "02",
+      "articleSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+      "id": "S4",
+      "title": "Prompt caching",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "accessedOn": "2026-12-23",
+      "scope": "Cache breakpoints, prefix order, TTL options, and write/read pricing multipliers"
+    },
+    {
+      "articleId": "02",
+      "articleSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+      "id": "S5",
+      "title": "Prompt caching",
+      "publisher": "OpenAI",
+      "url": "https://platform.openai.com/docs/guides/prompt-caching",
+      "accessedOn": "2026-12-23",
+      "scope": "Automatic and explicit prompt caching, minimum cacheable prompt length, and pricing structure"
+    },
+    {
+      "articleId": "02",
+      "articleSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+      "id": "S6",
+      "title": "pgvector",
+      "publisher": "pgvector project (GitHub)",
+      "url": "https://github.com/pgvector/pgvector",
+      "accessedOn": "2026-12-23",
+      "scope": "Vector types, operators, HNSW and IVFFlat indexes, and dimension limits"
+    },
+    {
+      "articleId": "03",
+      "articleSlug": "local-ai-vs-cloud-ai-2026",
+      "id": "S1",
+      "title": "Ollama documentation",
+      "publisher": "Ollama",
+      "url": "https://docs.ollama.com/",
+      "accessedOn": "2026-12-23",
+      "scope": "Supported operating systems, local model execution, and local API"
+    },
+    {
+      "articleId": "03",
+      "articleSlug": "local-ai-vs-cloud-ai-2026",
+      "id": "S2",
+      "title": "Ollama model library",
+      "publisher": "Ollama",
+      "url": "https://ollama.com/search",
+      "accessedOn": "2026-12-23",
+      "scope": "Available open-weight models, parameter sizes, and quantization variants"
+    },
+    {
+      "articleId": "03",
+      "articleSlug": "local-ai-vs-cloud-ai-2026",
+      "id": "S3",
+      "title": "llama.cpp",
+      "publisher": "ggml-org",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "accessedOn": "2026-12-23",
+      "scope": "GGUF inference runtime, CPU/GPU backends, and quantization support"
+    },
+    {
+      "articleId": "03",
+      "articleSlug": "local-ai-vs-cloud-ai-2026",
+      "id": "S4",
+      "title": "Llama 4 Community License Agreement",
+      "publisher": "Meta",
+      "url": "https://www.llama.com/llama4/license/",
+      "accessedOn": "2026-12-23",
+      "scope": "License conditions for Llama 4 models, including the monthly active user threshold and naming requirements"
+    },
+    {
+      "articleId": "03",
+      "articleSlug": "local-ai-vs-cloud-ai-2026",
+      "id": "S5",
+      "title": "API pricing",
+      "publisher": "OpenAI",
+      "url": "https://platform.openai.com/docs/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Per-token pricing, cached input pricing, and batch discounts"
+    },
+    {
+      "articleId": "03",
+      "articleSlug": "local-ai-vs-cloud-ai-2026",
+      "id": "S6",
+      "title": "Pricing",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Per-million-token pricing, batch pricing, and prompt-caching multipliers"
+    },
+    {
+      "articleId": "03",
+      "articleSlug": "local-ai-vs-cloud-ai-2026",
+      "id": "S7",
+      "title": "Gemini API pricing",
+      "publisher": "Google",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Gemini API paid-tier token pricing and free-tier limits"
+    },
+    {
+      "articleId": "04",
+      "articleSlug": "how-to-choose-an-ai-model",
+      "id": "S1",
+      "title": "Models overview",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/about-claude/models/overview",
+      "accessedOn": "2026-12-23",
+      "scope": "Current Claude model families, capabilities, and context windows"
+    },
+    {
+      "articleId": "04",
+      "articleSlug": "how-to-choose-an-ai-model",
+      "id": "S2",
+      "title": "API pricing",
+      "publisher": "OpenAI",
+      "url": "https://platform.openai.com/docs/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Per-token pricing, cached input discounts, and batch pricing"
+    },
+    {
+      "articleId": "04",
+      "articleSlug": "how-to-choose-an-ai-model",
+      "id": "S3",
+      "title": "Pricing",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Per-million-token pricing, batch pricing, and prompt-caching multipliers"
+    },
+    {
+      "articleId": "04",
+      "articleSlug": "how-to-choose-an-ai-model",
+      "id": "S4",
+      "title": "Gemini API pricing",
+      "publisher": "Google",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Gemini API paid-tier rates and free-tier limits"
+    },
+    {
+      "articleId": "04",
+      "articleSlug": "how-to-choose-an-ai-model",
+      "id": "S5",
+      "title": "Pricing",
+      "publisher": "Grok",
+      "url": "https://grok.com/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Consumer plan tiers and separate billing for third-party models"
+    },
+    {
+      "articleId": "04",
+      "articleSlug": "how-to-choose-an-ai-model",
+      "id": "S6",
+      "title": "Deprecations",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "accessedOn": "2026-12-23",
+      "scope": "Published retirement dates for endpoints and hosted tools"
+    },
+    {
+      "articleId": "04",
+      "articleSlug": "how-to-choose-an-ai-model",
+      "id": "S7",
+      "title": "Context windows",
+      "publisher": "Anthropic",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/context-windows",
+      "accessedOn": "2026-12-23",
+      "scope": "How context windows are counted and how cached prefixes are accounted for"
+    },
+    {
+      "articleId": "05",
+      "articleSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "id": "S1",
+      "title": "GitHub Copilot documentation",
+      "publisher": "GitHub",
+      "url": "https://docs.github.com/en/copilot",
+      "accessedOn": "2026-12-23",
+      "scope": "Copilot features, editor integration, chat, and agent capabilities"
+    },
+    {
+      "articleId": "05",
+      "articleSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "id": "S2",
+      "title": "About coding agents",
+      "publisher": "GitHub",
+      "url": "https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent",
+      "accessedOn": "2026-12-23",
+      "scope": "How the Copilot coding agent works on assigned tasks in the background"
+    },
+    {
+      "articleId": "05",
+      "articleSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "id": "S3",
+      "title": "Claude Code overview",
+      "publisher": "Anthropic",
+      "url": "https://code.claude.com/docs/en/overview",
+      "accessedOn": "2026-12-23",
+      "scope": "Claude Code surfaces: terminal, IDE, desktop, and web"
+    },
+    {
+      "articleId": "05",
+      "articleSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "id": "S4",
+      "title": "Cursor is now Grok Build",
+      "publisher": "Grok",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "accessedOn": "2026-12-23",
+      "scope": "November 30, 2026 brand unification, product naming, and what carried over"
+    },
+    {
+      "articleId": "05",
+      "articleSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "id": "S5",
+      "title": "Cursor is now a part of SpaceX",
+      "publisher": "Cursor",
+      "url": "https://cursor.com/en-US/blog/joining-spacex",
+      "accessedOn": "2026-12-23",
+      "scope": "SpaceX acquisition announcement and completion date"
+    },
+    {
+      "articleId": "05",
+      "articleSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "id": "S6",
+      "title": "Grok Build product page",
+      "publisher": "Grok",
+      "url": "https://grok.com/build",
+      "accessedOn": "2026-12-23",
+      "scope": "Current Grok Build product description and download options"
+    },
+    {
+      "articleId": "05",
+      "articleSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "id": "S7",
+      "title": "Agents Window overview",
+      "publisher": "SpaceXSI Docs",
+      "url": "https://docs.grok.com/build",
+      "accessedOn": "2026-12-23",
+      "scope": "Grok Build documentation published on the SpaceXSI Docs site: Agents Window desktop app overview, terminal UI, platform requirements, and agents"
+    },
+    {
+      "articleId": "05",
+      "articleSlug": "ai-coding-assistant-vs-ai-coding-agent",
+      "id": "S8",
+      "title": "OWASP Top 10 for Large Language Model Applications",
+      "publisher": "OWASP GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+      "accessedOn": "2026-12-23",
+      "scope": "LLM application risks including prompt injection and excessive agency"
+    },
+    {
+      "articleId": "06",
+      "articleSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "id": "S1",
+      "title": "Promptfoo documentation: Introduction",
+      "publisher": "Promptfoo",
+      "url": "https://www.promptfoo.dev/docs/intro/",
+      "accessedOn": "2026-12-23",
+      "scope": "Prompt, provider, test, and assert model for repeatable evaluations"
+    },
+    {
+      "articleId": "06",
+      "articleSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "id": "S2",
+      "title": "LangSmith Observability",
+      "publisher": "LangChain",
+      "url": "https://docs.langchain.com/langsmith/observability",
+      "accessedOn": "2026-12-23",
+      "scope": "Tracing and observability for LLM applications"
+    },
+    {
+      "articleId": "06",
+      "articleSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "id": "S3",
+      "title": "Braintrust docs",
+      "publisher": "Braintrust",
+      "url": "https://docs.braintrust.dev/",
+      "accessedOn": "2026-12-23",
+      "scope": "Evaluation and observability platform documentation"
+    },
+    {
+      "articleId": "06",
+      "articleSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "id": "S4",
+      "title": "Deprecations",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "accessedOn": "2026-12-23",
+      "scope": "Published retirement dates for hosted evaluation and agent-building tools"
+    },
+    {
+      "articleId": "06",
+      "articleSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "id": "S5",
+      "title": "Plans & pricing",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Consumer and team plan tiers and usage limits"
+    },
+    {
+      "articleId": "06",
+      "articleSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "id": "S6",
+      "title": "Plans and Pricing",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/chatgpt/pricing/",
+      "accessedOn": "2026-12-23",
+      "scope": "ChatGPT plan tiers and included usage"
+    },
+    {
+      "articleId": "06",
+      "articleSlug": "how-to-evaluate-an-ai-tool-before-paying",
+      "id": "S7",
+      "title": "OWASP Top 10 for Large Language Model Applications",
+      "publisher": "OWASP GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+      "accessedOn": "2026-12-23",
+      "scope": "Security risks to check when a tool accepts files, connectors, or actions"
+    },
+    {
+      "articleId": "07",
+      "articleSlug": "ai-meeting-notes-explained",
+      "id": "S1",
+      "title": "Using Meeting Summary with AI",
+      "publisher": "Zoom",
+      "url": "https://support.zoom.com/hc/en/article?id=zm_kb&sysparm_article=KB0058013",
+      "accessedOn": "2026-12-23",
+      "scope": "Meeting Summary requirements, host controls, limitations, and language support"
+    },
+    {
+      "articleId": "07",
+      "articleSlug": "ai-meeting-notes-explained",
+      "id": "S2",
+      "title": "AI meeting summary",
+      "publisher": "Zoom",
+      "url": "https://www.zoom.com/en/products/ai-assistant/features/ai-note-taking/meeting-summary",
+      "accessedOn": "2026-12-23",
+      "scope": "Difference between summary, transcript, and AI notes; summary structure; plan inclusion"
+    },
+    {
+      "articleId": "07",
+      "articleSlug": "ai-meeting-notes-explained",
+      "id": "S3",
+      "title": "Use intelligent recap in Microsoft Teams meetings without transcription",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/teams/meetings/use-intelligent-recap-microsoft-teams-meetings-without-transcription",
+      "accessedOn": "2026-12-23",
+      "scope": "AI summary from meeting audio, licensing, participant notice, and storage"
+    },
+    {
+      "articleId": "07",
+      "articleSlug": "ai-meeting-notes-explained",
+      "id": "S4",
+      "title": "Otter.ai",
+      "publisher": "Otter",
+      "url": "https://otter.ai/",
+      "accessedOn": "2026-12-23",
+      "scope": "Transcription, summaries, action items, capture methods, and plan tiers"
+    },
+    {
+      "articleId": "07",
+      "articleSlug": "ai-meeting-notes-explained",
+      "id": "S5",
+      "title": "Granola",
+      "publisher": "Granola",
+      "url": "https://www.granola.ai/",
+      "accessedOn": "2026-12-23",
+      "scope": "Bot-free capture, supported platforms, note-taking workflow, and security claims"
+    },
+    {
+      "articleId": "08",
+      "articleSlug": "analyze-excel-csv-files-with-ai-safely",
+      "id": "S1",
+      "title": "Get started with Copilot in Excel",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/agent-mode-in-excel-a2fd6fe4-97ac-416b-b89a-22f4d1357c7a",
+      "accessedOn": "2026-12-23",
+      "scope": "Copilot in Excel capabilities, supported platforms, and licensing notes"
+    },
+    {
+      "articleId": "08",
+      "articleSlug": "analyze-excel-csv-files-with-ai-safely",
+      "id": "S2",
+      "title": "Data analysis with ChatGPT",
+      "publisher": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+      "accessedOn": "2026-12-23",
+      "scope": "Supported file types, spreadsheet preparation, Python analysis, and constraints"
+    },
+    {
+      "articleId": "08",
+      "articleSlug": "analyze-excel-csv-files-with-ai-safely",
+      "id": "S3",
+      "title": "How your data is used to improve model performance",
+      "publisher": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+      "accessedOn": "2026-12-23",
+      "scope": "Training-use defaults for individual plans versus Business, Enterprise, Edu, and API, plus the separate effect of submitting response feedback"
+    },
+    {
+      "articleId": "08",
+      "articleSlug": "analyze-excel-csv-files-with-ai-safely",
+      "id": "S4",
+      "title": "Data, Privacy, and Security for Microsoft Copilot",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365-copilot/microsoft-365-copilot-privacy",
+      "accessedOn": "2026-12-23",
+      "scope": "Copilot data handling, training-use statement, permissions, and retention controls"
+    },
+    {
+      "articleId": "08",
+      "articleSlug": "analyze-excel-csv-files-with-ai-safely",
+      "id": "S5",
+      "title": "Ollama documentation",
+      "publisher": "Ollama",
+      "url": "https://docs.ollama.com/",
+      "accessedOn": "2026-12-23",
+      "scope": "Local execution and local API; optional features and telemetry vary by product"
+    },
+    {
+      "articleId": "09",
+      "articleSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "id": "S1",
+      "title": "Grammarly",
+      "publisher": "Grammarly",
+      "url": "https://www.grammarly.com/",
+      "accessedOn": "2026-12-23",
+      "scope": "Product features, plan tiers, prompt limits, and data-use statement"
+    },
+    {
+      "articleId": "09",
+      "articleSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "id": "S2",
+      "title": "Plans and Pricing",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/chatgpt/pricing/",
+      "accessedOn": "2026-12-23",
+      "scope": "ChatGPT plan tiers and included usage"
+    },
+    {
+      "articleId": "09",
+      "articleSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "id": "S3",
+      "title": "Claude product overview",
+      "publisher": "Anthropic",
+      "url": "https://claude.com/product/overview",
+      "accessedOn": "2026-12-23",
+      "scope": "Claude assistant capabilities and surfaces"
+    },
+    {
+      "articleId": "09",
+      "articleSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "id": "S4",
+      "title": "Plans & pricing",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Claude consumer and team plan tiers"
+    },
+    {
+      "articleId": "09",
+      "articleSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "id": "S5",
+      "title": "New AI classifier for indicating AI-written text",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/index/new-ai-classifier-for-indicating-ai-written-text/",
+      "accessedOn": "2026-12-23",
+      "scope": "OpenAI AI Text Classifier launch, reported accuracy, limitations, and retirement"
+    },
+    {
+      "articleId": "09",
+      "articleSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+      "id": "S6",
+      "title": "GPT detectors are biased against non-native English writers",
+      "publisher": "Liang et al. (arXiv:2304.02819)",
+      "url": "https://arxiv.org/abs/2304.02819",
+      "accessedOn": "2026-12-23",
+      "scope": "Study of several widely used GPT detectors on essays by native and non-native English writers"
+    },
+    {
+      "articleId": "10",
+      "articleSlug": "how-to-choose-an-ai-image-generator",
+      "id": "S1",
+      "title": "Image generation",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/guides/image-generation",
+      "accessedOn": "2026-12-23",
+      "scope": "GPT Image model names, Image API and Responses API paths, editing, and verification requirements"
+    },
+    {
+      "articleId": "10",
+      "articleSlug": "how-to-choose-an-ai-image-generator",
+      "id": "S2",
+      "title": "API pricing",
+      "publisher": "OpenAI",
+      "url": "https://platform.openai.com/docs/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Image generation pricing alongside text model pricing"
+    },
+    {
+      "articleId": "10",
+      "articleSlug": "how-to-choose-an-ai-image-generator",
+      "id": "S3",
+      "title": "Comparing Midjourney Plans",
+      "publisher": "Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "accessedOn": "2026-12-23",
+      "scope": "Plan tiers, GPU time, relax mode, Stealth Mode, and commercial-use threshold"
+    },
+    {
+      "articleId": "10",
+      "articleSlug": "how-to-choose-an-ai-image-generator",
+      "id": "S4",
+      "title": "Adobe Firefly FAQ",
+      "publisher": "Adobe",
+      "url": "https://helpx.adobe.com/firefly/faq.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Commercial use of outputs, training data sources, customer content, and Content Credentials"
+    },
+    {
+      "articleId": "10",
+      "articleSlug": "how-to-choose-an-ai-image-generator",
+      "id": "S5",
+      "title": "Partner models in Firefly Creative Production for Enterprise",
+      "publisher": "Adobe",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-enterprise-features/creative-production/partner-models-in-firefly-creative-production-for-enterprise.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Third-party partner models available in Firefly, model-specific availability, data sharing, and supplemental indemnity scope"
+    },
+    {
+      "articleId": "10",
+      "articleSlug": "how-to-choose-an-ai-image-generator",
+      "id": "S6",
+      "title": "Adobe Firefly",
+      "publisher": "Adobe",
+      "url": "https://www.adobe.com/products/firefly.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Firefly product page: Adobe models plus partner models from Google, OpenAI, ElevenLabs, Luma AI, Runway, and others; commercial-use claims for Adobe Firefly models"
+    },
+    {
+      "articleId": "11",
+      "articleSlug": "usb-c-vs-thunderbolt-vs-usb4",
+      "id": "S1",
+      "title": "Thunderbolt Technology overview",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 3/4/5 specifications, USB4 comparison table, certification, and OS support"
+    },
+    {
+      "articleId": "11",
+      "articleSlug": "usb-c-vs-thunderbolt-vs-usb4",
+      "id": "S2",
+      "title": "USB4",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/usb4",
+      "accessedOn": "2026-12-23",
+      "scope": "USB4 specification overview, data rates, protocol tunneling, and backward compatibility"
+    },
+    {
+      "articleId": "11",
+      "articleSlug": "usb-c-vs-thunderbolt-vs-usb4",
+      "id": "S3",
+      "title": "Cables and Connectors",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/cable_connector",
+      "accessedOn": "2026-12-23",
+      "scope": "USB-IF cable certification, power labelling requirements, and E-Marker testing references"
+    },
+    {
+      "articleId": "11",
+      "articleSlug": "usb-c-vs-thunderbolt-vs-usb4",
+      "id": "S4",
+      "title": "E-Marker Testing Methodology",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/sites/default/files/E-Marker_Testing_Rev1.2.pdf",
+      "accessedOn": "2026-12-23",
+      "scope": "When USB-C to USB-C cable assemblies require an E-Marker"
+    },
+    {
+      "articleId": "11",
+      "articleSlug": "usb-c-vs-thunderbolt-vs-usb4",
+      "id": "S5",
+      "title": "About the Apple Thunderbolt 5 Pro Cable",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/118204",
+      "accessedOn": "2026-12-23",
+      "scope": "Data rates and charging for the Thunderbolt 5 Pro and Thunderbolt 4 Pro cables"
+    },
+    {
+      "articleId": "11",
+      "articleSlug": "usb-c-vs-thunderbolt-vs-usb4",
+      "id": "S6",
+      "title": "About the Apple Thunderbolt 3 (USB-C) Cable",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/111750",
+      "accessedOn": "2026-12-23",
+      "scope": "Data rates, video support, and charging for the Thunderbolt 3 cable versus a USB-C charging cable"
+    },
+    {
+      "articleId": "12",
+      "articleSlug": "how-to-choose-a-usb-c-cable",
+      "id": "S1",
+      "title": "Cables and Connectors",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/cable_connector",
+      "accessedOn": "2026-12-23",
+      "scope": "USB-IF cable certification and 60W/240W power labelling requirements"
+    },
+    {
+      "articleId": "12",
+      "articleSlug": "how-to-choose-a-usb-c-cable",
+      "id": "S2",
+      "title": "E-Marker Testing Methodology",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/sites/default/files/E-Marker_Testing_Rev1.2.pdf",
+      "accessedOn": "2026-12-23",
+      "scope": "When USB-C to USB-C cable assemblies require an E-Marker"
+    },
+    {
+      "articleId": "12",
+      "articleSlug": "how-to-choose-a-usb-c-cable",
+      "id": "S3",
+      "title": "USB4",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/usb4",
+      "accessedOn": "2026-12-23",
+      "scope": "USB4 data rates, backward compatibility, and certified cable requirements"
+    },
+    {
+      "articleId": "12",
+      "articleSlug": "how-to-choose-a-usb-c-cable",
+      "id": "S4",
+      "title": "About the Apple Thunderbolt 3 (USB-C) Cable",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/111750",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 3 cable data, video, and charging ratings versus a USB-C charging cable"
+    },
+    {
+      "articleId": "12",
+      "articleSlug": "how-to-choose-a-usb-c-cable",
+      "id": "S5",
+      "title": "About the Apple Thunderbolt 5 Pro Cable",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/118204",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 Pro and Thunderbolt 4 Pro cable ratings"
+    },
+    {
+      "articleId": "12",
+      "articleSlug": "how-to-choose-a-usb-c-cable",
+      "id": "S6",
+      "title": "Use USB-C cables with your Mac",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/guide/mac-help/mchl447b9239/mac",
+      "accessedOn": "2026-12-23",
+      "scope": "Which cables can be used with Thunderbolt and USB-C ports on a Mac"
+    },
+    {
+      "articleId": "13",
+      "articleSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "id": "S1",
+      "title": "TS5 Thunderbolt 5 Dock",
+      "publisher": "CalDigit",
+      "url": "https://www.caldigit.com/thunderbolt-5-dock/",
+      "accessedOn": "2026-12-23",
+      "scope": "TS5 port list, host power delivery, system requirements, and display support matrix"
+    },
+    {
+      "articleId": "13",
+      "articleSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "id": "S2",
+      "title": "Thunderbolt Technology overview",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 bandwidth, Bandwidth Boost, display and power capabilities, and certification"
+    },
+    {
+      "articleId": "13",
+      "articleSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "id": "S3",
+      "title": "USB4",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/usb4",
+      "accessedOn": "2026-12-23",
+      "scope": "USB4 data rates and backward compatibility"
+    },
+    {
+      "articleId": "13",
+      "articleSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "id": "S4",
+      "title": "KVM Switches and Accessories",
+      "publisher": "StarTech.com",
+      "url": "https://www.startech.com/en-us/kvm-switches-accessories",
+      "accessedOn": "2026-12-23",
+      "scope": "Types of KVM switches available, including dual-display DisplayPort, USB-C, and secure KVM models"
+    },
+    {
+      "articleId": "13",
+      "articleSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "id": "S5",
+      "title": "VESA Brings DisplayPort to New USB Type-C Connector",
+      "publisher": "VESA",
+      "url": "https://www.displayport.org/news/vesa-brings-displayport-new-usb-type-c-connector",
+      "accessedOn": "2026-12-23",
+      "scope": "DisplayPort Alt Mode over USB-C: lane allocation, SuperSpeed USB sharing, USB 2.0 on dedicated pins, and per-lane DisplayPort rates"
+    },
+    {
+      "articleId": "13",
+      "articleSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "id": "S6",
+      "title": "The magic of DisplayPort MST: How to daisy-chain multiple monitors from a single cable",
+      "publisher": "VESA (DisplayPort.org)",
+      "url": "https://www.displayport.org/news/the-magic-of-displayport-mst-how-to-daisy-chain-multiple-monitors-from-a-single-cable",
+      "accessedOn": "2026-12-23",
+      "scope": "DisplayPort Multi-Stream Transport via hub or daisy-chain; hardware support requirements"
+    },
+    {
+      "articleId": "13",
+      "articleSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "id": "S7",
+      "title": "DisplayPort overview",
+      "publisher": "VESA (DisplayPort.org)",
+      "url": "https://displayport.org/",
+      "accessedOn": "2026-12-23",
+      "scope": "MST introduction in DisplayPort 1.2, optional status, and default enablement from DisplayPort 2.x"
+    },
+    {
+      "articleId": "13",
+      "articleSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "id": "S8",
+      "title": "Connect displays to your Mac",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/HT202780",
+      "accessedOn": "2026-12-23",
+      "scope": "Mac external display connections and host-dependent display limits"
+    },
+    {
+      "articleId": "13",
+      "articleSlug": "usb-c-hub-vs-docking-station-vs-kvm-switch",
+      "id": "S9",
+      "title": "Does a DisplayPort MST hub work with macOS for multiple extended displays on a Mac?",
+      "publisher": "StarTech.com",
+      "url": "https://www.startech.com/en-us/pages/faq/mst-hubs-mac-osx-support",
+      "accessedOn": "2026-12-23",
+      "scope": "StarTech.com support FAQ on DisplayPort MST hubs connected to Mac systems using Intel or NVIDIA GPUs"
+    },
+    {
+      "articleId": "14",
+      "articleSlug": "displaylink-vs-native-usb-c-display-output",
+      "id": "S1",
+      "title": "DisplayLink Graphics",
+      "publisher": "Synaptics",
+      "url": "https://www.synaptics.com/products/displaylink-graphics",
+      "accessedOn": "2026-12-23",
+      "scope": "DisplayLink chip families, vendor-published per-chip display limits, GPU-agnostic architecture, and Direct SDK requirements; chip figures are theoretical ceilings, not a specific dock's outputs"
+    },
+    {
+      "articleId": "14",
+      "articleSlug": "displaylink-vs-native-usb-c-display-output",
+      "id": "S2",
+      "title": "DisplayLink Driver Downloads",
+      "publisher": "Synaptics",
+      "url": "https://www.synaptics.com/products/displaylink-graphics/downloads",
+      "accessedOn": "2026-12-23",
+      "scope": "Platforms DisplayLink works across and available driver installers as listed on December 23, 2026"
+    },
+    {
+      "articleId": "14",
+      "articleSlug": "displaylink-vs-native-usb-c-display-output",
+      "id": "S3",
+      "title": "DisplayLink macOS Software",
+      "publisher": "Synaptics",
+      "url": "https://www.synaptics.com/products/displaylink-graphics/downloads/macos",
+      "accessedOn": "2026-12-23",
+      "scope": "DisplayLink Manager on macOS, supported macOS releases, and Screen Recording permission"
+    },
+    {
+      "articleId": "14",
+      "articleSlug": "displaylink-vs-native-usb-c-display-output",
+      "id": "S4",
+      "title": "DisplayLink Windows Driver Downloads",
+      "publisher": "Synaptics",
+      "url": "https://www.synaptics.com/products/displaylink-graphics/downloads/windows",
+      "accessedOn": "2026-12-23",
+      "scope": "DisplayLink Windows driver versions and supported Windows releases"
+    },
+    {
+      "articleId": "14",
+      "articleSlug": "displaylink-vs-native-usb-c-display-output",
+      "id": "S5",
+      "title": "Thunderbolt Technology overview",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 bandwidth, Bandwidth Boost, and dual 8K display support"
+    },
+    {
+      "articleId": "14",
+      "articleSlug": "displaylink-vs-native-usb-c-display-output",
+      "id": "S6",
+      "title": "USB4",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/usb4",
+      "accessedOn": "2026-12-23",
+      "scope": "USB4 data rates and backward compatibility"
+    },
+    {
+      "articleId": "14",
+      "articleSlug": "displaylink-vs-native-usb-c-display-output",
+      "id": "S7",
+      "title": "TS5 Thunderbolt 5 Dock",
+      "publisher": "CalDigit",
+      "url": "https://www.caldigit.com/thunderbolt-5-dock/",
+      "accessedOn": "2026-12-23",
+      "scope": "TS5 display support matrix and host-dependent display limits"
+    },
+    {
+      "articleId": "14",
+      "articleSlug": "displaylink-vs-native-usb-c-display-output",
+      "id": "S8",
+      "title": "Connect displays to your Mac",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/HT202780",
+      "accessedOn": "2026-12-23",
+      "scope": "How Macs connect external displays and what determines the number of supported displays"
+    },
+    {
+      "articleId": "15",
+      "articleSlug": "dual-monitor-dock-compatibility",
+      "id": "S1",
+      "title": "TS5 Thunderbolt 5 Dock",
+      "publisher": "CalDigit",
+      "url": "https://www.caldigit.com/thunderbolt-5-dock/",
+      "accessedOn": "2026-12-23",
+      "scope": "TS5 system requirements, host power, and display support matrix by host model"
+    },
+    {
+      "articleId": "15",
+      "articleSlug": "dual-monitor-dock-compatibility",
+      "id": "S2",
+      "title": "Connect displays to your Mac",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/HT202780",
+      "accessedOn": "2026-12-23",
+      "scope": "How Macs connect external displays and what determines the number of supported displays"
+    },
+    {
+      "articleId": "15",
+      "articleSlug": "dual-monitor-dock-compatibility",
+      "id": "S3",
+      "title": "Thunderbolt Technology overview",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 bandwidth, Bandwidth Boost, and dual 8K display support"
+    },
+    {
+      "articleId": "15",
+      "articleSlug": "dual-monitor-dock-compatibility",
+      "id": "S4",
+      "title": "USB4",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/usb4",
+      "accessedOn": "2026-12-23",
+      "scope": "USB4 data rates and backward compatibility"
+    },
+    {
+      "articleId": "15",
+      "articleSlug": "dual-monitor-dock-compatibility",
+      "id": "S5",
+      "title": "Cables and Connectors",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/cable_connector",
+      "accessedOn": "2026-12-23",
+      "scope": "USB-IF cable certification and 60W/240W power labelling requirements"
+    },
+    {
+      "articleId": "15",
+      "articleSlug": "dual-monitor-dock-compatibility",
+      "id": "S6",
+      "title": "E-Marker Testing Methodology",
+      "publisher": "USB Implementers Forum",
+      "url": "https://www.usb.org/sites/default/files/E-Marker_Testing_Rev1.2.pdf",
+      "accessedOn": "2026-12-23",
+      "scope": "When USB-C to USB-C cable assemblies require an E-Marker"
+    },
+    {
+      "articleId": "15",
+      "articleSlug": "dual-monitor-dock-compatibility",
+      "id": "S7",
+      "title": "About the Apple Thunderbolt 5 Pro Cable",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/118204",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 Pro and Thunderbolt 4 Pro cable ratings"
+    },
+    {
+      "articleId": "15",
+      "articleSlug": "dual-monitor-dock-compatibility",
+      "id": "S8",
+      "title": "Use USB-C cables with your Mac",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/guide/mac-help/mchl447b9239/mac",
+      "accessedOn": "2026-12-23",
+      "scope": "Which cables can be used with Thunderbolt and USB-C ports on a Mac"
+    },
+    {
+      "articleId": "15",
+      "articleSlug": "dual-monitor-dock-compatibility",
+      "id": "S9",
+      "title": "Change your screen resolution and layout in Windows",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows",
+      "accessedOn": "2026-12-23",
+      "scope": "Windows display, scale, resolution, orientation, and graphics driver guidance"
+    },
+    {
+      "articleId": "15",
+      "articleSlug": "dual-monitor-dock-compatibility",
+      "id": "S10",
+      "title": "HDMI Forum releases version 2.0 of the HDMI specification",
+      "publisher": "HDMI Forum",
+      "url": "https://www.hdmi.org/press/bodydetails/24",
+      "accessedOn": "2026-12-23",
+      "scope": "HDMI 2.0 bandwidth (up to 18 Gbps) and 4K at 50/60Hz support"
+    },
+    {
+      "articleId": "15",
+      "articleSlug": "dual-monitor-dock-compatibility",
+      "id": "S11",
+      "title": "Specification notices: HDMI 2.0b and HLG",
+      "publisher": "HDMI Forum",
+      "url": "https://hdmiforum.org/specifications/notices/",
+      "accessedOn": "2026-12-23",
+      "scope": "HDMI 2.0b HDR transport, including the extension to HLG under the existing HDMI 2.0b specification"
+    },
+    {
+      "articleId": "15",
+      "articleSlug": "dual-monitor-dock-compatibility",
+      "id": "S12",
+      "title": "HDMI v1.0 20th Anniversary",
+      "publisher": "HDMI Forum",
+      "url": "https://hdmi.org/blog/detail/151",
+      "accessedOn": "2026-12-23",
+      "scope": "HDMI 2.1 introduction at 48 Gbps and 8K at 60fps; feature list including DSC and VRR"
+    },
+    {
+      "articleId": "16",
+      "articleSlug": "monitor-resolution-ppi-and-scaling",
+      "id": "S1",
+      "title": "Studio Display Technical Specifications",
+      "publisher": "Apple",
+      "url": "https://www.apple.com/studio-display/specs/",
+      "accessedOn": "2026-12-23",
+      "scope": "Studio Display resolution, pixel density, brightness, refresh rate, ports, and host charging"
+    },
+    {
+      "articleId": "16",
+      "articleSlug": "monitor-resolution-ppi-and-scaling",
+      "id": "S2",
+      "title": "Connect displays to your Mac",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/HT202780",
+      "accessedOn": "2026-12-23",
+      "scope": "Changing display resolution, refresh rate, and arrangement on macOS"
+    },
+    {
+      "articleId": "16",
+      "articleSlug": "monitor-resolution-ppi-and-scaling",
+      "id": "S3",
+      "title": "Change your screen resolution and layout in Windows",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-your-screen-resolution-and-layout-in-windows",
+      "accessedOn": "2026-12-23",
+      "scope": "Windows scale, resolution, orientation, and graphics driver guidance"
+    },
+    {
+      "articleId": "16",
+      "articleSlug": "monitor-resolution-ppi-and-scaling",
+      "id": "S4",
+      "title": "TS5 Thunderbolt 5 Dock",
+      "publisher": "CalDigit",
+      "url": "https://www.caldigit.com/thunderbolt-5-dock/",
+      "accessedOn": "2026-12-23",
+      "scope": "TS5 display support matrix by host, resolution, and DSC requirement"
+    },
+    {
+      "articleId": "16",
+      "articleSlug": "monitor-resolution-ppi-and-scaling",
+      "id": "S5",
+      "title": "Thunderbolt Technology overview",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 bandwidth, Bandwidth Boost, and dual 8K display support"
+    },
+    {
+      "articleId": "17",
+      "articleSlug": "60hz-vs-120hz-vs-144hz-monitors",
+      "id": "S1",
+      "title": "Change the refresh rate on MacBook Pro or Apple displays",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/102297",
+      "accessedOn": "2026-12-23",
+      "scope": "Refresh rate options, ProMotion, adaptive ranges, and choosing a rate that divides the content frame rate"
+    },
+    {
+      "articleId": "17",
+      "articleSlug": "60hz-vs-120hz-vs-144hz-monitors",
+      "id": "S2",
+      "title": "Connect displays to your Mac",
+      "publisher": "Apple Support",
+      "url": "https://support.apple.com/en-us/HT202780",
+      "accessedOn": "2026-12-23",
+      "scope": "Changing display resolution, refresh rate, and arrangement on macOS"
+    },
+    {
+      "articleId": "17",
+      "articleSlug": "60hz-vs-120hz-vs-144hz-monitors",
+      "id": "S3",
+      "title": "Change the refresh rate on your monitor in Windows",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/display-graphics/change-the-refresh-rate-on-your-monitor-in-windows",
+      "accessedOn": "2026-12-23",
+      "scope": "Windows refresh rate settings, VRR indication, asterisk behavior, battery savings, and Dynamic Refresh Rate requirements"
+    },
+    {
+      "articleId": "17",
+      "articleSlug": "60hz-vs-120hz-vs-144hz-monitors",
+      "id": "S4",
+      "title": "TS5 Thunderbolt 5 Dock",
+      "publisher": "CalDigit",
+      "url": "https://www.caldigit.com/thunderbolt-5-dock/",
+      "accessedOn": "2026-12-23",
+      "scope": "TS5 display support matrix by host, resolution, and DSC requirement"
+    },
+    {
+      "articleId": "17",
+      "articleSlug": "60hz-vs-120hz-vs-144hz-monitors",
+      "id": "S5",
+      "title": "Thunderbolt Technology overview",
+      "publisher": "Intel",
+      "url": "https://www.intel.com/content/www/us/en/architecture-and-technology/thunderbolt/overview.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Thunderbolt 5 bandwidth, Bandwidth Boost, and dual 8K display support"
+    },
+    {
+      "articleId": "18",
+      "articleSlug": "mechanical-keyboard-sizes",
+      "id": "S1",
+      "title": "Keychron Keyboards Buying Guide",
+      "publisher": "Keychron",
+      "url": "https://www.keychron.com/blogs/news/keychron-keyboards-buying-guide",
+      "accessedOn": "2026-12-23",
+      "scope": "Comparison table of 100%, 96%, 80%, 75%, 65%, and 60% layouts and which key groups they keep"
+    },
+    {
+      "articleId": "18",
+      "articleSlug": "mechanical-keyboard-sizes",
+      "id": "S2",
+      "title": "鍵盤尺寸怎麼選？60%、65%、75%、80%、96%、100% 鍵盤差異完整指南",
+      "publisher": "Keychron Taiwan",
+      "url": "https://keychron.com.tw/blogs/news/keyboard-size-guide",
+      "accessedOn": "2026-12-23",
+      "scope": "Keyboard layout categories, feature differences, and statement that percentages are not strict size ratios"
+    },
+    {
+      "articleId": "18",
+      "articleSlug": "mechanical-keyboard-sizes",
+      "id": "S3",
+      "title": "How Many Keys Are on Each Keyboard Size?",
+      "publisher": "Mechanical Keyboard",
+      "url": "https://mechanicalkeyboard.net/keyboard-key-count-by-size/",
+      "accessedOn": "2026-12-23",
+      "scope": "Typical ANSI key counts by keyboard size and ISO key-count variation (secondary reference)"
+    },
+    {
+      "articleId": "18",
+      "articleSlug": "mechanical-keyboard-sizes",
+      "id": "S4",
+      "title": "Differences among Keychron keyboards",
+      "publisher": "Keychron",
+      "url": "https://www.keychron.com/blogs/news/difference-among-keychron-keyboards",
+      "accessedOn": "2026-12-23",
+      "scope": "Manufacturer comparison table listing model-specific layout and key counts for K, Q, V, and other Keychron models"
+    },
+    {
+      "articleId": "18",
+      "articleSlug": "mechanical-keyboard-sizes",
+      "id": "S5",
+      "title": "Keychron Keyboard Buying Guide (Keychron Austria)",
+      "publisher": "Keychron Austria",
+      "url": "https://www.keychron.at/en/blogs/news/keychron-keyboard-buying-guide",
+      "accessedOn": "2026-12-23",
+      "scope": "Keychron's size guide table with representative key counts for 100%, 96%, 80%, 75%, 70%, 65%, 60%, and 40% layouts"
+    },
+    {
+      "articleId": "18",
+      "articleSlug": "mechanical-keyboard-sizes",
+      "id": "S6",
+      "title": "Keychron K14 Wireless Mechanical Keyboard",
+      "publisher": "Keychron",
+      "url": "https://www.keychron.com/products/keychron-k14-wireless-mechanical-keyboard",
+      "accessedOn": "2026-12-23",
+      "scope": "Dedicated K14 product page; product description and layout label"
+    },
+    {
+      "articleId": "18",
+      "articleSlug": "mechanical-keyboard-sizes",
+      "id": "S7",
+      "title": "Keychron Keyboard Layout (Text version)",
+      "publisher": "Keychron",
+      "url": "https://www.keychron.com/pages/keychron-keyboard-layout-text-version",
+      "accessedOn": "2026-12-23",
+      "scope": "Keychron layout guide; model layout labels including K14"
+    },
+    {
+      "articleId": "19",
+      "articleSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+      "id": "S1",
+      "title": "CHERRY MX2A BLACK",
+      "publisher": "CHERRY",
+      "url": "https://www.cherry.de/en-us/product/mx2a-black",
+      "accessedOn": "2026-12-23",
+      "scope": "Linear switch specifications: actuation force, pre-travel, total travel, and rated actuations"
+    },
+    {
+      "articleId": "19",
+      "articleSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+      "id": "S2",
+      "title": "CHERRY MX ILLUMA BROWN",
+      "publisher": "CHERRY",
+      "url": "https://www.cherry.de/en-us/product/mx3-brown",
+      "accessedOn": "2026-12-23",
+      "scope": "Tactile switch specifications: tactile force, actuation force, travel, and rated actuations"
+    },
+    {
+      "articleId": "19",
+      "articleSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+      "id": "S3",
+      "title": "CHERRY MX2A BLUE",
+      "publisher": "CHERRY",
+      "url": "https://www.cherry.de/en-us/product/mx2a-blue",
+      "accessedOn": "2026-12-23",
+      "scope": "Clicky switch specifications: actuation force, pre-travel, total travel, and rated keystrokes"
+    },
+    {
+      "articleId": "19",
+      "articleSlug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+      "id": "S4",
+      "title": "Razer Mechanical Switches",
+      "publisher": "Razer",
+      "url": "https://www.razer.com/mena-en/gaming-keyboards-accessories/razer-mechanical-switches",
+      "accessedOn": "2026-12-23",
+      "scope": "Razer Green, Yellow, and Orange switch types, specifications, and 3-pin hot-swap compatibility"
+    },
+    {
+      "articleId": "20",
+      "articleSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+      "id": "S1",
+      "title": "Change mouse settings",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/windows/hardware/input-devices/change-mouse-settings",
+      "accessedOn": "2026-12-23",
+      "scope": "Windows mouse pointer speed, Enhance pointer precision, and Additional mouse settings"
+    },
+    {
+      "articleId": "20",
+      "articleSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+      "id": "S2",
+      "title": "Adjust the DPI of your Microsoft Adaptive Mouse",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/surface/accessories/adjust-the-dpi-of-your-microsoft-adaptive-mouse",
+      "accessedOn": "2026-12-23",
+      "scope": "Definition of DPI and how adjusting it changes cursor movement"
+    },
+    {
+      "articleId": "20",
+      "articleSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+      "id": "S3",
+      "title": "Razer DeathAdder V4 Pro",
+      "publisher": "Razer",
+      "url": "https://www.razer.com/gaming-mice/razer-deathadder-v4-pro",
+      "accessedOn": "2026-12-23",
+      "scope": "Focus Pro 45K optical sensor gen-2 specifications and 8,000 Hz wireless polling rate"
+    }
+  ]
+}

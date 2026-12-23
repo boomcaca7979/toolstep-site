@@ -1,0 +1,211 @@
+{
+  "id": "19",
+  "slug": "linear-vs-tactile-vs-clicky-keyboard-switches",
+  "title": "Linear vs Tactile vs Clicky Keyboard Switches",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "keyboards",
+  "primaryKeyword": "linear vs tactile vs clicky keyboard switches",
+  "secondaryKeywords": [
+    "linear vs tactile switches",
+    "clicky vs tactile",
+    "quiet keyboard switches for office",
+    "cherry mx blue vs brown vs red"
+  ],
+  "searchIntent": "Comparison and buying intent: pick a switch type by feel, sound, and environment.",
+  "tags": [
+    "keyboard switches",
+    "linear switches",
+    "tactile switches",
+    "clicky switches",
+    "CHERRY MX",
+    "Razer switches",
+    "hot-swap"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "Linear vs Tactile vs Clicky Keyboard Switches",
+    "description": "Compare linear, tactile, and clicky keyboard switches by feel, sound, actuation specs, and where each type works best in offices, calls, and gaming setups.",
+    "canonicalPath": "/guides/linear-vs-tactile-vs-clicky-keyboard-switches/",
+    "robots": "index, follow",
+    "ogTitle": "Linear vs Tactile vs Clicky Keyboard Switches",
+    "ogDescription": "Feel, sound, and the environment where each switch type belongs."
+  },
+  "faq": [
+    {
+      "question": "Are clicky switches bad for an office?",
+      "answer": "Usually yes for open offices and shared rooms. Every keypress produces an audible click that carries to nearby desks and can be picked up on calls. Linear or dampened tactile switches are better choices in shared spaces."
+    },
+    {
+      "question": "What is the difference between tactile and clicky switches?",
+      "answer": "Both have a tactile bump at the actuation point. Clicky switches add an audible click from a separate click mechanism, while tactile switches are quieter and give the bump without the click."
+    },
+    {
+      "question": "Can I change switches in a mechanical keyboard?",
+      "answer": "Only if the keyboard has hot-swappable sockets. Check the socket pin count and the switch pin count: Razer states its mechanical switches use 3-pin connectors compatible with most hot-swappable keyboards, while many enthusiast switches and boards use 5-pin designs."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "CHERRY MX2A BLACK",
+      "publisher": "CHERRY",
+      "url": "https://www.cherry.de/en-us/product/mx2a-black",
+      "accessedOn": "2026-12-23",
+      "scope": "Linear switch specifications: actuation force, pre-travel, total travel, and rated actuations"
+    },
+    {
+      "id": "S2",
+      "title": "CHERRY MX ILLUMA BROWN",
+      "publisher": "CHERRY",
+      "url": "https://www.cherry.de/en-us/product/mx3-brown",
+      "accessedOn": "2026-12-23",
+      "scope": "Tactile switch specifications: tactile force, actuation force, travel, and rated actuations"
+    },
+    {
+      "id": "S3",
+      "title": "CHERRY MX2A BLUE",
+      "publisher": "CHERRY",
+      "url": "https://www.cherry.de/en-us/product/mx2a-blue",
+      "accessedOn": "2026-12-23",
+      "scope": "Clicky switch specifications: actuation force, pre-travel, total travel, and rated keystrokes"
+    },
+    {
+      "id": "S4",
+      "title": "Razer Mechanical Switches",
+      "publisher": "Razer",
+      "url": "https://www.razer.com/mena-en/gaming-keyboards-accessories/razer-mechanical-switches",
+      "accessedOn": "2026-12-23",
+      "scope": "Razer Green, Yellow, and Orange switch types, specifications, and 3-pin hot-swap compatibility"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "model-capability",
+      "claim": "CHERRY MX2A BLACK linear specifications",
+      "value": "CHERRY lists the MX2A BLACK as having linear actuation, 60 cN actuation force, 30 cN initial force, 110 cN final force, 2 mm pre-travel, 4 mm actuator travel, and more than 100 million actuations.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "CHERRY MX2A BLACK; other linear switches have different values"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "CHERRY MX ILLUMA BROWN tactile specifications",
+      "value": "CHERRY lists the MX ILLUMA BROWN as having a tactile switching characteristic, 45 cN actuation force, 55 cN tactile force, 2.0 mm pre-travel, 4.0 mm total travel, and more than 100 million actuations.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "CHERRY MX ILLUMA BROWN; other tactile switches have different values"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "CHERRY MX2A BLUE clicky specifications",
+      "value": "CHERRY lists the MX2A BLUE as having tactile and clicky actuation, 50 cN actuation force, 25 cN initial force, 2.2 mm pre-travel, 4 mm actuator travel, and more than 50 million keystrokes.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "CHERRY MX2A BLUE; other clicky switches have different values"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "Razer switch types and specifications",
+      "value": "Razer lists the Green Clicky switch with 50 g actuation force, 1.9 mm actuation point, 1.5 mm reset point, 4.0 mm travel, and 100 million keystrokes; the Yellow Linear switch with 45 g actuation force, 1.2 mm actuation point, 1.2 mm reset point, 3.5 mm travel, built-in sound dampeners, and 100 million keystrokes; and the Orange Tactile switch with 50 g actuation force, 2.0 mm actuation point, 1.8 mm reset point, 3.5 mm travel, quieter actuation than Green, and 100 million keystrokes.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "Razer Mechanical Switches Gen-3; other Razer switch generations differ"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Razer switch connector compatibility",
+      "value": "Razer states that its mechanical switches use 3-pin connectors compatible with most hot-swappable keyboards.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "Razer Mechanical Switches; 5-pin switches and boards require checking socket compatibility"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/mechanical-keyboard-sizes/",
+        "anchor": "mechanical keyboard sizes",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Layout size and switch type are the two main keyboard decisions"
+      },
+      {
+        "target": "/guides/mouse-dpi-vs-polling-rate-vs-sensor/",
+        "anchor": "mouse DPI vs polling rate vs sensor",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Keyboard and mouse settings are chosen together for a desk setup"
+      },
+      {
+        "target": "/reviews/best-mechanical-keyboards-2026/",
+        "anchor": "best mechanical keyboards of 2026",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup with different switch options"
+      },
+      {
+        "target": "/reviews/best-office-mechanical-keyboard/",
+        "anchor": "best office mechanical keyboards",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Quieter switch options for shared spaces"
+      },
+      {
+        "target": "/best/best-mechanical-keyboard/",
+        "anchor": "best mechanical keyboard picks",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product roundup"
+      },
+      {
+        "target": "/best/best-tkl-keyboard/",
+        "anchor": "best TKL keyboards",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Popular layout for tactile and linear switches"
+      },
+      {
+        "target": "/reviews/keychron-k8-review/",
+        "anchor": "Keychron K8 review",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Keyboard review covering switch options"
+      },
+      {
+        "target": "/reviews/keychron-q1-review/",
+        "anchor": "Keychron Q1 review",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Hot-swappable keyboard example"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "18",
+        "fromSlug": "mechanical-keyboard-sizes",
+        "anchor": "linear vs tactile vs clicky keyboard switches",
+        "reason": "Size is only half the decision; switch feel is the other half"
+      },
+      {
+        "fromId": "20",
+        "fromSlug": "mouse-dpi-vs-polling-rate-vs-sensor",
+        "anchor": "linear vs tactile vs clicky keyboard switches",
+        "reason": "Keyboard switch noise affects the same desk environment as mouse use"
+      }
+    ]
+  },
+  "excerpt": "Linear, tactile, and clicky switches differ in bump and click feedback. Compare official switch specifications, sound, and suitable environments.",
+  "featuredImage": "drafts/assets/images/content-growth/19-switch-feel-types.svg",
+  "featuredImageAlt": "Diagram comparing linear, tactile, and clicky keyboard switches by bump and click feedback.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/19-switch-feel-types.svg"
+}

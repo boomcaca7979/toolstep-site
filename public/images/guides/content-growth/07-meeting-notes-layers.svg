@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="title desc">
+<title id="title">Three layers of AI meeting notes</title>
+<desc id="desc">Transcript, summary, and action items have different accuracy and privacy profiles.</desc>
+<rect width="1200" height="630" fill="#f8fafc"/>
+<rect x="0" y="0" width="1200" height="8" fill="#0f766e"/>
+<text x="60" y="66" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="800" fill="#0f172a">Three layers of AI meeting notes</text>
+<text x="60" y="100" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#475569">Transcript, summary, and action items have different accuracy and privacy profiles.</text>
+<rect x="60" y="168" width="344" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="168" width="344" height="8" rx="4" fill="#0f766e"/>
+<text x="78" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#0f172a">Transcript</text>
+<text x="78" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Word-for-word record</text>
+<text x="78" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Speaker labels</text>
+<text x="78" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Search and compliance</text>
+<text x="78" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Source of truth</text>
+<path d="M 408 314 L 424 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 418 307 L 428 314 L 418 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="428" y="168" width="344" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="428" y="168" width="344" height="8" rx="4" fill="#0f766e"/>
+<text x="446" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#0f172a">Summary</text>
+<text x="446" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Condensed recap</text>
+<text x="446" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Can drop nuance</text>
+<text x="446" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Treat as an index</text>
+<text x="446" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">into the transcript</text>
+<path d="M 776 314 L 792 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 786 307 L 796 314 L 786 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="796" y="168" width="344" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="796" y="168" width="344" height="8" rx="4" fill="#0f766e"/>
+<text x="814" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#0f172a">Action items</text>
+<text x="814" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Owner and due date</text>
+<text x="814" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Verify commitments</text>
+<text x="814" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Copy to task system</text>
+<text x="814" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Link timestamps</text>
+<text x="60" y="592" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#64748b">ToolStep · Content Growth 2026 · Original technical diagram · Draft</text>
+</svg>

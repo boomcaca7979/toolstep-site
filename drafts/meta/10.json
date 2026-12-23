@@ -1,0 +1,235 @@
+{
+  "id": "10",
+  "slug": "how-to-choose-an-ai-image-generator",
+  "title": "How to Choose an AI Image Generator",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "ai-image",
+  "primaryKeyword": "how to choose an ai image generator",
+  "secondaryKeywords": [
+    "ai image generator comparison",
+    "midjourney vs chatgpt images",
+    "ai image commercial license",
+    "ai image generator pricing"
+  ],
+  "searchIntent": "Buying intent: choose an image generator by output quality, control, pricing, and commercial-use terms.",
+  "tags": [
+    "AI image generator",
+    "GPT Image",
+    "Midjourney",
+    "Adobe Firefly",
+    "commercial use",
+    "image licensing"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "How to Choose an AI Image Generator in 2026 | ToolStep",
+    "description": "Choose an AI image generator on control, commercial rights, privacy, pricing, and workflow fit, with a 30-minute test and terms checklist.",
+    "canonicalPath": "/guides/how-to-choose-an-ai-image-generator/",
+    "robots": "index, follow",
+    "ogTitle": "How to Choose an AI Image Generator",
+    "ogDescription": "Quality has converged. Control, commercial rights, privacy, and cost per usable image decide the purchase."
+  },
+  "faq": [
+    {
+      "question": "Which AI image generator is best for commercial work?",
+      "answer": "It depends on the specific model, plan, and contract. Adobe states in its FAQ that its own Firefly models are trained on licensed and public-domain content and are commercially safe; that is a vendor statement, not an independent legal guarantee. Midjourney allows commercial use under its plan terms but requires Pro or Mega for companies above its stated revenue threshold. Firefly also offers third-party partner models, whose commercial-use, indemnity, prompt-transmission, and data-processing terms can differ from Adobe-native models. Check which model generated the image and read the terms for that model and plan."
+    },
+    {
+      "question": "Are Midjourney images private?",
+      "answer": "By default, Midjourney images and videos may appear in its public Explore feed. Stealth Mode, which keeps images and videos private, is limited to the Pro and Mega plans according to Midjourney's plan documentation."
+    },
+    {
+      "question": "Can I use AI-generated images without copyright problems?",
+      "answer": "Commercial-use terms are not the same as copyright ownership, and copyright rules for AI outputs vary by country. The safe approach is to check the provider's terms, avoid prompts that imitate specific brands or living artists, keep your prompts and generation records, and get legal advice for high-value campaigns."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Image generation",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/guides/image-generation",
+      "accessedOn": "2026-12-23",
+      "scope": "GPT Image model names, Image API and Responses API paths, editing, and verification requirements"
+    },
+    {
+      "id": "S2",
+      "title": "API pricing",
+      "publisher": "OpenAI",
+      "url": "https://platform.openai.com/docs/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Image generation pricing alongside text model pricing"
+    },
+    {
+      "id": "S3",
+      "title": "Comparing Midjourney Plans",
+      "publisher": "Midjourney",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans",
+      "accessedOn": "2026-12-23",
+      "scope": "Plan tiers, GPU time, relax mode, Stealth Mode, and commercial-use threshold"
+    },
+    {
+      "id": "S4",
+      "title": "Adobe Firefly FAQ",
+      "publisher": "Adobe",
+      "url": "https://helpx.adobe.com/firefly/faq.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Commercial use of outputs, training data sources, customer content, and Content Credentials"
+    },
+    {
+      "id": "S5",
+      "title": "Partner models in Firefly Creative Production for Enterprise",
+      "publisher": "Adobe",
+      "url": "https://helpx.adobe.com/firefly/web/work-with-enterprise-features/creative-production/partner-models-in-firefly-creative-production-for-enterprise.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Third-party partner models available in Firefly, model-specific availability, data sharing, and supplemental indemnity scope"
+    },
+    {
+      "id": "S6",
+      "title": "Adobe Firefly",
+      "publisher": "Adobe",
+      "url": "https://www.adobe.com/products/firefly.html",
+      "accessedOn": "2026-12-23",
+      "scope": "Firefly product page: Adobe models plus partner models from Google, OpenAI, ElevenLabs, Luma AI, Runway, and others; commercial-use claims for Adobe Firefly models"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "product-name",
+      "claim": "OpenAI exposes GPT Image models through the Image API and Responses API",
+      "value": "OpenAI's image generation guide documents GPT Image models including gpt-image-2.5-sunburst, gpt-image-2.5-flare, gpt-image-2.6-sunburst, and gpt-image-2.6-flare, available through the Image API for direct generation and edits and through the Responses API for conversational, multi-turn image generation.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI image generation documentation; model names and availability change frequently"
+    },
+    {
+      "factType": "api-availability",
+      "claim": "Using GPT Image models may require API organization verification",
+      "value": "OpenAI states that organizations may need to complete API organization verification before using GPT Image models.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI API organizations; verification requirements can change"
+    },
+    {
+      "factType": "price",
+      "claim": "Midjourney plan tiers and pricing model",
+      "value": "Midjourney lists four subscription tiers (Basic, Standard, Pro, Mega) that differ in fast GPU time, relax-mode access, concurrent jobs, and private mode; extra GPU time is purchasable by the hour.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Midjourney plan documentation as summarized in the article; plan prices and limits change"
+    },
+    {
+      "factType": "subscription-limit",
+      "claim": "Midjourney Stealth Mode and commercial-use threshold",
+      "value": "Stealth Mode, which keeps images and videos private, is available only on the Pro and Mega plans; companies with more than 1 million USD in gross revenue per year must use the Pro or Mega plan for commercial use.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Midjourney plan terms; check the Terms of Service for the current wording"
+    },
+    {
+      "factType": "commercial-license",
+      "claim": "Adobe Firefly's commercial-use and training-data statement applies to Adobe Firefly models",
+      "value": "Adobe states in its Firefly FAQ (a vendor claim, not independently verified here) that its own Firefly models are trained on licensed and public-domain content and are commercially safe, and that Adobe does not train Firefly models on subscribers' personal content.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "Adobe statements about its own Firefly models only; partner models have separate terms"
+    },
+    {
+      "factType": "price",
+      "claim": "OpenAI image generation is billed through API pricing",
+      "value": "OpenAI's API pricing page lists image generation rates alongside text model rates, so image costs scale with usage rather than a fixed subscription.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI API image pricing; per-model rates change frequently"
+    },
+    {
+      "factType": "commercial-license",
+      "claim": "Firefly includes third-party partner models with separate terms and data paths",
+      "value": "Adobe's Firefly page states that Firefly includes Adobe's own models plus partner models from providers such as Google, OpenAI, ElevenLabs, Luma AI, and Runway. Adobe's partner-model documentation says availability varies by organization and region, prompts and input files may be shared with the partner model provider to produce the output, and not every partner model is covered by the same supplemental indemnity.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "Adobe Firefly partner models; terms and availability vary by model, plan, organization, and region"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+        "anchor": "evaluate an AI tool before paying",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Trial method applied to image tools"
+      },
+      {
+        "target": "/guides/ai-writing-tool-vs-grammar-checker-vs-chatbot/",
+        "anchor": "AI writing tool vs grammar checker vs chatbot",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Adjacent content-creation purchase"
+      },
+      {
+        "target": "/guides/how-to-choose-an-ai-model/",
+        "anchor": "how to choose an AI model",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Model selection criteria that apply to image models too"
+      },
+      {
+        "target": "/reviews/midjourney-vs-dalle3/",
+        "anchor": "Midjourney vs DALL-E 3",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Product comparison"
+      },
+      {
+        "target": "/reviews/midjourney-vs-stable-diffusion/",
+        "anchor": "Midjourney vs Stable Diffusion",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Hosted versus self-hosted image generation"
+      },
+      {
+        "target": "/guides/claude-ai-watermark/",
+        "anchor": "Claude AI watermark",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Provenance and watermarking background"
+      },
+      {
+        "target": "/reviews/canva-vs-figma/",
+        "anchor": "Canva vs Figma",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Where generated assets are edited and assembled"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "06",
+        "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+        "anchor": "how to choose an AI image generator",
+        "reason": "Applying the same trial method to image tools"
+      },
+      {
+        "fromId": "09",
+        "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+        "anchor": "how to choose an AI image generator",
+        "reason": "Adjacent content-creation purchase"
+      }
+    ]
+  },
+  "excerpt": "Compare AI image generators on control, commercial rights, privacy, pricing, and workflow fit, and check whether a Firefly model is Adobe-native or a partner model.",
+  "featuredImage": "drafts/assets/images/content-growth/10-image-generator-criteria.svg",
+  "featuredImageAlt": "Five criteria for choosing an AI image generator: control, commercial rights, privacy, pricing, and workflow fit.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/10-image-generator-criteria.svg"
+}

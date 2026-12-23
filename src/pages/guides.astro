@@ -3,6 +3,7 @@ import BaseHead from '../components/BaseHead.astro';
 import Footer from '../components/Footer.astro';
 import Header from '../components/Header.astro';
 import { SITE_TITLE } from '../consts';
+import { loadPublishedGuides } from '../lib/publishing/public-guides.js';
 
 const pageTitle = `Tool Guides & Tutorials — ${SITE_TITLE}`;
 const pageDescription =
@@ -481,6 +482,23 @@ const guides = [
 	},
 ];
 
+
+// Published draft articles come exclusively from the generated public manifest.
+// Drafts are never in this manifest, so they cannot appear in the Guides index.
+const formatPublishedDate = (value: string) => {
+	const date = new Date(`${value}T00:00:00Z`);
+	return date.toLocaleDateString('en-US', { month: 'long', year: 'numeric', timeZone: 'UTC' });
+};
+const publishedGuides = loadPublishedGuides().map((article) => ({
+	title: article.title,
+	href: article.seo.canonicalPath,
+	topic: article.category,
+	summary: article.excerpt,
+	date: formatPublishedDate(article.publishedAt),
+	dateISO: article.publishedAt,
+}));
+const allGuides = [...guides, ...publishedGuides];
+
 const siteOrigin = new URL(Astro.site).origin;
 
 const breadcrumbSchema = {
@@ -663,12 +681,12 @@ const collectionSchema = {
 					rather than marketing copy.
 				</p>
 				<span class="guide-count">
-					{guides.length} {guides.length === 1 ? 'guide' : 'guides'} published
+					{allGuides.length} {allGuides.length === 1 ? 'guide' : 'guides'} published
 				</span>
 			</div>
 
 			<div class="guide-list">
-				{guides.map((guide) => (
+				{allGuides.map((guide) => (
 					<a class="guide-card" href={guide.href}>
 						<span class="guide-topic">{guide.topic}</span>
 						<h2>{guide.title}</h2>

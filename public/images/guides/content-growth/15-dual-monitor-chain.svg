@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="title desc">
+<title id="title">The dual-monitor compatibility chain</title>
+<desc id="desc">Every link must match; the dock cannot exceed the host display limit.</desc>
+<rect width="1200" height="630" fill="#f8fafc"/>
+<rect x="0" y="0" width="1200" height="8" fill="#0f766e"/>
+<text x="60" y="66" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="800" fill="#0f172a">The dual-monitor compatibility chain</text>
+<text x="60" y="100" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#475569">Every link must match; the dock cannot exceed the host display limit.</text>
+<rect x="60" y="168" width="196" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="168" width="196" height="8" rx="4" fill="#0f766e"/>
+<text x="78" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">1. Host port</text>
+<text x="78" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">TB3/4/5, USB4,</text>
+<text x="78" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">DP Alt Mode,</text>
+<text x="78" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">or data-only</text>
+<path d="M 260 314 L 276 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 270 307 L 280 314 L 270 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="280" y="168" width="196" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="280" y="168" width="196" height="8" rx="4" fill="#0f766e"/>
+<text x="298" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">2. Host limit</text>
+<text x="298" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Max displays,</text>
+<text x="298" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">resolution,</text>
+<text x="298" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">refresh rate</text>
+<path d="M 480 314 L 496 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 490 307 L 500 314 L 490 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="500" y="168" width="196" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="500" y="168" width="196" height="8" rx="4" fill="#0f766e"/>
+<text x="518" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">3. Dock matrix</text>
+<text x="518" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Host requirements,</text>
+<text x="518" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">port pairing, DSC,</text>
+<text x="518" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">native vs DisplayLink</text>
+<path d="M 700 314 L 716 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 710 307 L 720 314 L 710 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="720" y="168" width="196" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="720" y="168" width="196" height="8" rx="4" fill="#0f766e"/>
+<text x="738" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">4. Cable</text>
+<text x="738" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Video rating,</text>
+<text x="738" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">data rate,</text>
+<text x="738" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">E-Marker</text>
+<path d="M 920 314 L 936 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 930 307 L 940 314 L 930 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="940" y="168" width="196" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="940" y="168" width="196" height="8" rx="4" fill="#0f766e"/>
+<text x="958" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">5. Monitor + OS</text>
+<text x="958" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Input, EDID,</text>
+<text x="958" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">scaling, refresh,</text>
+<text x="958" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">DSC support</text>
+<text x="60" y="592" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#64748b">ToolStep · Content Growth 2026 · Original technical diagram · Draft</text>
+</svg>

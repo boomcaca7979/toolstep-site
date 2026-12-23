@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="title desc">
+<title id="title">Assistant vs agent</title>
+<desc id="desc">Who drives the work, and what gets reviewed?</desc>
+<rect width="1200" height="630" fill="#f8fafc"/>
+<rect x="0" y="0" width="1200" height="8" fill="#0f766e"/>
+<text x="60" y="66" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="800" fill="#0f172a">Assistant vs agent</text>
+<text x="60" y="100" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#475569">Who drives the work, and what gets reviewed?</text>
+<rect x="60" y="168" width="528" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="168" width="528" height="8" rx="4" fill="#0f766e"/>
+<text x="78" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#0f172a">AI coding assistant</text>
+<text x="78" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Developer accepts</text>
+<text x="78" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">or rejects each edit</text>
+<text x="78" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Line to file scope</text>
+<text x="78" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Fast, interruptible</text>
+<path d="M 592 314 L 608 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 602 307 L 612 314 L 602 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="612" y="168" width="528" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="612" y="168" width="528" height="8" rx="4" fill="#0f766e"/>
+<text x="630" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="21" font-weight="700" fill="#0f172a">AI coding agent</text>
+<text x="630" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Agent chooses files,</text>
+<text x="630" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">edits, and commands</text>
+<text x="630" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Multi-step loop</text>
+<text x="630" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="15" fill="#334155">Review a diff or PR</text>
+<text x="60" y="592" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#64748b">ToolStep · Content Growth 2026 · Original technical diagram · Draft</text>
+</svg>

@@ -42,6 +42,14 @@ interface Props {
 	faq?: FaqItem[];
 	related?: RelatedLink[];
 	toc?: TocItem[];
+	/** Display author name; static guides keep the editorial-team label. */
+	authorName?: string;
+	/** Optional OG/Twitter image URL for published guides. */
+	ogImage?: string;
+	/** Full JSON-LD payload supplied by a published draft (BlogPosting + BreadcrumbList). */
+	publishedSchema?: Record<string, unknown> | null;
+	/** Explicit robots directive for published guides. */
+	robots?: string;
 }
 
 const {
@@ -56,6 +64,10 @@ const {
 	faq = [],
 	related = [],
 	toc = [],
+	authorName = 'ToolStep Editorial Team',
+	ogImage,
+	publishedSchema = null,
+	robots,
 } = Astro.props;
 
 const formatDate = (value: string) =>
@@ -98,16 +110,24 @@ const faqSchema = faq.length
 			title={title}
 			description={description}
 			ogType="article"
-			articleSchema={{
+			ogImage={ogImage}
+			robots={robots}
+			articleSchema={publishedSchema ? undefined : {
 				headline,
 				description,
 				datePublished: published,
 				dateModified: updated,
-				authorName: 'ToolStep Editorial Team',
+				authorName,
 			}}
 		/>
-		<script type="application/ld+json" set:html={JSON.stringify(breadcrumb)} />
-		{faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
+		{publishedSchema ? (
+			<script type="application/ld+json" set:html={JSON.stringify(publishedSchema)} />
+		) : (
+			<>
+				<script type="application/ld+json" set:html={JSON.stringify(breadcrumb)} />
+				{faqSchema && <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} />}
+			</>
+		)}
 	</head>
 	<body>
 		<Header />
@@ -119,7 +139,7 @@ const faqSchema = faq.length
 					<p class="meta">
 						Published {publishedLabel}
 						{updated !== published && <> &middot; Updated {updatedLabel}</>}
-						&middot; ToolStep Editorial Team
+						&middot; {authorName}
 					</p>
 				</header>
 

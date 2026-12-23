@@ -1,0 +1,245 @@
+{
+  "id": "01",
+  "slug": "agents-vs-chatbots-vs-workflow-automation",
+  "title": "AI Agents vs Chatbots vs Workflow Automation",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "ai-assistants",
+  "primaryKeyword": "ai agents vs chatbots vs workflow automation",
+  "secondaryKeywords": [
+    "chatbot vs ai agent",
+    "ai workflow automation",
+    "when to use ai agents",
+    "workflow vs agent"
+  ],
+  "searchIntent": "Decision and comparison intent: understand the three automation models and choose which one fits a task.",
+  "tags": [
+    "AI agents",
+    "chatbots",
+    "workflow automation",
+    "MCP",
+    "OpenAI Agents SDK",
+    "n8n"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "AI Agents vs Chatbots vs Workflow Automation | ToolStep",
+    "description": "Chatbots, workflow automation, and AI agents differ in who chooses the next step. Compare autonomy, cost, failure modes, and when to use each.",
+    "canonicalPath": "/guides/agents-vs-chatbots-vs-workflow-automation/",
+    "robots": "index, follow",
+    "ogTitle": "AI Agents vs Chatbots vs Workflow Automation",
+    "ogDescription": "Who chooses the next step — human, rules, or model — is the line between chatbots, workflows, and agents."
+  },
+  "faq": [
+    {
+      "question": "Is an AI agent just a chatbot with tools?",
+      "answer": "Not by itself. A chatbot can call a search or calculator tool within a single turn, but the surrounding application still controls the sequence and returns one answer. An agent runs a model-driven loop: it chooses a tool, reads the result, and decides whether to continue until a goal or stopping condition is reached. That loop is what changes the cost, failure modes, and testing requirements."
+    },
+    {
+      "question": "When should I use workflow automation instead of an agent?",
+      "answer": "When you can write the steps down in advance. If the path is stable, deterministic workflows are cheaper, reproducible, and easier to audit. Use a model only for bounded steps such as classification, extraction, or drafting, and keep the control flow in your own code."
+    },
+    {
+      "question": "Did OpenAI stop supporting agents when Agent Builder shut down?",
+      "answer": "No. OpenAI's deprecations page lists Agent Builder and the /v1/prompts API as retired on November 30, 2026, but the Agents SDK and the underlying model APIs remain available. The lesson is to keep orchestration and prompts in code you control rather than in a hosted builder."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Building effective agents",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/research/building-effective-agents",
+      "accessedOn": "2026-12-23",
+      "scope": "Definition of workflows vs agents, orchestration patterns, and when to use each"
+    },
+    {
+      "id": "S2",
+      "title": "OpenAI Agents SDK",
+      "publisher": "OpenAI",
+      "url": "https://openai.github.io/openai-agents-python/",
+      "accessedOn": "2026-12-23",
+      "scope": "Agent primitives: agents, handoffs, guardrails, sessions, tracing"
+    },
+    {
+      "id": "S3",
+      "title": "n8n documentation",
+      "publisher": "n8n",
+      "url": "https://docs.n8n.io/",
+      "accessedOn": "2026-12-23",
+      "scope": "Node-based workflow automation, triggers, branching, and integrations"
+    },
+    {
+      "id": "S4",
+      "title": "Power Automate documentation",
+      "publisher": "Microsoft",
+      "url": "https://learn.microsoft.com/en-us/power-automate/",
+      "accessedOn": "2026-12-23",
+      "scope": "Cloud flows built from triggers and actions, and desktop flows for UI automation"
+    },
+    {
+      "id": "S5",
+      "title": "Deprecations",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "accessedOn": "2026-12-23",
+      "scope": "Retirement of Agent Builder and the /v1/prompts API on November 30, 2026"
+    },
+    {
+      "id": "S6",
+      "title": "Model Context Protocol: Architecture",
+      "publisher": "Model Context Protocol",
+      "url": "https://modelcontextprotocol.io/docs/learn/architecture",
+      "accessedOn": "2026-12-23",
+      "scope": "Host/client/server architecture and tools, resources, prompts"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "model-capability",
+      "claim": "Anthropic defines workflows and agents by who controls the control flow",
+      "value": "Anthropic's guide describes workflows as systems where LLMs and tools are orchestrated through predefined code paths, and agents as systems where the LLM dynamically directs its own processes and tool usage.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Conceptual distinction in Anthropic's engineering guide; not a product feature or guarantee"
+    },
+    {
+      "factType": "product-name",
+      "claim": "OpenAI Agents SDK building blocks",
+      "value": "The SDK documents agents, handoffs, guardrails, sessions, and tracing as its core primitives for agentic applications.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI Agents SDK documentation as of December 23, 2026; features evolve"
+    },
+    {
+      "factType": "api-availability",
+      "claim": "OpenAI Agent Builder and /v1/prompts were retired on November 30, 2026",
+      "value": "OpenAI's Deprecations page lists Agent Builder and the /v1/prompts API as shut down on November 30, 2026, in the same retirement window as the hosted Evals API and dashboard.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI platform only; the Agents SDK and model APIs are separate"
+    },
+    {
+      "factType": "product-name",
+      "claim": "n8n is a node-based workflow automation tool",
+      "value": "n8n's documentation describes visual workflows built from nodes with triggers, branching, and integrations, run on n8n Cloud or self-hosted.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "n8n documentation as of December 23, 2026; pricing and hosting options change"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Power Automate cloud flows are trigger-plus-action workflows",
+      "value": "Microsoft documents cloud flows as automated processes started by a trigger and made up of one or more actions, with desktop flows for UI automation.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "Microsoft Power Automate documentation; licensing and available connectors vary by plan"
+    },
+    {
+      "factType": "product-name",
+      "claim": "MCP uses a host/client/server architecture",
+      "value": "A host application runs MCP clients that connect to servers exposing tools, resources, and prompts.",
+      "sourceId": "S6",
+      "verifiedOn": "2026-12-23",
+      "scope": "Model Context Protocol architecture documentation as of December 23, 2026"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/rag-vs-fine-tuning-vs-long-context-2026/",
+        "anchor": "RAG vs fine-tuning vs long context",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Context strategy for the retrieval step of an agent or chatbot"
+      },
+      {
+        "target": "/guides/ai-coding-assistant-vs-ai-coding-agent/",
+        "anchor": "AI coding assistant vs AI coding agent",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Applied agent-vs-assistant comparison for software work"
+      },
+      {
+        "target": "/guides/how-to-choose-an-ai-model/",
+        "anchor": "how to choose an AI model",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Model selection once the autonomy level is chosen"
+      },
+      {
+        "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+        "anchor": "evaluate an AI tool before paying",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Trial and benchmark method before committing to an agent platform"
+      },
+      {
+        "target": "/reviews/zapier-vs-make/",
+        "anchor": "Zapier vs Make",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Workflow automation tool comparison for readers who pick the workflow path"
+      },
+      {
+        "target": "/reviews/best-ai-assistants-2026/",
+        "anchor": "best AI assistants",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Chatbot-side product roundup"
+      },
+      {
+        "target": "/guides/safe-ai-browser-agent-setup/",
+        "anchor": "set up an AI browser agent safely",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Security guidance for agents that act in a browser"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "02",
+        "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+        "anchor": "agents vs chatbots vs workflow automation",
+        "reason": "Retrieval is often the first tool an agent or workflow calls"
+      },
+      {
+        "fromId": "03",
+        "fromSlug": "local-ai-vs-cloud-ai-2026",
+        "anchor": "agents vs chatbots vs workflow automation",
+        "reason": "Local models as the routing layer in hybrid agent setups"
+      },
+      {
+        "fromId": "04",
+        "fromSlug": "how-to-choose-an-ai-model",
+        "anchor": "agents vs chatbots vs workflow automation",
+        "reason": "Autonomy level determines which model class is needed"
+      },
+      {
+        "fromId": "05",
+        "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+        "anchor": "agents vs chatbots vs workflow automation",
+        "reason": "General autonomy framework behind assistant-vs-agent"
+      },
+      {
+        "fromId": "06",
+        "fromSlug": "how-to-evaluate-an-ai-tool-before-paying",
+        "anchor": "agents vs chatbots vs workflow automation",
+        "reason": "Choose the product category before comparing vendors"
+      }
+    ]
+  },
+  "excerpt": "A chatbot answers one turn at a time, a workflow follows predefined steps, and an agent runs a model-driven tool loop. Use the autonomy model to pick the right one.",
+  "featuredImage": "drafts/assets/images/content-growth/01-automation-models.svg",
+  "featuredImageAlt": "Diagram comparing who chooses the next step in a chatbot, a workflow, and an AI agent.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/01-automation-models.svg"
+}

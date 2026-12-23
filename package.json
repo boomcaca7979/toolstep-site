@@ -12,7 +12,10 @@
     "test": "node --experimental-strip-types --test \"tests/*.test.mjs\"",
     "test:build": "node --test \"tests/build/*.test.mjs\"",
     "preview": "astro preview",
-    "astro": "astro"
+    "sitemap:lastmod": "node scripts/gen-sitemap-lastmod.mjs",
+    "astro": "astro",
+    "prebuild": "node scripts/build-draft-index.mjs",
+    "draft:transition": "node scripts/draft-workflow.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.6",

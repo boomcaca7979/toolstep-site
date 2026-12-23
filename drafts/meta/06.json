@@ -1,0 +1,280 @@
+{
+  "id": "06",
+  "slug": "how-to-evaluate-an-ai-tool-before-paying",
+  "title": "How to Evaluate an AI Tool Before Paying for It",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "ai-assistants",
+  "primaryKeyword": "how to evaluate an ai tool before paying",
+  "secondaryKeywords": [
+    "ai tool trial checklist",
+    "how to test an ai tool",
+    "ai tool buying evaluation",
+    "ai vendor evaluation criteria"
+  ],
+  "searchIntent": "Buying due-diligence intent: run a trial, measure results on real tasks, and verify cost, data policy, and exit terms.",
+  "tags": [
+    "AI tool evaluation",
+    "buying guide",
+    "Promptfoo",
+    "total cost of ownership",
+    "data privacy",
+    "vendor lock-in"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "How to Evaluate an AI Tool Before Paying (2026) | ToolStep",
+    "description": "Evaluate an AI tool before paying: build a test set from real work, measure pass rate and edit time, calculate total cost, and check data handling.",
+    "canonicalPath": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+    "robots": "index, follow",
+    "ogTitle": "How to Evaluate an AI Tool Before Paying for It",
+    "ogDescription": "A structured trial: test set, pass rate, edit time, total cost, data terms, and exit cost."
+  },
+  "faq": [
+    {
+      "question": "How many test cases do I need to evaluate an AI tool?",
+      "answer": "Fifteen to thirty real examples, including messy and edge cases, are enough to reject most bad fits. The goal is not statistical significance but a check against demo bias: does the tool work on your inputs, at your quality bar, within your time budget?"
+    },
+    {
+      "question": "What is the biggest hidden cost of an AI tool?",
+      "answer": "Review and edit time. A tool that produces output needing substantial rework can be slower than doing the task manually, even if its subscription is cheap. Measure time per completed task including edits, not time to first draft."
+    },
+    {
+      "question": "Is a free plan enough for evaluation?",
+      "answer": "Often not. Free tiers frequently cap usage, restrict features, or use different limits than paid plans. Evaluate the plan you would actually buy, at your real volume, and check how the tool behaves when you hit a cap."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Promptfoo documentation: Introduction",
+      "publisher": "Promptfoo",
+      "url": "https://www.promptfoo.dev/docs/intro/",
+      "accessedOn": "2026-12-23",
+      "scope": "Prompt, provider, test, and assert model for repeatable evaluations"
+    },
+    {
+      "id": "S2",
+      "title": "LangSmith Observability",
+      "publisher": "LangChain",
+      "url": "https://docs.langchain.com/langsmith/observability",
+      "accessedOn": "2026-12-23",
+      "scope": "Tracing and observability for LLM applications"
+    },
+    {
+      "id": "S3",
+      "title": "Braintrust docs",
+      "publisher": "Braintrust",
+      "url": "https://docs.braintrust.dev/",
+      "accessedOn": "2026-12-23",
+      "scope": "Evaluation and observability platform documentation"
+    },
+    {
+      "id": "S4",
+      "title": "Deprecations",
+      "publisher": "OpenAI",
+      "url": "https://developers.openai.com/api/docs/deprecations",
+      "accessedOn": "2026-12-23",
+      "scope": "Published retirement dates for hosted evaluation and agent-building tools"
+    },
+    {
+      "id": "S5",
+      "title": "Plans & pricing",
+      "publisher": "Anthropic",
+      "url": "https://www.anthropic.com/pricing",
+      "accessedOn": "2026-12-23",
+      "scope": "Consumer and team plan tiers and usage limits"
+    },
+    {
+      "id": "S6",
+      "title": "Plans and Pricing",
+      "publisher": "OpenAI",
+      "url": "https://openai.com/chatgpt/pricing/",
+      "accessedOn": "2026-12-23",
+      "scope": "ChatGPT plan tiers and included usage"
+    },
+    {
+      "id": "S7",
+      "title": "OWASP Top 10 for Large Language Model Applications",
+      "publisher": "OWASP GenAI Security Project",
+      "url": "https://owasp.org/www-project-top-10-for-large-language-model-applications/",
+      "accessedOn": "2026-12-23",
+      "scope": "Security risks to check when a tool accepts files, connectors, or actions"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "product-name",
+      "claim": "Promptfoo is listed as an example of a repeatable evaluation harness",
+      "value": "Promptfoo is listed as an example of a repeatable evaluation harness for a buying trial; none of the example tools is required.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Promptfoo documentation as referenced in the article; the article does not describe its configuration format"
+    },
+    {
+      "factType": "product-name",
+      "claim": "LangSmith is listed as an example of a repeatable evaluation harness",
+      "value": "LangSmith is listed as one of the examples of repeatable harness tooling for a buying trial; none of the example tools is required.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "LangSmith documentation as referenced in the article; the article does not describe its tracing features"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Braintrust is listed as an example of a repeatable evaluation harness",
+      "value": "Braintrust is listed as one of the examples of repeatable harness tooling for a buying trial; none of the example tools is required.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "Braintrust documentation as referenced in the article; the article does not describe its evaluation features"
+    },
+    {
+      "factType": "api-availability",
+      "claim": "OpenAI retired its hosted Evals product on November 30, 2026",
+      "value": "OpenAI's Deprecations page records the retirement of the hosted Evals API and dashboard on November 30, 2026, along with Agent Builder and /v1/prompts.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI Deprecations page as summarized in the article; the article does not mention the migration recommendation"
+    },
+    {
+      "factType": "subscription-limit",
+      "claim": "AI plans use usage caps and overage charges",
+      "value": "The article notes that many AI plans meter credits, messages, or AI queries and throttle or bill extra beyond the cap, and points readers to Anthropic's current pricing page before assuming a plan is cheaper.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "Article guidance about plan pricing; Anthropic pricing page as referenced in the article"
+    },
+    {
+      "factType": "price",
+      "claim": "Vendor pricing must be checked at purchase time",
+      "value": "The article points readers to OpenAI's current ChatGPT pricing page before assuming a plan is cheaper, because subscription tiers, caps, and rates change.",
+      "sourceId": "S6",
+      "verifiedOn": "2026-12-23",
+      "scope": "Article guidance about plan pricing; OpenAI ChatGPT pricing page as referenced in the article"
+    },
+    {
+      "factType": "model-capability",
+      "claim": "OWASP Top 10 for LLM Applications is a useful checklist for prompt injection and tool-action risks",
+      "value": "The OWASP Top 10 for LLM Applications is cited as a useful checklist for security questions such as prompt injection and tools that can take actions without approval.",
+      "sourceId": "S7",
+      "verifiedOn": "2026-12-23",
+      "scope": "OWASP LLM Top 10 as referenced in the article"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/how-to-choose-an-ai-model/",
+        "anchor": "how to choose an AI model",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Model-level selection after the tool-level decision"
+      },
+      {
+        "target": "/guides/agents-vs-chatbots-vs-workflow-automation/",
+        "anchor": "agents vs chatbots vs workflow automation",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Choose the product category before comparing vendors"
+      },
+      {
+        "target": "/guides/ai-coding-assistant-vs-ai-coding-agent/",
+        "anchor": "AI coding assistant vs AI coding agent",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Worked example of evaluating a coding tool"
+      },
+      {
+        "target": "/guides/local-ai-vs-cloud-ai-2026/",
+        "anchor": "local AI vs cloud AI",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Data-handling decision that often precedes tool selection"
+      },
+      {
+        "target": "/guides/how-to-choose-an-ai-image-generator/",
+        "anchor": "how to choose an AI image generator",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Applying the same trial method to image tools"
+      },
+      {
+        "target": "/guides/fact-check-ai-answers/",
+        "anchor": "fact-check AI answers",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Verification habit for tool output"
+      },
+      {
+        "target": "/guides/prompt-injection-explained/",
+        "anchor": "prompt injection explained",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Security risk when evaluating tools that read files or connectors"
+      },
+      {
+        "target": "/reviews/best-ai-assistants-2026/",
+        "anchor": "best AI assistants",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Candidate list for a buying evaluation"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "01",
+        "fromSlug": "agents-vs-chatbots-vs-workflow-automation",
+        "anchor": "evaluate an AI tool before paying",
+        "reason": "Trial and benchmark method before committing to an agent platform"
+      },
+      {
+        "fromId": "04",
+        "fromSlug": "how-to-choose-an-ai-model",
+        "anchor": "evaluate an AI tool before paying",
+        "reason": "The bake-off method is shared with tool buying"
+      },
+      {
+        "fromId": "05",
+        "fromSlug": "ai-coding-assistant-vs-ai-coding-agent",
+        "anchor": "evaluate an AI tool before paying",
+        "reason": "Trial protocol for coding tool subscriptions"
+      },
+      {
+        "fromId": "07",
+        "fromSlug": "ai-meeting-notes-explained",
+        "anchor": "evaluate an AI tool before paying",
+        "reason": "Trial method for choosing a meeting-notes vendor"
+      },
+      {
+        "fromId": "08",
+        "fromSlug": "analyze-excel-csv-files-with-ai-safely",
+        "anchor": "evaluate an AI tool before paying",
+        "reason": "Choosing between spreadsheet assistants and chat-based analysis"
+      },
+      {
+        "fromId": "09",
+        "fromSlug": "ai-writing-tool-vs-grammar-checker-vs-chatbot",
+        "anchor": "evaluate an AI tool before paying",
+        "reason": "Trial method for writing and grammar subscriptions"
+      },
+      {
+        "fromId": "10",
+        "fromSlug": "how-to-choose-an-ai-image-generator",
+        "anchor": "evaluate an AI tool before paying",
+        "reason": "Trial method applied to image tools"
+      }
+    ]
+  },
+  "excerpt": "A structured trial on your own work is the cheapest way to avoid unused AI seats. Build a test set, measure total cost, check data terms, and test the exit.",
+  "featuredImage": "drafts/assets/images/content-growth/06-tool-evaluation.svg",
+  "featuredImageAlt": "Seven-step evaluation flow for testing an AI tool before paying for it.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/06-tool-evaluation.svg"
+}

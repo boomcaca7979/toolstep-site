@@ -1,0 +1,220 @@
+{
+  "id": "08",
+  "slug": "analyze-excel-csv-files-with-ai-safely",
+  "title": "How to Analyze Excel and CSV Files with AI Safely",
+  "status": "published",
+  "humanReviewed": true,
+  "reviewStatus": "published_after_human_review",
+  "category": "productivity",
+  "primaryKeyword": "analyze excel and csv files with ai safely",
+  "secondaryKeywords": [
+    "ai spreadsheet analysis",
+    "chatgpt excel analysis",
+    "copilot in excel",
+    "safe csv analysis with ai"
+  ],
+  "searchIntent": "How-to intent: run a reproducible AI-assisted analysis and verify results while protecting sensitive data.",
+  "tags": [
+    "Excel AI",
+    "CSV analysis",
+    "ChatGPT data analysis",
+    "Copilot in Excel",
+    "data privacy",
+    "verification"
+  ],
+  "author": "ToolStep",
+  "dateCreated": "2026-12-23",
+  "lastVerified": "2026-12-23",
+  "lastVerifiedLabel": "Last verified: December 23, 2026",
+  "seo": {
+    "title": "Analyze Excel and CSV Files with AI Safely (2026) | ToolStep",
+    "description": "A reproducible workflow for analyzing Excel and CSV files with AI: file prep, prompts, independent verification checks, and data privacy rules.",
+    "canonicalPath": "/guides/analyze-excel-csv-files-with-ai-safely/",
+    "robots": "index, follow",
+    "ogTitle": "How to Analyze Excel and CSV Files with AI Safely",
+    "ogDescription": "Prepare the file, ask for a plan, demand code or formulas, verify totals independently, and know where the data goes."
+  },
+  "faq": [
+    {
+      "question": "Can ChatGPT analyze Excel files directly?",
+      "answer": "Yes. OpenAI's data-analysis documentation lists .xls, .xlsx, and .csv among supported spreadsheet formats, and says that for some tasks ChatGPT writes and runs Python in a stateful Jupyter notebook environment. Review the generated code and assumptions before relying on the result."
+    },
+    {
+      "question": "Why did the AI's totals not match my spreadsheet?",
+      "answer": "Common causes are numbers stored as text, blank rows splitting the data, a different sheet or range being read, and silent exclusion of missing values. Compare row counts and column totals independently, then ask the tool to list its assumptions."
+    },
+    {
+      "question": "Is it safe to upload a spreadsheet with customer data to an AI tool?",
+      "answer": "It depends on the plan and the data. Individual plans may use content for training unless you opt out, and OpenAI states that feedback you submit (such as thumbs up or thumbs down) may allow the associated conversation to be used even after a training opt-out. Business, Enterprise, Edu, and API inputs and outputs are not used to improve models by default, subject to workspace settings. Minimize or mask sensitive fields, check the current terms for your plan, and avoid submitting feedback on sensitive conversations."
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Get started with Copilot in Excel",
+      "publisher": "Microsoft Support",
+      "url": "https://support.microsoft.com/en-us/office/agent-mode-in-excel-a2fd6fe4-97ac-416b-b89a-22f4d1357c7a",
+      "accessedOn": "2026-12-23",
+      "scope": "Copilot in Excel capabilities, supported platforms, and licensing notes"
+    },
+    {
+      "id": "S2",
+      "title": "Data analysis with ChatGPT",
+      "publisher": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
+      "accessedOn": "2026-12-23",
+      "scope": "Supported file types, spreadsheet preparation, Python analysis, and constraints"
+    },
+    {
+      "id": "S3",
+      "title": "How your data is used to improve model performance",
+      "publisher": "OpenAI Help Center",
+      "url": "https://help.openai.com/en/articles/5722486-how-your-data-is-used-to-improve-model-performance",
+      "accessedOn": "2026-12-23",
+      "scope": "Training-use defaults for individual plans versus Business, Enterprise, Edu, and API, plus the separate effect of submitting response feedback"
+    },
+    {
+      "id": "S4",
+      "title": "Data, Privacy, and Security for Microsoft Copilot",
+      "publisher": "Microsoft Learn",
+      "url": "https://learn.microsoft.com/en-us/microsoft-365-copilot/microsoft-365-copilot-privacy",
+      "accessedOn": "2026-12-23",
+      "scope": "Copilot data handling, training-use statement, permissions, and retention controls"
+    },
+    {
+      "id": "S5",
+      "title": "Ollama documentation",
+      "publisher": "Ollama",
+      "url": "https://docs.ollama.com/",
+      "accessedOn": "2026-12-23",
+      "scope": "Local execution and local API; optional features and telemetry vary by product"
+    }
+  ],
+  "factAudit": [
+    {
+      "factType": "product-name",
+      "claim": "Copilot in Excel edits workbooks and surfaces insights across platforms",
+      "value": "Microsoft documents Copilot in Excel as able to edit sheets, generate formulas, create charts and pivot tables, and surface insights; it is available on Windows, Mac, web, iPad, iPhone, and Android with different supported modes per platform, and requires an eligible license.",
+      "sourceId": "S1",
+      "verifiedOn": "2026-12-23",
+      "scope": "Microsoft 365 Copilot in Excel; feature availability depends on license and platform"
+    },
+    {
+      "factType": "product-name",
+      "claim": "ChatGPT data analysis runs Python for spreadsheet tasks",
+      "value": "OpenAI's documentation lists .xls, .xlsx, and .csv as supported spreadsheet types, states that for some tasks ChatGPT writes and runs Python in a stateful Jupyter notebook environment with pandas dataframes, and notes that the environment cannot make external web requests or API calls.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "ChatGPT data analysis; capabilities and limits vary by model, plan, and workspace"
+    },
+    {
+      "factType": "subscription-limit",
+      "claim": "Training-use defaults differ between individual and business plans",
+      "value": "OpenAI states that content from individual plans (Free, Plus, Pro) may be used to train models unless the user opts out, while inputs and outputs from ChatGPT Business, Enterprise, Edu, and the API are not used to improve models by default.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI data controls as of December 23, 2026; feedback submission and account settings can change the outcome"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Microsoft states Copilot prompts and Graph data are not used to train foundation models",
+      "value": "Microsoft states that prompts, responses, and data accessed through Microsoft Graph are not used to train foundation LLMs used by Microsoft Copilot, and that interaction data is covered by existing Microsoft 365 privacy and compliance commitments.",
+      "sourceId": "S4",
+      "verifiedOn": "2026-12-23",
+      "scope": "Microsoft 365 Copilot for commercial customers; third-party agents and connectors have their own terms"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Spreadsheet structure affects AI analysis accuracy",
+      "value": "The article recommends one table per sheet, one record per row, plain column names in the first row, and no empty rows or columns splitting the data; this structure helps prevent analysis errors.",
+      "sourceId": "S2",
+      "verifiedOn": "2026-12-23",
+      "scope": "Article guidance on spreadsheet preparation; the article does not discuss image-based tables"
+    },
+    {
+      "factType": "subscription-limit",
+      "claim": "Feedback may be used for model improvement even after a training opt-out",
+      "value": "OpenAI's help center states that for individual plans (Free, Plus, Pro), even if a user has opted out of model training, submitting feedback such as thumbs up or thumbs down may allow the entire conversation associated with that feedback to be used to improve OpenAI's models. For Business, Enterprise, and Edu workspaces, response feedback does not authorize training unless the organization has opted in.",
+      "sourceId": "S3",
+      "verifiedOn": "2026-12-23",
+      "scope": "OpenAI individual plans versus managed workspaces as of December 23, 2026; terms can change"
+    },
+    {
+      "factType": "product-name",
+      "claim": "Local AI runtimes can run inference on the user's own hardware",
+      "value": "Ollama's documentation describes running models locally and exposing a local API; this does not by itself audit telemetry, update checks, or optional cloud features in a given application.",
+      "sourceId": "S5",
+      "verifiedOn": "2026-12-23",
+      "scope": "Local inference only; surrounding application telemetry and integrations are product-specific"
+    }
+  ],
+  "internalLinks": {
+    "outbound": [
+      {
+        "target": "/guides/how-to-evaluate-an-ai-tool-before-paying/",
+        "anchor": "evaluate an AI tool before paying",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Choosing between spreadsheet assistants and chat-based analysis"
+      },
+      {
+        "target": "/guides/ai-meeting-notes-explained/",
+        "anchor": "AI meeting notes explained",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Another workplace data source with privacy considerations"
+      },
+      {
+        "target": "/guides/local-ai-vs-cloud-ai-2026/",
+        "anchor": "local AI vs cloud AI",
+        "type": "draft",
+        "status": "planned",
+        "reason": "Local analysis option for regulated spreadsheets"
+      },
+      {
+        "target": "/guides/ai-file-upload-privacy/",
+        "anchor": "AI file upload privacy",
+        "type": "existing",
+        "status": "planned",
+        "reason": "What happens to uploaded files"
+      },
+      {
+        "target": "/guides/redact-pdf-permanently/",
+        "anchor": "redact a PDF permanently",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Removing sensitive fields before sharing"
+      },
+      {
+        "target": "/reviews/best-accounting-software-2026/",
+        "anchor": "best accounting software",
+        "type": "existing",
+        "status": "planned",
+        "reason": "Where spreadsheet workflows often live"
+      }
+    ],
+    "plannedInbound": [
+      {
+        "fromId": "02",
+        "fromSlug": "rag-vs-fine-tuning-vs-long-context-2026",
+        "anchor": "analyze Excel and CSV files with AI safely",
+        "reason": "Data-handling example where context choice affects privacy"
+      },
+      {
+        "fromId": "07",
+        "fromSlug": "ai-meeting-notes-explained",
+        "anchor": "analyze Excel and CSV files with AI safely",
+        "reason": "Another workflow where meeting and file data privacy matters"
+      }
+    ]
+  },
+  "excerpt": "AI spreadsheet analysis fails when files are messy or outputs are unverified. Prepare the file, ask for code, run independent checks, and limit sensitive data.",
+  "featuredImage": "drafts/assets/images/content-growth/08-spreadsheet-workflow.svg",
+  "featuredImageAlt": "Six-step workflow for analyzing Excel and CSV files with AI, from file preparation to validation.",
+  "reviewedBy": "ToolStep Owner (explicit R2 authorization)",
+  "reviewedAt": "2026-12-23",
+  "reviewSource": "Owner explicit authorization (TOOLSTEP R2 production release)",
+  "reviewTime": "2026-12-23T21:47:15+08:00",
+  "publishedAt": "2026-12-23",
+  "publicImagePath": "/images/guides/content-growth/08-spreadsheet-workflow.svg"
+}

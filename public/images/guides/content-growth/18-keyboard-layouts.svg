@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-labelledby="title desc">
+<title id="title">Keyboard sizes are layout families</title>
+<desc id="desc">Percentages describe which key groups are kept, not exact dimensions.</desc>
+<rect width="1200" height="630" fill="#f8fafc"/>
+<rect x="0" y="0" width="1200" height="8" fill="#0f766e"/>
+<text x="60" y="66" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="34" font-weight="800" fill="#0f172a">Keyboard sizes are layout families</text>
+<text x="60" y="100" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="17" fill="#475569">Percentages describe which key groups are kept, not exact dimensions.</text>
+<rect x="60" y="168" width="196" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="60" y="168" width="196" height="8" rx="4" fill="#0f766e"/>
+<text x="78" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">100% / 96%</text>
+<text x="78" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Numpad kept</text>
+<text x="78" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Dedicated F-row</text>
+<text x="78" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Arrows + editing</text>
+<text x="78" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">96% is compressed</text>
+<path d="M 260 314 L 276 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 270 307 L 280 314 L 270 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="280" y="168" width="196" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="280" y="168" width="196" height="8" rx="4" fill="#0f766e"/>
+<text x="298" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">80% (TKL)</text>
+<text x="298" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Drops numpad</text>
+<text x="298" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Keeps F-row,</text>
+<text x="298" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">arrows, editing</text>
+<text x="298" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Familiar transition</text>
+<path d="M 480 314 L 496 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 490 307 L 500 314 L 490 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="500" y="168" width="196" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="500" y="168" width="196" height="8" rx="4" fill="#0f766e"/>
+<text x="518" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">75%</text>
+<text x="518" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Keeps F-row</text>
+<text x="518" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">and arrows</text>
+<text x="518" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Compressed nav</text>
+<text x="518" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">About 81–84 keys</text>
+<path d="M 700 314 L 716 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 710 307 L 720 314 L 710 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="720" y="168" width="196" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="720" y="168" width="196" height="8" rx="4" fill="#0f766e"/>
+<text x="738" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">65%</text>
+<text x="738" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Keeps arrows</text>
+<text x="738" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">F-row on Fn layer</text>
+<text x="738" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">About 66–68 keys</text>
+<text x="738" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Small desk / travel</text>
+<path d="M 920 314 L 936 314" stroke="#0f766e" stroke-width="3" fill="none"/>
+<path d="M 930 307 L 940 314 L 930 321" stroke="#0f766e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="940" y="168" width="196" height="292" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<rect x="940" y="168" width="196" height="8" rx="4" fill="#0f766e"/>
+<text x="958" y="216" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" font-weight="700" fill="#0f172a">60% / 40%</text>
+<text x="958" y="256" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">Layers for arrows,</text>
+<text x="958" y="286" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">F-keys, navigation</text>
+<text x="958" y="316" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">60% ≈ 61–64 keys</text>
+<text x="958" y="346" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#334155">40% ≈ 41–47 keys</text>
+<text x="60" y="592" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" fill="#64748b">ToolStep · Content Growth 2026 · Original technical diagram · Draft</text>
+</svg>

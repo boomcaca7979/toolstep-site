@@ -1,15 +1,32 @@
 // @ts-check
 
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
+
 import mdx from '@astrojs/mdx';
 import sitemap from '@astrojs/sitemap';
 import { defineConfig, fontProviders } from 'astro/config';
 import { CANONICAL_OVERRIDES } from './src/data/canonical-overrides.mjs';
 import canonicalLinkRewrite from './src/integrations/canonical-link-rewrite.mjs';
 
+// Last-modified dates come from a committed, git-derived manifest — never from
+// the build clock. See scripts/gen-sitemap-lastmod.mjs for why, and for which
+// routes are deliberately left without a <lastmod> (dynamic routes whose pages
+// share one template file, where any date we could produce would be uniform and
+// therefore meaningless).
+const SITEMAP_LASTMOD = JSON.parse(readFileSync(new URL('./src/data/sitemap-lastmod.json', import.meta.url), 'utf8'));
+
+/** @param {unknown} value */
+const isIsoDate = (value) => typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value);
+
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://www.toolstep.top',
 	trailingSlash: 'always',
+	// Test-only overrides let publication builds run against an isolated public
+	// directory and temporary output directory without touching the real site.
+	...(process.env.TOOLSTEP_PUBLIC_DIR ? { publicDir: path.resolve(process.env.TOOLSTEP_PUBLIC_DIR) } : {}),
+	...(process.env.TOOLSTEP_OUT_DIR ? { outDir: path.resolve(process.env.TOOLSTEP_OUT_DIR) } : {}),
 	integrations: [
 		mdx(),
 		canonicalLinkRewrite(),
@@ -27,6 +44,14 @@ export default defineConfig({
 				return true;
 			},
 			serialize(item) {
+				// A <lastmod> is only emitted where the manifest carries a real,
+				// git-derived change date for this exact route. Routes absent from it
+				// (dynamic templates, or sources with no committed history) ship
+				// without the element rather than with a guessed one.
+				const pathname = new URL(item.url).pathname;
+				const lastmod = SITEMAP_LASTMOD[pathname];
+				if (isIsoDate(lastmod)) item.lastmod = lastmod;
+
 				// Priority hierarchy: homepage > category hub > category pages > content pages
 				if (item.url === 'https://www.toolstep.top/') {
 					item.priority = 1.0;
