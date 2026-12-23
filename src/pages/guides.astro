@@ -520,8 +520,8 @@ const collectionSchema = {
 	isPartOf: { '@type': 'WebSite', name: SITE_TITLE, url: `${siteOrigin}/` },
 	mainEntity: {
 		'@type': 'ItemList',
-		numberOfItems: guides.length,
-		itemListElement: guides.map((guide, i) => ({
+		numberOfItems: allGuides.length,
+		itemListElement: allGuides.map((guide, i) => ({
 			'@type': 'ListItem',
 			position: i + 1,
 			name: guide.title,
